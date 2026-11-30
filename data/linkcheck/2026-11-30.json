@@ -1,0 +1,336 @@
+{
+ "date": "2026-11-30",
+ "checkedAt": "2026-11-30T00:37:20+00:00",
+ "summary": {
+  "checked": 32,
+  "flagged": 2,
+  "dead": 2,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://www.lightreading.com/wireless/eurobites-elisa-drei-claim-roaming-breakthrough-with-5g-sa",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Eurobites: Elisa, Drei claim roaming breakthrough with 5G SA",
+   "flags": [],
+   "ms": 154,
+   "id": "inc-2026-1130-012",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.hankyung.com/article/202611258871i",
+   "status": 200,
+   "finalHost": "www.hankyung.com",
+   "title": "SKT 25% 뛸 때 KT 14% 빠졌다…통신3사 주가 가른 이것 | 한국경제",
+   "flags": [],
+   "ms": 1067,
+   "id": "inc-2026-1130-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.fsc.go.kr/po040301/view?noticeId=4189",
+   "status": 200,
+   "finalHost": "www.fsc.go.kr",
+   "title": "입법예고/규정변경예고 - 법령정보 - 정책마당 - 금융위원회",
+   "flags": [],
+   "ms": 1507,
+   "id": "inc-2026-1130-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.nuriilbo.com/news/article.html?no=945148",
+   "status": 200,
+   "finalHost": "www.nuriilbo.com",
+   "title": "금융위원회, 全금융권이 상시적으로 철저하게 보안 관리에 임하도록 IT자산 식별·관리를 의무화하고 취약점 점검·평가 제도를 내실화하겠습니다.",
+   "flags": [],
+   "ms": 1069,
+   "id": "inc-2026-1130-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/11/27/fifa-cyberattack-data-leak/",
+   "status": 200,
+   "finalHost": "www.helpnetsecurity.com",
+   "title": "FIFA hacked, cybercriminals claim access to sensitive internal records - Help Net Security",
+   "flags": [],
+   "ms": 330,
+   "id": "inc-2026-1130-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "FIFA Reports Data Breach After Cyberattack - SecurityWeek",
+   "flags": [],
+   "ms": 170,
+   "id": "inc-2026-1130-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://therecord.media/sap-germany-cyberattack-github",
+   "status": 200,
+   "finalHost": "therecord.media",
+   "title": "Software giant SAP confirms cyber incident amid reports of source code breach | The Record from Reco",
+   "flags": [],
+   "ms": 346,
+   "id": "inc-2026-1130-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised - SecurityWeek",
+   "flags": [],
+   "ms": 166,
+   "id": "inc-2026-1130-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317",
+   "status": 200,
+   "finalHost": "www.theregister.com",
+   "title": "Hackers help themselves to 1Password's source code and customer data",
+   "flags": [],
+   "ms": 219,
+   "id": "inc-2026-1130-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/11/26/1password-breach-github-customer-records/",
+   "status": 200,
+   "finalHost": "www.helpnetsecurity.com",
+   "title": "1Password breached through hijacked employee GitHub account, customer names and emails stolen - Help",
+   "flags": [],
+   "ms": 287,
+   "id": "inc-2026-1130-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "1Password customer data stolen after employee GitHub account breach",
+   "flags": [],
+   "ms": 532,
+   "id": "inc-2026-1130-007",
+   "domainAgeDays": 8343
+  },
+  {
+   "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+   "flags": [],
+   "ms": 60,
+   "id": "inc-2026-1130-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://zerohour.day/item/82dc91cb5f8c21a5bd67a78c795750af76dfe76d",
+   "status": 200,
+   "finalHost": "zerohour.day",
+   "title": "CISA adds exploited Drupal and GeoServer flaws to KEV · ZeroHour",
+   "flags": [],
+   "ms": 483,
+   "id": "inc-2026-1130-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.cyberdaily.au/security/14504-patch-now-hackers-target-pair-of-geoserver-vulnerabilities-just-days-after-disclosure",
+   "status": 200,
+   "finalHost": "www.cyberdaily.au",
+   "title": "Patch now! Hackers target pair of GeoServer vulnerabilities just days after disclosure - Cyber Daily",
+   "flags": [],
+   "ms": 727,
+   "id": "inc-2026-1130-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns",
+   "flags": [],
+   "ms": 44,
+   "id": "inc-2026-1130-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.jpost.com/middle-east/iran-news/article-916019",
+   "status": 200,
+   "finalHost": "www.jpost.com",
+   "title": "Iranian hackers target Israel-linked aviation, Saudi hospitals using AI | The Jerusalem Post",
+   "flags": [],
+   "ms": 112,
+   "id": "inc-2026-1130-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://cyprus-mail.com/2026/11/24/iranian-espionage-network-reportedly-targeted-cyprus",
+   "status": 200,
+   "finalHost": "cyprus-mail.com",
+   "title": "Iranian espionage network reportedly targeted Cyprus | Cyprus Mail",
+   "flags": [],
+   "ms": 935,
+   "id": "inc-2026-1130-005",
+   "domainAgeDays": 10278
+  },
+  {
+   "url": "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/",
+   "status": 200,
+   "finalHost": "research.checkpoint.com",
+   "title": "Volant Manticore: Flying Under the Radar - Check Point Research",
+   "flags": [],
+   "ms": 464,
+   "id": "inc-2026-1130-005",
+   "domainAgeDays": 11933
+  },
+  {
+   "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Mitel MiCollab Zero-Days Exploited in Recent Attacks - SecurityWeek",
+   "flags": [],
+   "ms": 57,
+   "id": "inc-2026-1130-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "status": 200,
+   "finalHost": "www.cisa.gov",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog | CISA",
+   "flags": [],
+   "ms": 97,
+   "id": "inc-2026-1130-004",
+   "domainAgeDays": 2915
+  },
+  {
+   "url": "https://cybersecuritynews.com/cisa-adds-10-flaws-to-kev/",
+   "status": 0,
+   "finalHost": "cybersecuritynews.com",
+   "title": "",
+   "flags": [
+    "net-error"
+   ],
+   "ms": 294,
+   "id": "inc-2026-1130-004",
+   "domainAgeDays": 7072
+  },
+  {
+   "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+   "flags": [],
+   "ms": 48,
+   "id": "inc-2026-1130-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.swissinfo.ch/eng/swiss-ai/switzerland-reports-first-ai-based-cyberattacks-on-critical-infrastructure/92440400",
+   "status": 200,
+   "finalHost": "www.swissinfo.ch",
+   "title": "Switzerland reports first AI-enabled cyberattacks on critical infrastructure - SWI swissinfo.ch",
+   "flags": [],
+   "ms": 51,
+   "id": "inc-2026-1130-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
+   "status": 200,
+   "finalHost": "www.bacs.admin.ch",
+   "title": "Cyberattacks involving AI agents: First confirmed cases in Switzerland",
+   "flags": [],
+   "ms": 980,
+   "id": "inc-2026-1130-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+   "status": 200,
+   "finalHost": "www.ncsc.gov.uk",
+   "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks | National Cyber Secu",
+   "flags": [],
+   "ms": 82,
+   "id": "inc-2026-1130-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261128010010923",
+   "status": 200,
+   "finalHost": "www.asiatoday.co.kr",
+   "title": "인터넷우체국에 외부해킹 공격…우본 “11.3만명 개인정보 유출 확인” - 아시아투데이",
+   "flags": [],
+   "ms": 1749,
+   "id": "inc-2026-1130-002",
+   "domainAgeDays": 7810
+  },
+  {
+   "url": "https://www.etnews.com/20261128000047",
+   "status": 200,
+   "finalHost": "www.etnews.com",
+   "title": "인터넷우체국 해킹에 고객 개인정보 유출…하루치만 11만명 - 전자신문",
+   "flags": [],
+   "ms": 784,
+   "id": "inc-2026-1130-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.hankyung.com/article/202611296600i",
+   "status": 200,
+   "finalHost": "www.hankyung.com",
+   "title": "우체국도 뚫렸다…등기우편 수취인 11만명 개인정보 유출 | 한국경제",
+   "flags": [],
+   "ms": 923,
+   "id": "inc-2026-1130-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718975",
+   "status": 200,
+   "finalHost": "www.digitaltoday.co.kr",
+   "title": "인터넷우체국 개인정보 유출…하루치 분석서 11만3855명 확인 - 디지털투데이 (DigitalToday)",
+   "flags": [],
+   "ms": 1275,
+   "id": "inc-2026-1130-002",
+   "domainAgeDays": 4816
+  },
+  {
+   "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
+   "flags": [],
+   "ms": 58,
+   "id": "inc-2026-1130-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "status": 200,
+   "finalHost": "www.cisa.gov",
+   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog | CISA",
+   "flags": [],
+   "ms": 67,
+   "id": "inc-2026-1130-001",
+   "domainAgeDays": 2915
+  },
+  {
+   "url": "https://cyberpress.org/cisa-warns-of-10-exploited-flaws/",
+   "status": 0,
+   "finalHost": "cyberpress.org",
+   "title": "",
+   "flags": [
+    "net-error"
+   ],
+   "ms": 782,
+   "id": "inc-2026-1130-001",
+   "domainAgeDays": 8658
+  }
+ ]
+}
