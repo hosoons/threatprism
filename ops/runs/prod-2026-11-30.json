@@ -1,0 +1,1 @@
+{"date": "2026-11-30", "mode": "RETRY", "status": "running", "startedKst": "09:20", "lastStep": "beacon", "writePath": "A", "error": "", "stepTimes": {"start": "09:20", "beacon": "09:21"}, "preflight": ["09:21:02 attempt1 push_files=found PushNotification=missing Gmail send_message=found Drive read_file_content=found"]}
