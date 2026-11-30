@@ -1,1 +1,43 @@
-{"date": "2026-11-30", "mode": "RETRY", "status": "running", "startedKst": "09:20", "lastStep": "beacon", "writePath": "A", "error": "", "stepTimes": {"start": "09:20", "beacon": "09:21"}, "preflight": ["09:21:02 attempt1 push_files=found PushNotification=missing Gmail send_message=found Drive read_file_content=found"]}
+{
+ "date": "2026-11-30",
+ "mode": "RETRY",
+ "status": "done",
+ "startedKst": "09:20",
+ "writePath": "A",
+ "error": "",
+ "preflight": [
+  "09:21:02 attempt1 push_files=found PushNotification=missing Gmail send_message=found Drive read_file_content=found"
+ ],
+ "timeline": {
+  "planned": {"production": "09:05", "earlyWatchdog": "09:20", "publishFrom": "09:35", "sendFrom": "09:45", "target": "10:00", "lateWatchdog": "10:08", "delayAfter": "10:10"},
+  "actual": {"start": "09:20", "beacon": "09:21", "collected": "09:30", "published": "09:37", "pdfReady": "09:38", "sent": "09:45"},
+  "deviations": ["비콘 기록 09:21 (기준 09:13 초과)"]
+ },
+ "stepTimes": {"start": "09:20", "beacon": "09:21", "collected": "09:30", "published": "09:37", "pdfReady": "09:38", "sent": "09:45"},
+ "collectors": [
+  "kr=done 10; threat=done 15; industry=done 5; upgrade=1 of 12; extraKR=7; round C: kr 2, threat 3, industry 0"
+ ],
+ "stats": {
+  "candidates": 20,
+  "afterDedupe": 12,
+  "added": 12,
+  "total": 12,
+  "threatIndex": 79,
+  "threatLevel": "HIGH",
+  "floors": {"korea>=4": 3, "telecom>=3": 5, "non-anglo>=3": 8},
+  "gaps": [{"floor": "korea>=4", "have": 3, "need": 4}],
+  "missingCategories": ["TCH"],
+  "verify": {"checkedItems": 12, "cve": {"ok": 6, "notfound": 2, "rejected": 0, "unchecked": 0}, "cveIds": 8, "dropped": 0, "cvssMismatch": 0}
+ },
+ "held": 18,
+ "delivery": {"sentAtKst": "2026-11-30 09:45", "delayed": false, "label": "정시", "lateMinutes": 0},
+ "pdf": "ok",
+ "push": "unavailable",
+ "email": "sent to 4",
+ "slack": "ok",
+ "errors": [
+  "수집 기준 미달: total 12 < 14, Korea floor 3/4 (사다리 A-C 소진 후 게이트 완화 없이 발행)",
+  "타임라인 이탈: 비콘 기록 09:21 (기준 09:13 초과)",
+  "retry by early watchdog (no beacon at 09:20)"
+ ]
+}
