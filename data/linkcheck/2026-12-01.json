@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-01",
+ "checkedAt": "2026-12-01T00:53:28+00:00",
+ "summary": {
+  "checked": 10,
+  "flagged": 1,
+  "dead": 1,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://www.lightreading.com/fttx/verizon-in-talks-to-bulk-up-with-6b-fidium-fiber-buy",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Verizon in talks to bulk up with $6B Fidium Fiber buy",
+   "flags": [],
+   "ms": 153,
+   "id": "inc-2026-1201-006",
+   "domainAgeDays": 9875
+  },
+  {
+   "url": "https://telecomlead.com/6g/ericsson-mobility-report-global-5g-subscriptions-to-reach-6-6-billion-by-2032-6g-to-hit-590-million-as-telecom-investment-priorities-shift-128883",
+   "status": 200,
+   "finalHost": "telecomlead.com",
+   "title": "Ericsson Mobility Report: Global 5G subscriptions to reach 6.6 billion by 2032, 6G to hit 590 millio",
+   "flags": [],
+   "ms": 114,
+   "id": "inc-2026-1201-005",
+   "domainAgeDays": 5828
+  },
+  {
+   "url": "https://theregister.com/networks/2026/11/30/ai-barely-dents-mobile-traffic-as-ericsson-warns-of-heavier-demands-ahead/5313321",
+   "status": 200,
+   "finalHost": "www.theregister.com",
+   "title": "AI barely dents mobile traffic as Ericsson warns of heavier demands ahead",
+   "flags": [],
+   "ms": 1113,
+   "id": "inc-2026-1201-005",
+   "domainAgeDays": 11109
+  },
+  {
+   "url": "https://telecomlead.com/6g/ericsson-mobility-report-6g-subscriptions-to-reach-590-million-by-2032-as-ericsson-sees-commercial-launches-in-2030-128886",
+   "status": 200,
+   "finalHost": "telecomlead.com",
+   "title": "Ericsson Mobility Report: 6G subscriptions to reach 590 million by 2032 as Ericsson sees commercial ",
+   "flags": [],
+   "ms": 123,
+   "id": "inc-2026-1201-004",
+   "domainAgeDays": 5828
+  },
+  {
+   "url": "https://securityaffairs.com/204136/security/air-force-cloud-one-breach-updates-blocked-migration-paused-scope-unknown.html",
+   "status": 200,
+   "finalHost": "securityaffairs.com",
+   "title": "Air Force Cloud One Breach: Updates Blocked, Migration Paused, Scope Unknown",
+   "flags": [],
+   "ms": 483,
+   "id": "inc-2026-1201-003",
+   "domainAgeDays": 10125
+  },
+  {
+   "url": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/",
+   "status": 401,
+   "finalHost": "www.reuters.com",
+   "title": "",
+   "flags": [
+    "http-401"
+   ],
+   "ms": 320,
+   "id": "inc-2026-1201-003",
+   "domainAgeDays": 12233
+  },
+  {
+   "url": "https://securityaffairs.com/204204/security/nfs2root-12-year-old-linux-nfs-flaw-gives-attackers-root.html",
+   "status": 200,
+   "finalHost": "securityaffairs.com",
+   "title": "NFS2ROOT: 12-Year-Old Linux NFS Flaw Gives Attackers Root",
+   "flags": [],
+   "ms": 486,
+   "id": "inc-2026-1201-002",
+   "domainAgeDays": 10125
+  },
+  {
+   "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2576719",
+   "status": 200,
+   "finalHost": "bugzilla.redhat.com",
+   "title": "2576719 &ndash; (CVE-2026-99362) CVE-2026-99362 kernel: kernel: Out-of-bounds write in nfsd via craf",
+   "flags": [],
+   "ms": 785,
+   "id": "inc-2026-1201-002",
+   "domainAgeDays": 11876
+  },
+  {
+   "url": "https://www.news1.kr/it-science/security-hacking/6371091",
+   "status": 200,
+   "finalHost": "www.news1.kr",
+   "title": "우체국 등기 개인정보 73만명 유출…보이스피싱 등 2차 피해 우려 - 뉴스1",
+   "flags": [],
+   "ms": 851,
+   "id": "inc-2026-1201-001",
+   "domainAgeDays": 5782
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719425",
+   "status": 200,
+   "finalHost": "www.digitaltoday.co.kr",
+   "title": "인터넷우체국 개인정보 유출 73만명…당초 집계 6배 넘어 - 디지털투데이 (DigitalToday)",
+   "flags": [],
+   "ms": 1421,
+   "id": "inc-2026-1201-001",
+   "domainAgeDays": 4817
+  }
+ ]
+}
