@@ -1,0 +1,225 @@
+[
+ {
+  "id": "inc-2026-1201-006",
+  "title": "버라이즌, 6조 원대 Fidium 광케이블 인수 협상 보도",
+  "category": "MKT",
+  "severity": "low",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.04,
+  "source": "Light Reading",
+  "sourceUrl": "https://www.lightreading.com/fttx/verizon-in-talks-to-bulk-up-with-6b-fidium-fiber-buy",
+  "date": "2026-11-30",
+  "summary": "FT 보도를 인용해 버라이즌이 약 60억 달러에 광케이블 사업자 Fidium 인수를 협상 중이라고 전했다. 인수 시 약 150만 개 광 구축 지점이 추가되어 4,000만~5,000만 목표에 근접한다. 협상은 수주 내 결론 가능하나 무산되거나 다른 입찰자가 나올 수 있다.",
+  "tags": [
+   "telecom",
+   "m-and-a",
+   "fiber",
+   "verizon"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1201-005",
+  "title": "에릭슨 리포트: 2032년 5G 66억, 5G SA 가입 57% 전망",
+  "category": "TEL",
+  "severity": "low",
+  "country": "SE",
+  "countryName": "스웨덴",
+  "region": "Europe",
+  "lat": 59.33,
+  "lng": 18.07,
+  "source": "TelecomLead",
+  "sourceUrl": "https://telecomlead.com/6g/ericsson-mobility-report-global-5g-subscriptions-to-reach-6-6-billion-by-2032-6g-to-hit-590-million-as-telecom-investment-priorities-shift-128883",
+  "date": "2026-11-30",
+  "summary": "에릭슨 모빌리티 리포트는 2026년 3분기 5G 가입이 34억을 넘었고 2032년 66억에 이를 것으로 전망했다. 5G SA 가입은 21.2억에서 37.7억으로 늘고 약 100개 사업자가 SA를 상용화했다. 6G는 2030년경 상용화, 2032년 5.9억 가입으로 예상된다.",
+  "tags": [
+   "telecom",
+   "5g-sa",
+   "6g",
+   "market-outlook"
+  ],
+  "score": 33,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 15,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://theregister.com/networks/2026/11/30/ai-barely-dents-mobile-traffic-as-ericsson-warns-of-heavier-demands-ahead/5313321"
+  ],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "E"
+ },
+ {
+  "id": "inc-2026-1201-004",
+  "title": "에릭슨 모빌리티 리포트: 5G 34억, 6G 2032년 5.9억 가입 전망",
+  "category": "TCH",
+  "severity": "medium",
+  "country": "SE",
+  "countryName": "스웨덴",
+  "region": "Europe",
+  "lat": 59.33,
+  "lng": 18.07,
+  "source": "The Register",
+  "sourceUrl": "https://theregister.com/networks/2026/11/30/ai-barely-dents-mobile-traffic-as-ericsson-warns-of-heavier-demands-ahead/5313321",
+  "date": "2026-11-30",
+  "summary": "에릭슨 11월 보고서는 글로벌 5G 가입이 34억을 넘고 2032년 66억에 이를 것으로 전망했다. 생성형 AI 트래픽 비중은 18개월간 0.06%에서 0.31%로 5배 늘었고 업로드 비중이 더 높다. 6G는 2029년 초 표준 확정, 2030년경 상용화, 2032년 약 5.9억 가입으로 예상했다.",
+  "tags": [
+   "telecom",
+   "5g",
+   "6g",
+   "ai-traffic"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 15,
+   "domestic": 8
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://telecomlead.com/6g/ericsson-mobility-report-6g-subscriptions-to-reach-590-million-by-2032-as-ericsson-sees-commercial-launches-in-2030-128886"
+  ],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1201-003",
+  "title": "미 공군 클라우드 원 침해, 업데이트 차단·이전 중단",
+  "category": "INC",
+  "severity": "medium",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.0,
+  "source": "Security Affairs",
+  "sourceUrl": "https://securityaffairs.com/204136/security/air-force-cloud-one-breach-updates-blocked-migration-paused-scope-unknown.html",
+  "date": "2026-11-27",
+  "summary": "로이터 보도에 따르면 미 공군 Cloud One이 소프트웨어 결함을 통해 제어 영역까지 침해됐고 약 한 달 전 발견됐다. 업데이트가 차단되고 이전이 중단됐으며 피해 범위와 자료 유출 여부는 미확인이다.",
+  "tags": [
+   "government",
+   "cloud",
+   "espionage"
+  ],
+  "score": 46,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 15,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://securityaffairs.com/204136/security/air-force-cloud-one-breach-updates-blocked-migration-paused-scope-unknown.html",
+   "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1201-002",
+  "title": "Linux NFS 서버 NFS2ROOT(CVE-2026-99362, CVSS 9.8) 원격 root",
+  "category": "VUL",
+  "severity": "medium",
+  "country": "FR",
+  "countryName": "프랑스",
+  "region": "Europe",
+  "lat": 48.86,
+  "lng": 2.35,
+  "source": "Security Affairs",
+  "sourceUrl": "https://securityaffairs.com/204204/security/nfs2root-12-year-old-linux-nfs-flaw-gives-attackers-root.html",
+  "date": "2026-11-29",
+  "summary": "2014년 도입된 리눅스 커널 nfsd 힙 오버플로로 인증 없이 원격 root 획득이 가능하다(CVSS 9.8). ANSSI가 발견했고 OpenSec이 시연했으며 실제 악용은 확인되지 않았다. 6.12.117, 6.18.61, 7.3.2 등으로 패치해야 한다.",
+  "tags": [
+   "linux",
+   "kernel",
+   "rce"
+  ],
+  "score": 53,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 5,
+   "technical": 15,
+   "scale": 15,
+   "domestic": 8
+  },
+  "crossCheckUrls": [
+   "https://securityaffairs.com/204204/security/nfs2root-12-year-old-linux-nfs-flaw-gives-attackers-root.html",
+   "https://bugzilla.redhat.com/show_bug.cgi?id=2576719"
+  ],
+  "cves": [
+   "CVE-2026-99362"
+  ],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1201-001",
+  "title": "인터넷우체국 해킹 피해 73만 명으로 확대",
+  "category": "INC",
+  "severity": "critical",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "뉴스1",
+  "sourceUrl": "https://www.news1.kr/it-science/security-hacking/6371091",
+  "date": "2026-11-30",
+  "summary": "우정사업본부는 수취인 배달장소 변경서비스가 해킹돼 등기 이용자 약 73만 명의 이름·주소·전화번호가 유출됐다고 밝혔다. 앞서 알려진 11만 건에서 크게 늘었으며 보이스피싱·스미싱 등 2차 피해 주의가 당부됐다.",
+  "tags": [
+   "data-breach",
+   "public-sector",
+   "phishing",
+   "korea"
+  ],
+  "score": 77,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 15,
+   "technical": 12,
+   "scale": 15,
+   "domestic": 15
+  },
+  "followUpOf": "inc-2026-1130-002",
+  "crossCheckUrls": [
+   "https://www.news1.kr/it-science/security-hacking/6371091",
+   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719425"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ }
+]
