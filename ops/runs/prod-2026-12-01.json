@@ -1,11 +1,16 @@
 {
  "date": "2026-12-01",
  "mode": "RETRY",
- "status": "running",
- "startedKst": "2026-12-01T09:43:10+09:00",
- "lastStep": "beacon",
+ "status": "done",
  "writePath": "A",
- "error": "",
- "stepTimes": {"start": "09:43"},
- "preflight": "09:43 attempt1 found all tools (GitHub_MCP, Gmail, Google_Drive, PushNotification)"
+ "stepTimes": {"start": "09:43:10", "collected": "09:52:39", "published": "09:53:21", "pdfReady": "09:54:57", "sent": "09:55:18"},
+ "preflight": "09:43 attempt1 found all tools (GitHub_MCP, Gmail, Google_Drive, PushNotification)",
+ "collectors": ["kr:5 cand", "threat:8 cand", "industry:3 cand", "upgrade:2 rescued", "extra-kr:4", "extra-industry:1"],
+ "stats": {"candidates": 10, "added": 6, "total": 6, "threatIndex": 58, "threatLevel": "ELEVATED", "floors": {"korea>=4": 1, "telecom>=3": 3, "non-anglo>=3": 4}, "gaps": [{"floor": "korea>=4", "have": 1, "need": 4}], "missingCategories": ["REG"], "held": 10},
+ "delivery": {"sentAtKst": "2026-12-01 09:55", "delayed": false, "label": "정시"},
+ "pdf": "ok",
+ "push": "sent",
+ "email": "sent to 4",
+ "slack": "ok",
+ "errors": ["수집 기준 미달: total 6 < 14, korea 1/4 (rounds A,B done)", "타임라인 이탈: 수집 09:52, 앱 반영 09:53", "retry by mid watchdog"]
 }
