@@ -1,0 +1,356 @@
+{
+ "date": "2026-12-02",
+ "checkedAt": "2026-12-02T00:36:26+00:00",
+ "summary": {
+  "checked": 34,
+  "flagged": 2,
+  "dead": 2,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://www.lightreading.com/operations/eurobites-bt-dimetor-launch-cloud-based-drones-platform",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Eurobites: BT, Dimetor launch cloud-based drones platform",
+   "flags": [],
+   "ms": 137,
+   "id": "inc-2026-1202-014",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://wisevoter.com/world/us/2026/12/01/senate-bill-voluntary-telecom-cybersecurity-practices",
+   "status": 200,
+   "finalHost": "wisevoter.com",
+   "title": "Senate Calendar Lists Voluntary Telecom Cybersecurity Bill | Wisevoter",
+   "flags": [],
+   "ms": 282,
+   "id": "inc-2026-1202-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.commerce.senate.gov/press/rep/release/cruz-warner-introduce-bipartisan-bill-to-strengthen-telecommunications-cybersecurity/",
+   "status": 200,
+   "finalHost": "www.commerce.senate.gov",
+   "title": "Cruz, Warner Introduce Bipartisan Bill to Strengthen Telecommunications Cybersecurity - U.S. Senate ",
+   "flags": [],
+   "ms": 219,
+   "id": "inc-2026-1202-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.news1.kr/it-science/cc-newmedia/6372259",
+   "status": 200,
+   "finalHost": "www.news1.kr",
+   "title": "방미통위, 방송·미디어 AI 전환 속도…내년 100억 투입 - 뉴스1",
+   "flags": [],
+   "ms": 8436,
+   "id": "inc-2026-1202-012",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.ddaily.co.kr/page/view/2026120115440378265",
+   "status": 200,
+   "finalHost": "www.ddaily.co.kr",
+   "title": "&quot;AI 기술 선택은 방송사가&quot;&hellip;방송 AX, 현장 중심 지원 필요 - 디지털데일리",
+   "flags": [],
+   "ms": 4006,
+   "id": "inc-2026-1202-012",
+   "domainAgeDays": 7933
+  },
+  {
+   "url": "https://supple.kr/news/cmx4iabno38csqv7insrsb88y",
+   "status": 200,
+   "finalHost": "supple.kr",
+   "title": "방송산업도 AI 전환을…방미통위, AI 데이터 구축·활용 논의 - 서플",
+   "flags": [],
+   "ms": 1157,
+   "id": "inc-2026-1202-012",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.lightreading.com/5g/huawei-has-ai-ran-options-that-ericsson-and-nokia-lack",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Huawei has AI-RAN options that Ericsson and Nokia lack",
+   "flags": [],
+   "ms": 149,
+   "id": "inc-2026-1202-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.it-b.co.kr/news/articleView.html?idxno=90907",
+   "status": 200,
+   "finalHost": "www.it-b.co.kr",
+   "title": "‘5G 단독모드’ 통신 시대 열렸다…이통 3사, 전국망 서비스 개시 < 통신 < 뉴스 < 기사본문 - 아이티비즈",
+   "flags": [],
+   "ms": 1265,
+   "id": "inc-2026-1202-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.news1.kr/it-science/cc-newmedia/6370732",
+   "status": 0,
+   "finalHost": "www.news1.kr",
+   "title": "",
+   "flags": [
+    "net-error"
+   ],
+   "ms": 15144,
+   "id": "inc-2026-1202-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.g-enews.com/article/ICT/2026/11/2026113011060345603d7a510102_1",
+   "status": 200,
+   "finalHost": "www.g-enews.com",
+   "title": "이통3사, 5G SA 본격화…AI 사업 확대 나서 - 글로벌이코노믹",
+   "flags": [],
+   "ms": 2460,
+   "id": "inc-2026-1202-010",
+   "domainAgeDays": 4672
+  },
+  {
+   "url": "https://www.newsway.co.kr/news/view?ud=2026113016290841372",
+   "status": 200,
+   "finalHost": "www.newsway.co.kr",
+   "title": "상용화 7년 만에 대전환···통신 3사, SA 시대 열었다 - 뉴스웨이",
+   "flags": [],
+   "ms": 1276,
+   "id": "inc-2026-1202-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://m.inews24.com/v/2030945",
+   "status": 200,
+   "finalHost": "m.inews24.com",
+   "title": "&quot;KT 이어 SKT·LGU+ 가세&quot;⋯이통3사, 5G 단독모드 서비스 '본격화'(종합)",
+   "flags": [],
+   "ms": 358,
+   "id": "inc-2026-1202-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212213",
+   "status": 200,
+   "finalHost": "www.lcnews.co.kr",
+   "title": "SK텔레콤·LG유플러스, 5G 단독모드 전국 서비스 개시 < IT전자/테크/국방 < 산업(IT/과학) < POP < 기사본문 - 라이센스뉴스",
+   "flags": [],
+   "ms": 1699,
+   "id": "inc-2026-1202-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719426",
+   "status": 200,
+   "finalHost": "www.digitaltoday.co.kr",
+   "title": "통신3사, 이달부터 '최적요금제' 고지…개통 인증수단 확대 - 디지털투데이 (DigitalToday)",
+   "flags": [],
+   "ms": 1366,
+   "id": "inc-2026-1202-008",
+   "domainAgeDays": 4818
+  },
+  {
+   "url": "https://news.mtn.co.kr/article/2026120113541033503",
+   "status": 200,
+   "finalHost": "news.mtn.co.kr",
+   "title": "통신3사, 이달부터 최적요금제 안내…대포폰 부정개통 &#x27;원스트라이크 아웃&#x27; | MTN 머니투데이방송",
+   "flags": [],
+   "ms": 1286,
+   "id": "inc-2026-1202-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://view.asiae.co.kr/article/2026120108171043073",
+   "status": 200,
+   "finalHost": "view.asiae.co.kr",
+   "title": "&quot;더 저렴한 요금제 알려준다&quot;…정부 5대 통신정책 시행",
+   "flags": [],
+   "ms": 2195,
+   "id": "inc-2026-1202-008",
+   "domainAgeDays": 6630
+  },
+  {
+   "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290080",
+   "status": 200,
+   "finalHost": "www.ohmynews.com",
+   "title": "통신비 줄이고 대포폰 막는다... 최적요금제 고지·원스트라이크아웃 시행 - 오마이뉴스",
+   "flags": [],
+   "ms": 922,
+   "id": "inc-2026-1202-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.segye.com/newsView/20261201519703",
+   "status": 200,
+   "finalHost": "www.segye.com",
+   "title": "NH투자증권·한화생명… 금융권, 잇단 고객정보 유출 | 세계일보",
+   "flags": [],
+   "ms": 1480,
+   "id": "inc-2026-1202-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=209878",
+   "status": 200,
+   "finalHost": "www.dailysecu.com",
+   "title": "NH투자증권 5,102명·한화생명 288명 개인정보 유출 < 긴급속보 < 이슈 < 기사본문 - 데일리시큐",
+   "flags": [],
+   "ms": 1071,
+   "id": "inc-2026-1202-007",
+   "domainAgeDays": 5731
+  },
+  {
+   "url": "https://worktoday.co.kr/news/articleView.html?idxno=92995",
+   "status": 0,
+   "finalHost": "worktoday.co.kr",
+   "title": "",
+   "flags": [
+    "tls-error"
+   ],
+   "ms": 648,
+   "id": "inc-2026-1202-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.etoday.co.kr/news/view/2655405",
+   "status": 200,
+   "finalHost": "www.etoday.co.kr",
+   "title": "한화생명, 개인정보 유출 사고 발생⋯고객ㆍ설계사 등 288명 - 이투데이",
+   "flags": [],
+   "ms": 792,
+   "id": "inc-2026-1202-006",
+   "domainAgeDays": 6900
+  },
+  {
+   "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2317868",
+   "status": 200,
+   "finalHost": "www.daejonilbo.com",
+   "title": "한화생명서 개인정보 288명 유출… 보험업계 두 번째 해킹 사고 < 전체 < 경제/과학 < 기사본문 - 대전일보",
+   "flags": [],
+   "ms": 1700,
+   "id": "inc-2026-1202-006",
+   "domainAgeDays": 9323
+  },
+  {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147675",
+   "status": 200,
+   "finalHost": "www.boannews.com",
+   "title": "한화생명 개인정보 288명 유출... 고객·보험설계사 정보 빠져나가 < 긴급경보 < 사건·사고 < 기사본문 - 보안뉴스",
+   "flags": [],
+   "ms": 1393,
+   "id": "inc-2026-1202-006",
+   "domainAgeDays": 7841
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+   "flags": [],
+   "ms": 140,
+   "id": "inc-2026-1202-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://wisevoter.com/world/us/2026/12/01/cisa-warns-exploited-typo3-cms-flaw",
+   "status": 200,
+   "finalHost": "wisevoter.com",
+   "title": "CISA Warns of Exploited Typo3 Flaw | Wisevoter",
+   "flags": [],
+   "ms": 154,
+   "id": "inc-2026-1202-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/01/eset-tzrat-android-malware/",
+   "status": 200,
+   "finalHost": "www.helpnetsecurity.com",
+   "title": "TZRat Android malware turns on developer mode to spy on screens - Help Net Security",
+   "flags": [],
+   "ms": 401,
+   "id": "inc-2026-1202-004",
+   "domainAgeDays": 8321
+  },
+  {
+   "url": "https://cyberinsider.com/tzrat-android-malware-screen-spying/",
+   "status": 200,
+   "finalHost": "cyberinsider.com",
+   "title": "TZRat Android malware secretly livestreams victims’ screens",
+   "flags": [],
+   "ms": 118,
+   "id": "inc-2026-1202-004",
+   "domainAgeDays": 11114
+  },
+  {
+   "url": "https://securityaffairs.com/204464/cyber-crime/japans-energy-firm-jera-reports-data-breach-investigates-exposure-of-business-information.html",
+   "status": 200,
+   "finalHost": "securityaffairs.com",
+   "title": "Japan&#039;s Energy Firm JERA Reports Data Breach, Investigates Exposure of Business Information",
+   "flags": [],
+   "ms": 453,
+   "id": "inc-2026-1202-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://smartscope.blog/blog/jera-sunday-30-337-email-addresses-leaked-down-2026/",
+   "status": 200,
+   "finalHost": "smartscope.blog",
+   "title": "JERAサンデイのメールアドレス30,337件が流出：約11万件から確定件数へ、流出した情報・含まれない情報・arara名義のメールを受け取った人がすることをJERAの発表で整理 - SmartSco",
+   "flags": [],
+   "ms": 254,
+   "id": "inc-2026-1202-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA - SecurityWeek",
+   "flags": [],
+   "ms": 208,
+   "id": "inc-2026-1202-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/exploitation-hits-rejetto-hfs-vulnerability-discovered-by-ai/amp/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Amplifier Security Emerges From Stealth With AI Copilot, Human-in-the-Loop Automation - SecurityWeek",
+   "flags": [],
+   "ms": 2510,
+   "id": "inc-2026-1202-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+   "status": 200,
+   "finalHost": "nvd.nist.gov",
+   "title": "NVD - Home",
+   "flags": [],
+   "ms": 338,
+   "id": "inc-2026-1202-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.jpcert.or.jp/english/at/2026/at260036.html",
+   "status": 200,
+   "finalHost": "www.jpcert.or.jp",
+   "title": "Alert Regarding OS Command Injection Vulnerability (CVE-2026-125615) in Movable Type",
+   "flags": [],
+   "ms": 801,
+   "id": "inc-2026-1202-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.rescana.com/post/movable-type-cve-2026-125615-unauthenticated-command-injection-under-active-attack-update-now",
+   "status": 200,
+   "finalHost": "www.rescana.com",
+   "title": "Movable Type CVE-2026-125615 Unauthenticated Command Injection Under Active Attack: Update Now | Res",
+   "flags": [],
+   "ms": 208,
+   "id": "inc-2026-1202-001",
+   "domainAgeDays": null
+  }
+ ]
+}
