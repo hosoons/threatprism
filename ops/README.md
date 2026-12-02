@@ -34,4 +34,4 @@
 | `VERSION`, `CHANGELOG.md` | app version (shown in the app settings) and rollback reference commits |
 | `ops/runs/` | run logs and test-run reports |
 
-Secrets are never stored here: the Slack webhook lives only in the scheduled task prompt and in GitHub Secrets; subscribers live in the Google Sheet.
+Secrets are never stored here: scheduled tasks post to Slack through the connector (no webhook); the PDF workflow webhooks live only in GitHub Secrets; subscribers live in the Google Sheet.

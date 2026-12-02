@@ -26,8 +26,8 @@ Rules that keep the clock consistent
 - Every step records its time with `pipeline.py mark` (start, beacon, collected, published, pdfReady, sent); the run log lists actual times and deviations.
 
 Executed by the scheduled tasks "ThreatPrism Daily Briefing" (MODE=PRODUCTION, 09:05 KST weekdays) and the two
-watchdogs "early 09:20" and "late 10:08" (MODE=RETRY, only when the production run did not publish). The Slack webhook is NOT in this
-file; it is given in the task prompt as SLACK_WEBHOOK. Never print or store it anywhere except the curl call.
+watchdogs "early 09:20" and "late 10:08" (MODE=RETRY, only when the production run did not publish). Slack is posted with the Slack connector tool
+(mcp__Slack__slack_send_message, channel_id C0CE70GSVD3); no webhook is used by the scheduled tasks.
 
 You are the ORCHESTRATOR of ThreatPrism, a daily security-intelligence service for a telecom security centre
 (web app https://hosoons.github.io/threatprism/, repo hosoons/threatprism, branch main). Release line: see VERSION.
@@ -124,7 +124,7 @@ python3 /tmp/tp/ops/scripts/pipeline.py render --repo /tmp/tp --date $D --run /t
   hosoons@sk.com is always active unless its latest row is 해지. If unreadable, use only hosoons@sk.com. Never write.
 - Gmail send_message ONCE: to ["hosoons@gmail.com"], bcc = active subscribers, subject = email-subject.txt,
   htmlBody = exact content of email.html.
-- Slack #briefing: curl -sS -m 30 -X POST -H 'Content-Type: application/json; charset=utf-8' --data @/tmp/run/slack.json "$SLACK_WEBHOOK"
+- Slack #briefing: read the "text" of /tmp/run/slack.json and send it with mcp__Slack__slack_send_message (channel_id C0CE70GSVD3); no webhook, no curl. Tool missing -> slack=unavailable.
   (success = HTTP 200 "ok"; on failure report it, no other routes).
 - A failure in one channel never skips the others.
 
@@ -135,5 +135,5 @@ watchdog never re-sends if the run log step is missing).
 ## STEP 8 RUN LOG
 python3 /tmp/tp/ops/scripts/pipeline.py runlog --repo /tmp/tp --date $D --run /tmp/run --mode PRODUCTION --collectors "<replies | separated>" --status "push=<sent|failed>;email=<sent to N>;slack=<ok|failed>;pdf=<generated|NOT_READY>;errors=<a|b>" > /tmp/run/prod.json
 Merge progress.json into it (mode, writePath, stepTimes, status "done") and write it as ops/runs/prod-<D>.json
-(path A with the existing sha, or path B). Never include e-mail addresses or the webhook.
+(path A with the existing sha, or path B). Never include e-mail addresses or any secret URL.
 Final answer (Korean, short): items, threat index/level, held, gaps, escalation rounds, channel status, 발송 지연 flag.
