@@ -41,7 +41,10 @@ fi
 
 push_retry() {
   for i in 1 2 3; do
-    if git pull --rebase origin main && git push origin HEAD:main; then return 0; fi
+    # -X theirs during a rebase keeps OUR replayed commit (reports/ files) on conflict
+    if git pull --rebase -X theirs origin main && git push origin HEAD:main; then return 0; fi
+    # a failed rebase leaves unmerged files and breaks every later retry: clean up first
+    git rebase --abort 2>/dev/null || true
     sleep 5
   done
   return 1
