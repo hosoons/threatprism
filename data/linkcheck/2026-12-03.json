@@ -1,0 +1,314 @@
+{
+ "date": "2026-12-03",
+ "checkedAt": "2026-12-03T00:36:27+00:00",
+ "summary": {
+  "checked": 30,
+  "flagged": 1,
+  "dead": 1,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://www.lightreading.com/5g/verizon-teams-with-boldyn-to-bring-5g-to-nyc-subway-tunnels",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Verizon teams with Boldyn to bring 5G to NYC subway tunnels",
+   "flags": [],
+   "ms": 105,
+   "id": "inc-2026-1203-017",
+   "domainAgeDays": 9877
+  },
+  {
+   "url": "https://www.gov.uk/government/news/tech-companies-urged-to-step-up-action-to-protect-brits-from-online-scams",
+   "status": 200,
+   "finalHost": "www.gov.uk",
+   "title": "Tech companies urged to step up action to protect Brits from online scams - GOV.UK",
+   "flags": [],
+   "ms": 934,
+   "id": "inc-2026-1203-016",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Anthropic Encryption Attack Targets PQC - SecurityWeek",
+   "flags": [],
+   "ms": 210,
+   "id": "inc-2026-1203-015",
+   "domainAgeDays": 9022
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+   "flags": [],
+   "ms": 318,
+   "id": "inc-2026-1203-015",
+   "domainAgeDays": 8346
+  },
+  {
+   "url": "https://www.lightreading.com/optical-networking/ntt-1finity-and-nec-to-develop-commercial-open-apn-controller-in-2027",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "NTT, 1Finity, NEC to build optical network controllers in 2027",
+   "flags": [],
+   "ms": 107,
+   "id": "inc-2026-1203-014",
+   "domainAgeDays": 9877
+  },
+  {
+   "url": "https://www.lightreading.com/regulatory-politics/fcc-clears-verizon-s-copper-shutdown-in-nine-states-with-more-pending",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "FCC clears Verizon's copper shutdown in nine states",
+   "flags": [],
+   "ms": 104,
+   "id": "inc-2026-1203-013",
+   "domainAgeDays": 9877
+  },
+  {
+   "url": "https://www.lightreading.com/operations/eurobites-deutsche-telekom-completes-double-deal-in-poland",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Eurobites: Deutsche Telekom completes double-deal in Poland",
+   "flags": [],
+   "ms": 95,
+   "id": "inc-2026-1203-012",
+   "domainAgeDays": 9877
+  },
+  {
+   "url": "https://irish-presidency.consilium.europa.eu/en/news/results-of-the-transport-telecommunications-and-energy-council-telecoms-1-december-2026/",
+   "status": 200,
+   "finalHost": "irish-presidency.consilium.europa.eu",
+   "title": "Results of the Transport, Telecommunications and Energy Council (Telecoms), 1 December 2026",
+   "flags": [],
+   "ms": 527,
+   "id": "inc-2026-1203-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-recent-advances-in-cryptographic-and-cybersecurity-capabilities/",
+   "status": 200,
+   "finalHost": "www.whitehouse.gov",
+   "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities &#8211; The White",
+   "flags": [],
+   "ms": 52,
+   "id": "inc-2026-1203-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+   "status": 200,
+   "finalHost": "www.theregister.com",
+   "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+   "flags": [],
+   "ms": 220,
+   "id": "inc-2026-1203-010",
+   "domainAgeDays": 11111
+  },
+  {
+   "url": "https://www.securitymagazine.com/articles/102759-nsa-urges-immediate-transition-post-quantum-cryptography",
+   "status": 200,
+   "finalHost": "www.securitymagazine.com",
+   "title": "NSA Urges “Immediate Transition” to Post-Quantum Cryptography | Security Magazine",
+   "flags": [],
+   "ms": 574,
+   "id": "inc-2026-1203-010",
+   "domainAgeDays": 10583
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261201000358",
+   "status": 200,
+   "finalHost": "www.newspim.com",
+   "title": "[특징주] 금융권 잇단 해킹에 보안주 강세…아이씨티케이 22% 급등",
+   "flags": [],
+   "ms": 1583,
+   "id": "inc-2026-1203-009",
+   "domainAgeDays": 8632
+  },
+  {
+   "url": "https://zdnet.co.kr/view/?no=20261202104644",
+   "status": 200,
+   "finalHost": "zdnet.co.kr",
+   "title": "5G 기지국으로 드론 감지...KT, 도심서 비행 추적 - ZDNet korea",
+   "flags": [],
+   "ms": 2514,
+   "id": "inc-2026-1203-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://news.mtn.co.kr/article/2026120210385618199",
+   "status": 200,
+   "finalHost": "news.mtn.co.kr",
+   "title": "KT, 5G 기지국 기반 드론 탐지 기술 실증…&quot;도심서 비행 경로 추적&quot; | MTN 머니투데이방송",
+   "flags": [],
+   "ms": 1490,
+   "id": "inc-2026-1203-008",
+   "domainAgeDays": 8661
+  },
+  {
+   "url": "https://helpnetsecurity.com/2026/12/02/zscaler-iot-malware-attacks-report",
+   "status": 200,
+   "finalHost": "www.helpnetsecurity.com",
+   "title": "Two device types account for more than 93% of targeted IoT attacks - Help Net Security",
+   "flags": [],
+   "ms": 1034,
+   "id": "inc-2026-1203-007",
+   "domainAgeDays": 8322
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261202001043",
+   "status": 200,
+   "finalHost": "www.newspim.com",
+   "title": "금융권 연말 보안점검 2단계 돌입 '속도전'…금감원도 인력 긴급 수혈",
+   "flags": [],
+   "ms": 1329,
+   "id": "inc-2026-1203-006",
+   "domainAgeDays": 8632
+  },
+  {
+   "url": "https://biz.heraldcorp.com/article/10956070",
+   "status": 200,
+   "finalHost": "biz.heraldcorp.com",
+   "title": "금융권 해킹 확산에 금감원 긴급점검반 구성…인력도 보강 - 헤럴드경제",
+   "flags": [],
+   "ms": 1566,
+   "id": "inc-2026-1203-006",
+   "domainAgeDays": 5294
+  },
+  {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72340",
+   "status": 200,
+   "finalHost": "www.boho.or.kr",
+   "title": "보안공지 > 알림마당 : KISA 보호나라&KrCERT/CC",
+   "flags": [],
+   "ms": 1555,
+   "id": "inc-2026-1203-005",
+   "domainAgeDays": 8667
+  },
+  {
+   "url": "https://computingforgeeks.com/openssl-4-1-1-security-release/",
+   "status": 200,
+   "finalHost": "computingforgeeks.com",
+   "title": "OpenSSL 4.1.1 Fixes 16 CVEs: Who Is Affected and How to Patch | ComputingForGeeks",
+   "flags": [],
+   "ms": 458,
+   "id": "inc-2026-1203-005",
+   "domainAgeDays": 4338
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "HPE warns of hardcoded credentials in Networking COP platform",
+   "flags": [],
+   "ms": 349,
+   "id": "inc-2026-1203-004",
+   "domainAgeDays": 8346
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+   "flags": [],
+   "ms": 103,
+   "id": "inc-2026-1203-004",
+   "domainAgeDays": 5880
+  },
+  {
+   "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US",
+   "status": 200,
+   "finalHost": "support.hpe.com",
+   "title": "",
+   "flags": [],
+   "ms": 2679,
+   "id": "inc-2026-1203-004",
+   "domainAgeDays": 11576
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Canada says AI-driven attack breached its export permit system",
+   "flags": [],
+   "ms": 338,
+   "id": "inc-2026-1203-003",
+   "domainAgeDays": 8346
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Hackers Breach Canada&#39;s Military Export Permit System in Suspected AI-Assisted Attack",
+   "flags": [],
+   "ms": 50,
+   "id": "inc-2026-1203-003",
+   "domainAgeDays": 5880
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
+   "status": 200,
+   "finalHost": "www.aljazeera.com",
+   "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks | Cybercrime News | Al Jaz",
+   "flags": [],
+   "ms": 198,
+   "id": "inc-2026-1203-003",
+   "domainAgeDays": 11191
+  },
+  {
+   "url": "https://www.news1.kr/politics/assembly/6374184",
+   "status": 200,
+   "finalHost": "www.news1.kr",
+   "title": "주진우 &quot;인제대·부산대 등 대학 18곳서 6.8만개 계정 정보 유출&quot; - 뉴스1",
+   "flags": [],
+   "ms": 886,
+   "id": "inc-2026-1203-002",
+   "domainAgeDays": 5784
+  },
+  {
+   "url": "https://biz.heraldcorp.com/article/10956935",
+   "status": 200,
+   "finalHost": "biz.heraldcorp.com",
+   "title": "주진우 “대학 18곳서 해킹 피해…6만8644개 개인정보 유출” - 헤럴드경제",
+   "flags": [],
+   "ms": 1288,
+   "id": "inc-2026-1203-002",
+   "domainAgeDays": 5294
+  },
+  {
+   "url": "https://www.sisajournal.com/news/articleView.html?idxno=396079",
+   "status": 200,
+   "finalHost": "www.sisajournal.com",
+   "title": "대학교 18곳서 6만8000개 계정 개인정보 유출…주진우 “해킹 근원지 찾아야” < 국회/정당 < 정치 < 기사본문 - 시사저널",
+   "flags": [],
+   "ms": 1756,
+   "id": "inc-2026-1203-002",
+   "domainAgeDays": 5866
+  },
+  {
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+   "status": 200,
+   "finalHost": "www.microsoft.com",
+   "title": "Threat actors use AI-assisted framework to target Linux systems | Microsoft Security Blog",
+   "flags": [],
+   "ms": 866,
+   "id": "inc-2026-1203-001",
+   "domainAgeDays": 12998
+  },
+  {
+   "url": "https://cybersecuritynews.com/microsoft-warns-cyberstrikeai/",
+   "status": 520,
+   "finalHost": "cybersecuritynews.com",
+   "title": "",
+   "flags": [
+    "http-520"
+   ],
+   "ms": 91,
+   "id": "inc-2026-1203-001",
+   "domainAgeDays": 7075
+  }
+ ]
+}
