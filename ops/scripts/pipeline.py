@@ -616,7 +616,13 @@ def cmd_render(a):
     if lvl:
         sl.append(f"_위협지수 안내: {lvl}_")
     sl.append(APP)
-    dump({"text": "\n".join(sl)}, os.path.join(run, "slack.json"))
+    # The Slack connector (mcp__Slack__slack_send_message) takes standard Markdown: **bold** -> bold,
+    # *x* -> italic, [label](url) -> link. Convert from webhook mrkdwn so headings stay bold.
+    import re as _re
+    sl_text = "\n".join(sl)
+    sl_text = _re.sub(r"\*([^*\n]+)\*", r"**\1**", sl_text)
+    sl_text = _re.sub(r"<(https?://[^|>\s]+)\|([^>]+)>", r"[\2](\1)", sl_text)
+    dump({"text": sl_text}, os.path.join(run, "slack.json"))
     # email html (no images, bgcolor only)
     rows = "".join(
         f'<tr><td valign="top" style="width:76px;padding:3px 0;color:#1e3a8a;font-weight:bold">{e(l.partition(":")[0].strip())}</td>'
