@@ -871,6 +871,16 @@ select, input[type="time"] {
   border-color: var(--accent);
 }
 
+
+/* --- Report download --- */
+.rpt-row { display:flex; gap:10px; flex-wrap:wrap; }
+.rpt-btn { flex:1 1 140px; font-family:var(--font-display); font-size:calc(13px * var(--fs, 1)); font-weight:600; padding:12px 14px; background:var(--card); color:var(--text); border:1px solid var(--border-light); border-radius:var(--radius-sm); cursor:pointer; }
+.rpt-btn:hover { border-color:var(--accent); }
+.rpt-sel { width:100%; margin:6px 0 12px; padding:10px; font-size:calc(14px * var(--fs, 1)); background:var(--card); color:var(--text); border:1px solid var(--border-light); border-radius:var(--radius-sm); }
+.rpt-act { display:flex; gap:8px; }
+.rpt-act a, .rpt-act button { flex:1; text-align:center; text-decoration:none; font-family:var(--font-display); font-size:calc(13px * var(--fs, 1)); padding:10px; border-radius:var(--radius-sm); border:1px solid var(--border-light); background:var(--card); color:var(--text); cursor:pointer; }
+.rpt-act a.primary { background:var(--accent); color:#000; border-color:var(--accent); font-weight:700; }
+
 /* --- Detail Modal --- */
 .modal-overlay {
   position: fixed;
@@ -1030,6 +1040,11 @@ select, input[type="time"] {
     <div class="section-title">7일 추이</div>
     <div class="chart-container"><canvas id="trendChart"></canvas></div>
     <div class="chart-note">점선 구간 = 수집 데이터가 없는 날(주말·휴일·미게시)</div>
+    <div class="section-title">📥 리포트 PDF 받기</div>
+    <div class="rpt-row">
+      <button class="rpt-btn" onclick="openReportPicker('daily')">📄 데일리 리포트</button>
+      <button class="rpt-btn" onclick="openReportPicker('weekly')">📑 위클리 리포트</button>
+    </div>
   </section>
 
   <!-- Map -->
@@ -1179,7 +1194,7 @@ select, input[type="time"] {
     <div class="settings-section">
       <h3>ℹ️ 정보</h3>
       <div class="setting-row">
-        <div class="setting-label">ThreatPrism v1.9.8</div>
+        <div class="setting-label">ThreatPrism v1.9.9</div>
         <div class="setting-value">Claude Scheduled Task 기반</div>
       </div>
       <div class="setting-row">
@@ -1195,6 +1210,19 @@ select, input[type="time"] {
 </main>
 
 <!-- Detail Modal -->
+<div class="modal-overlay" id="rptOverlay" onclick="if(event.target===this)closeReportPicker()">
+  <div class="modal-content">
+    <div class="modal-handle"></div>
+    <div class="modal-title" id="rptTitle">리포트</div>
+    <div class="modal-body" id="rptHint">날짜를 선택하세요.</div>
+    <select class="rpt-sel" id="rptSel" onchange="updateReportLinks()"></select>
+    <div class="rpt-act">
+      <a class="primary" id="rptDown" href="#" download>다운로드</a>
+      <a id="rptOpen" href="#" target="_blank" rel="noopener">열기</a>
+      <button onclick="closeReportPicker()">닫기</button>
+    </div>
+  </div>
+</div>
 <div class="modal-overlay" id="modalOverlay">
   <div class="modal-content" id="modalContent">
     <div class="modal-handle"></div>
@@ -2809,6 +2837,37 @@ init();
 window.subscribeEmail = subscribeEmail;
 window.unsubscribeEmail = unsubscribeEmail;
 })();
+
+// ---- Report PDF picker (reports/index.json is written by tools/make_report_index.py) ----
+let _rptIdx = null, _rptKind = 'daily';
+async function openReportPicker(kind) {
+  _rptKind = kind;
+  const sel = document.getElementById('rptSel');
+  document.getElementById('rptTitle').textContent = kind === 'daily' ? '데일리 리포트 받기' : '위클리 리포트 받기';
+  document.getElementById('rptOverlay').classList.add('open');
+  try {
+    if (!_rptIdx) { const r = await fetch('reports/index.json?v=' + Date.now(), {cache:'no-store'}); _rptIdx = await r.json(); }
+  } catch (e) { _rptIdx = null; }
+  const list = _rptIdx ? _rptIdx[kind] : [];
+  sel.innerHTML = '';
+  list.forEach((it, i) => {
+    const o = document.createElement('option');
+    o.value = it.file;
+    o.textContent = kind === 'daily' ? it.date + (i === 0 ? ' (최신)' : '') : it.from + ' ~ ' + it.to + (i === 0 ? ' (최신)' : '');
+    sel.appendChild(o);
+  });
+  document.getElementById('rptHint').textContent = list.length ? (kind === 'daily' ? '일자를 선택하세요. 휴일·주말은 리포트가 없습니다.' : '주간 기간을 선택하세요.') : '받을 수 있는 리포트가 아직 없습니다.';
+  updateReportLinks();
+}
+function updateReportLinks() {
+  const f = document.getElementById('rptSel').value;
+  ['rptDown', 'rptOpen'].forEach(id => {
+    const a = document.getElementById(id);
+    a.href = f || '#'; a.style.pointerEvents = f ? '' : 'none'; a.style.opacity = f ? '' : '.4';
+  });
+  if (f) document.getElementById('rptDown').setAttribute('download', f.split('/').pop());
+}
+function closeReportPicker() { document.getElementById('rptOverlay').classList.remove('open'); }
 </script>
 
 </body></html>

@@ -50,6 +50,7 @@ push_retry() {
   return 1
 }
 
+python3 tools/make_report_index.py .   # list of PDFs for the web app download buttons
 git add reports/
 if ! git diff --cached --quiet; then
   git commit -m "Report: $MODES $D"
