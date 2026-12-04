@@ -1037,7 +1037,7 @@ select, input[type="time"] {
     <div class="alert-list" id="alertList">
       <div class="loading-spinner"><div class="spinner"></div> 데이터를 불러오는 중...</div>
     </div>
-    <div class="section-title">7일 추이</div>
+    <div class="section-title" id="trendTitle">7일 추이</div>
     <div class="chart-container"><canvas id="trendChart"></canvas></div>
     <div class="chart-note">점선 구간 = 수집 데이터가 없는 날(주말·휴일·미게시)</div>
     <div class="section-title">📥 리포트 PDF 받기</div>
@@ -1194,7 +1194,7 @@ select, input[type="time"] {
     <div class="settings-section">
       <h3>ℹ️ 정보</h3>
       <div class="setting-row">
-        <div class="setting-label">ThreatPrism v1.9.9</div>
+        <div class="setting-label">ThreatPrism v1.9.10</div>
         <div class="setting-value">Claude Scheduled Task 기반</div>
       </div>
       <div class="setting-row">
@@ -1813,11 +1813,19 @@ function renderTrendChart() {
   // and counts ALL incidents per collection day — it must not be limited by the Today filter.
   const endStr = viewMode === 'today' ? getTodayKey() : (dateRange.to || getToday());
   const endDate = new Date(endStr + 'T00:00:00Z');
+  // default 7 days; with a custom range on the Cumulative tab the chart spans that range (max 366 days)
+  let nDays = 7;
+  if (viewMode === 'cumulative' && (dateRange.from || dateRange.to)) {
+    const startDate = new Date((dateRange.from || getEarliestDate()) + 'T00:00:00Z');
+    nDays = Math.min(366, Math.max(1, Math.round((endDate - startDate) / 86400000) + 1));
+  }
   const last7 = [];
-  for (let i=6;i>=0;i--) {
+  for (let i=nDays-1;i>=0;i--) {
     const d = new Date(endDate.getTime() - i*86400000);
     last7.push(d.toISOString().slice(0,10));
   }
+  const ttl = document.getElementById('trendTitle');
+  if (ttl) ttl.textContent = nDays === 7 ? '7일 추이' : nDays + '일 추이 (' + last7[0].slice(5) + ' ~ ' + last7[nDays-1].slice(5) + ')';
   const trendBase = (viewMode === 'cumulative' && (dateRange.from || dateRange.to)) ? getFilteredIncidents() : allIncidents;
   // days with no collection at all (weekend, holiday, unpublished run) are gaps, not "0 incidents"
   const collectedDays = new Set(allIncidents.map(collectedKey));
@@ -1839,7 +1847,7 @@ function renderTrendChart() {
         borderColor: cat.color,
         backgroundColor: cat.color + '20',
         borderWidth: 2,
-        pointRadius: 3,
+        pointRadius: nDays > 31 ? 0 : 3,
         pointBackgroundColor: cat.color,
         tension: 0,
         spanGaps: true,
@@ -1852,7 +1860,7 @@ function renderTrendChart() {
       maintainAspectRatio: false,
       plugins: { legend: { display: true, position:'bottom', labels:{ color: textColor, font:{family:'Outfit',size:fsz(10)}, boxWidth:10, padding:8 } } },
       scales: {
-        x: { grid:{color:gridColor}, ticks:{color:textColor, font:{family:'JetBrains Mono',size:fsz(10)}} },
+        x: { grid:{color:gridColor}, ticks:{color:textColor, maxRotation:0, autoSkip:true, maxTicksLimit:12, font:{family:'JetBrains Mono',size:fsz(10)}} },
         y: { beginAtZero:true, grid:{color:gridColor}, ticks:{color:textColor, font:{family:'JetBrains Mono',size:fsz(10)}, stepSize:1} }
       },
       interaction: { intersect:false, mode:'index' }
