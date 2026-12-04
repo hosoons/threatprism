@@ -80,7 +80,7 @@ def world_map(items):
     here = os.path.dirname(os.path.abspath(__file__))
     world = load(os.path.join(here, "world110.json"), [])
     if not world: return ""
-    W, H, LAT0, LAT1 = 1000, 390, 80.0, -48.0
+    W, H, LAT0, LAT1 = 1000, 395, 84.0, -58.0   # 2.78 px/deg on both axes; 84N keeps Greenland/Arctic Canada, -58 keeps Tierra del Fuego
     def px(lon, lat): return (lon + 180) / 360 * W, (LAT0 - lat) / (LAT0 - LAT1) * H
     top, cnt = {}, collections.Counter()
     for i in items:
@@ -89,8 +89,17 @@ def world_map(items):
         cnt[c] += 1
         if c not in top or SEVRANK.get(i.get("severity"), 0) > SEVRANK.get(top[c], 0): top[c] = i.get("severity")
     def ring(r):
-        pts = [px(x, y) for x, y in r]
-        return "M" + "L".join(f"{a:.0f},{b:.0f}" for a, b in pts) + "Z"
+        # unwrap longitudes across the antimeridian (Russia/Chukotka, Fiji, Antarctica jump 180 -> -180
+        # and otherwise draw a horizontal band across the whole map); draw shifted copies, the svg clips them
+        lons = [r[0][0]]
+        for x, _ in r[1:]:
+            lons.append(lons[-1] + ((x - lons[-1] + 180) % 360) - 180)
+        shifts = (0, -360, 360) if (max(lons) > 180 or min(lons) < -180) else (0,)
+        out = ""
+        for sh in shifts:
+            pts = [px(lo + sh, y) for lo, (_, y) in zip(lons, r)]
+            out += "M" + "L".join(f"{a:.0f},{b:.0f}" for a, b in pts) + "Z"
+        return out
     paths = ""
     for f in world:
         g = f["g"]; polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
