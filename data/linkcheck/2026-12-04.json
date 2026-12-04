@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-04",
+ "checkedAt": "2026-12-04T00:39:03+00:00",
+ "summary": {
+  "checked": 28,
+  "flagged": 1,
+  "dead": 1,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://www.lightreading.com/ai-machine-learning/t-mobile-connects-talking-robots-in-latest-ai-ran-test-with-nokia-and-nvidia",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "T-Mobile connects talking robots in latest AI-RAN test",
+   "flags": [],
+   "ms": 142,
+   "id": "inc-2026-1204-015",
+   "domainAgeDays": 9878
+  },
+  {
+   "url": "https://www.lightreading.com/regulatory-politics/spacex-grain-spectrum-buy-under-fire-from-att-and-ukrainian-groups",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "AT&T and Ukrainian groups oppose SpaceX's Grain spectrum buy",
+   "flags": [],
+   "ms": 135,
+   "id": "inc-2026-1204-014",
+   "domainAgeDays": 9878
+  },
+  {
+   "url": "https://www.telecompaper.com/news/millicom-completes-entel-peru-buy-expands-to-13-latam-markets--1590621",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "Millicom completes Entel Peru buy, expands to 13 LatAm markets - Telecompaper",
+   "flags": [],
+   "ms": 630,
+   "id": "inc-2026-1204-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecomtv.com/content/access-evolution/millicom-tigo-completes-acquisition-of-entel-peru-strengthening-its-regional-footprint-across-13-markets-56798/",
+   "status": 200,
+   "finalHost": "www.telecomtv.com",
+   "title": "Millicom (Tigo) completes acquisition of Entel Peru, strengthening its regional footprint across 13 ",
+   "flags": [],
+   "ms": 651,
+   "id": "inc-2026-1204-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.lightreading.com/satellite/viettel-fpt-telecom-roll-out-starlink-internet-services-in-vietnam",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Viettel, FPT Telecom roll out Starlink services in Vietnam",
+   "flags": [],
+   "ms": 139,
+   "id": "inc-2026-1204-012",
+   "domainAgeDays": 9878
+  },
+  {
+   "url": "https://csrc.nist.gov/News/2026/csf-2-0-semiconductor-manufacturing-profile",
+   "status": 200,
+   "finalHost": "csrc.nist.gov",
+   "title": "CSF 2.0 Semiconductor Manufacturing Profile | CSRC",
+   "flags": [],
+   "ms": 483,
+   "id": "inc-2026-1204-011",
+   "domainAgeDays": 10654
+  },
+  {
+   "url": "https://csrc.nist.gov/news/2026",
+   "status": 200,
+   "finalHost": "csrc.nist.gov",
+   "title": "Updates | CSRC",
+   "flags": [],
+   "ms": 514,
+   "id": "inc-2026-1204-011",
+   "domainAgeDays": 10654
+  },
+  {
+   "url": "https://www.vodafone.com/news/newsroom/public-policy/eu-eib-expansion",
+   "status": 200,
+   "finalHost": "www.vodafone.com",
+   "title": "EU and EIB Back Vodafone with €433 Million to Expand Digital Connectivity Across Africa – Vodafone",
+   "flags": [],
+   "ms": 1516,
+   "id": "inc-2026-1204-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Governments and Tech Giants Urge Transition to PQC",
+   "flags": [],
+   "ms": 168,
+   "id": "inc-2026-1204-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://news.mtn.co.kr/article/2026120315421014654",
+   "status": 200,
+   "finalHost": "news.mtn.co.kr",
+   "title": "개인정보위 예산 50% 늘었다...사고 예방·피해 구제에 무게 | MTN 머니투데이방송",
+   "flags": [],
+   "ms": 1129,
+   "id": "inc-2026-1204-008",
+   "domainAgeDays": 8662
+  },
+  {
+   "url": "https://www.segye.com/newsView/20261203515483",
+   "status": 200,
+   "finalHost": "www.segye.com",
+   "title": "개인정보위, 43억원 들여 ‘개인정보 예방 체계’ 구축…유출 신고 포상금 94억원 | 세계일보",
+   "flags": [],
+   "ms": 923,
+   "id": "inc-2026-1204-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://m.inews24.com/v/2033592",
+   "status": 200,
+   "finalHost": "m.inews24.com",
+   "title": "개보위, 내년 예산 1099억원 확정⋯국회서 103억원 증액",
+   "flags": [],
+   "ms": 542,
+   "id": "inc-2026-1204-008",
+   "domainAgeDays": 9950
+  },
+  {
+   "url": "https://www.nokia.com/newsroom/nokia-study-finds-ai-agents-now-instigating-network-attacks-as-threats-broaden/",
+   "status": 403,
+   "finalHost": "www.nokia.com",
+   "title": "",
+   "flags": [
+    "http-403"
+   ],
+   "ms": 288,
+   "id": "inc-2026-1204-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.lightreading.com/wireless/eurobites-deutsche-telekom-tests-nokia-s-auto-adjusting-antenna",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Eurobites: Deutsche Telekom tests Nokia's auto-adjusting antenna",
+   "flags": [],
+   "ms": 66,
+   "id": "inc-2026-1204-007",
+   "domainAgeDays": 9878
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "flags": [],
+   "ms": 121,
+   "id": "inc-2026-1204-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://securityweek.com/ai-platform-cairn-abused-to-hack-over-100-organizations",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "AI Platform Cairn Abused to Hack Over 100 Organizations - SecurityWeek",
+   "flags": [],
+   "ms": 15327,
+   "id": "inc-2026-1204-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/03/chinese-orb-proxy-network-rebuilt/",
+   "status": 200,
+   "finalHost": "www.helpnetsecurity.com",
+   "title": "Twice-exposed Chinese proxy network resurfaces and leaves familiar clues behind - Help Net Security",
+   "flags": [],
+   "ms": 557,
+   "id": "inc-2026-1204-005",
+   "domainAgeDays": 8323
+  },
+  {
+   "url": "https://blog.talosintelligence.com/uat-7810/",
+   "status": 200,
+   "finalHost": "blog.talosintelligence.com",
+   "title": "UAT-7810 continues building ORB networks using new malware",
+   "flags": [],
+   "ms": 111,
+   "id": "inc-2026-1204-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.etnews.com/20261202000471",
+   "status": 200,
+   "finalHost": "www.etnews.com",
+   "title": "삼성화재 위탁업체 메타엠 해킹…고객 18명 휴대전화번호 유출 - 전자신문",
+   "flags": [],
+   "ms": 746,
+   "id": "inc-2026-1204-004",
+   "domainAgeDays": 10126
+  },
+  {
+   "url": "https://www.dt.co.kr/article/12098534",
+   "status": 200,
+   "finalHost": "www.dt.co.kr",
+   "title": "삼성화재 위탁업체 고객정보 18건 유출…“재발 방지에 최선” | 디지털타임스",
+   "flags": [],
+   "ms": 1402,
+   "id": "inc-2026-1204-004",
+   "domainAgeDays": 9802
+  },
+  {
+   "url": "https://www.techtimes.com/articles/332077/20261203/samsung-security-patch-lists-pixel-modem-flaw-attackers-exploited-galaxy-exposure-unstated.htm",
+   "status": 200,
+   "finalHost": "www.techtimes.com",
+   "title": "Samsung Security Patch Lists Pixel Modem Flaw Attackers Exploited; Galaxy Exposure Unstated",
+   "flags": [],
+   "ms": 137,
+   "id": "inc-2026-1204-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://securityaffairs.com/199193/security/google-patches-pixel-modem-zero-day-exploited-in-targeted-attacks.html",
+   "status": 200,
+   "finalHost": "securityaffairs.com",
+   "title": "Google Patches Pixel Modem Zero-Day Exploited in Targeted Attacks - Security Affairs",
+   "flags": [],
+   "ms": 500,
+   "id": "inc-2026-1204-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+   "flags": [],
+   "ms": 69,
+   "id": "inc-2026-1204-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks.md",
+   "status": 200,
+   "finalHost": "unit42.paloaltonetworks.com",
+   "title": "",
+   "flags": [],
+   "ms": 409,
+   "id": "inc-2026-1204-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.theregister.com/a/5313622",
+   "status": 200,
+   "finalHost": "www.theregister.com",
+   "title": "Iran-linked crew takes aim at US waterworks, Britain's energy sector",
+   "flags": [],
+   "ms": 557,
+   "id": "inc-2026-1204-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147757",
+   "status": 200,
+   "finalHost": "www.boannews.com",
+   "title": "레진엔터테인먼트 324만명 개인정보 유출... 고객 문의 내역도 털려 < 긴급경보 < 사건·사고 < 기사본문 - 보안뉴스",
+   "flags": [],
+   "ms": 1294,
+   "id": "inc-2026-1204-001",
+   "domainAgeDays": 7843
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612036488i",
+   "status": 200,
+   "finalHost": "www.hankyung.com",
+   "title": "레진엔터테인먼트, 324만 건 고객정보 유출…개보위 자진 신고 | 한국경제",
+   "flags": [],
+   "ms": 762,
+   "id": "inc-2026-1204-001",
+   "domainAgeDays": 9908
+  },
+  {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=209920",
+   "status": 200,
+   "finalHost": "www.dailysecu.com",
+   "title": "레진코믹스 해킹으로 개인정보 유출…회원 ID부터 환불계좌정보·상담 이력까지 < 긴급속보 < 이슈 < 기사본문 - 데일리시큐",
+   "flags": [],
+   "ms": 1281,
+   "id": "inc-2026-1204-001",
+   "domainAgeDays": 5733
+  }
+ ]
+}
