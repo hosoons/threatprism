@@ -1,0 +1,11 @@
+{
+ "date": "2026-12-04",
+ "mode": "PRODUCTION",
+ "status": "running",
+ "startedKst": "09:05",
+ "lastStep": "start",
+ "writePath": "A",
+ "error": null,
+ "stepTimes": {"start": "09:05:56"},
+ "preflight": ["09:05:59 attempt 1 push_files=found PushNotification=found gmail_send=found drive_read=found slack_send=found servers=GitHub_MCP,Gmail,Google_Drive,Slack"]
+}
