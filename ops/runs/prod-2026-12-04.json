@@ -1,11 +1,1 @@
-{
- "date": "2026-12-04",
- "mode": "PRODUCTION",
- "status": "running",
- "startedKst": "09:05",
- "lastStep": "start",
- "writePath": "A",
- "error": null,
- "stepTimes": {"start": "09:05:56"},
- "preflight": ["09:05:59 attempt 1 push_files=found PushNotification=found gmail_send=found drive_read=found slack_send=found servers=GitHub_MCP,Gmail,Google_Drive,Slack"]
-}
+{"date":"2026-12-04","mode":"PRODUCTION","timeline":{"planned":{"production":"09:05","earlyWatchdog":"09:20","publishFrom":"09:35","sendFrom":"09:45","target":"10:00","lateWatchdog":"10:08","delayAfter":"10:10"},"actual":{"start":"09:05","beacon":"09:06","collected":"09:10","published":"09:35","pdfReady":"09:44","sent":"09:45"},"deviations":[]},"collectors":["kr: done 15 candidates","threat-global: done 10 candidates (2 fetches denied by auto mode classifier, not retried)","telecom-industry: done 8 candidates"],"stats":{"candidates":21,"afterDedupe":15,"added":15,"total":15,"threatIndex":77,"threatLevel":"HIGH","floors":{"korea>=4":4,"telecom>=3":7,"non-anglo>=3":9},"kevEntries":1810,"gaps":[],"missingCategories":[],"verify":{"checkedItems":15,"cve":{"ok":2,"notfound":0,"rejected":0,"unchecked":0},"cveIds":2,"linkChecked":0,"dropped":0,"cvssMismatch":0,"oldCve":0,"seconds":0.5},"verifyDropped":[]},"held":11,"heldReasons":["INC needs a T1 source or two independent T2 sources","VUL needs a CISA KEV match or a T1 vendor/CERT source","blacklist: look-alike of apnews.com (https://www.ajunews.com/view/2026","blacklist: look-alike of etnews.com (https://www.fnnews.com/news/20261"],"delivery":{"sentAtKst":"2026-12-04 09:45","delayed":false,"label":"정시","lateMinutes":0,"rule":"발송 09:45~10:00 KST, 10:10 초과 시 발송 지연"},"pdf":"generated","push":"sent","email":"sent to 4","slack":"ok","errors":["2 collector fetches denied (therecord.media Rotterdam, app.opencve.io CVE-2026-87887)","blacklist look-alike held 2 KR candidates (ajunews.com, fnnews.com) - possible false positive"],"status":"done","startedKst":"09:05","lastStep":"done","writePath":"A","error":null,"stepTimes":{"start":"09:05:56","beacon":"09:06:06","collected":"09:10:35","published":"09:35:03","pdfReady":"09:44:19","sent":"09:45:34"},"preflight":["09:05:59 attempt 1 push_files=found PushNotification=found gmail_send=found drive_read=found slack_send=found servers=GitHub_MCP,Gmail,Google_Drive,Slack"]}
