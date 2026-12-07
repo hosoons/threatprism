@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-07",
+ "checkedAt": "2026-12-07T00:36:37+00:00",
+ "summary": {
+  "checked": 30,
+  "flagged": 3,
+  "dead": 3,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://www.lightreading.com/wireless/eurobites-deutsche-telekom-tests-nokia-s-auto-adjusting-antenna",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Eurobites: Deutsche Telekom tests Nokia's auto-adjusting antenna",
+   "flags": [],
+   "ms": 121,
+   "id": "inc-2026-1207-015",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.lightreading.com/5g/eurobites-ericsson-and-orange-go-ai-native-on-5g-ran-in-spain",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Eurobites: Ericsson and Orange go AI-native on 5G RAN in Spain",
+   "flags": [],
+   "ms": 121,
+   "id": "inc-2026-1207-014",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/",
+   "status": 200,
+   "finalHost": "www.helpnetsecurity.com",
+   "title": "UK to ban ransomware payments for public sector, critical infrastructure orgs - Help Net Security",
+   "flags": [],
+   "ms": 620,
+   "id": "inc-2026-1207-013",
+   "domainAgeDays": 8326
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "UK announces ransomware payment ban for public sector orgs",
+   "flags": [],
+   "ms": 384,
+   "id": "inc-2026-1207-013",
+   "domainAgeDays": 8350
+  },
+  {
+   "url": "https://www.gov.uk/government/news/uk-to-lead-crackdown-on-cyber-criminals-with-ransomware-measures",
+   "status": 200,
+   "finalHost": "www.gov.uk",
+   "title": "UK to lead crackdown on cyber criminals with ransomware measures - GOV.UK",
+   "flags": [],
+   "ms": 202,
+   "id": "inc-2026-1207-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.mfat.govt.nz/br/media-and-resources/contract-management-system-cyber-incident",
+   "status": 200,
+   "finalHost": "www.mfat.govt.nz",
+   "title": "Contract management system cyber incident | New Zealand Ministry of Foreign Affairs and Trade",
+   "flags": [],
+   "ms": 2906,
+   "id": "inc-2026-1207-012",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.cshub.com/attacks/news/new-zealand-government-compromised-in-third-party-cyber-attack",
+   "status": 405,
+   "finalHost": "www.cshub.com",
+   "title": "",
+   "flags": [
+    "http-405"
+   ],
+   "ms": 161,
+   "id": "inc-2026-1207-012",
+   "domainAgeDays": 5885
+  },
+  {
+   "url": "https://www.mobileworldlive.com/vodafone/vodafone-europe-business-chiefs-head-for-exit/",
+   "status": 403,
+   "finalHost": "www.mobileworldlive.com",
+   "title": "",
+   "flags": [
+    "http-403"
+   ],
+   "ms": 104,
+   "id": "inc-2026-1207-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "pCloud confirms hackers accessed encrypted password vaults",
+   "flags": [],
+   "ms": 284,
+   "id": "inc-2026-1207-010",
+   "domainAgeDays": 8350
+  },
+  {
+   "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data - SecurityWeek",
+   "flags": [],
+   "ms": 97,
+   "id": "inc-2026-1207-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/?p=393089",
+   "status": 200,
+   "finalHost": "www.helpnetsecurity.com",
+   "title": "pCloud Pass breach reached deeper than first disclosed - Help Net Security",
+   "flags": [],
+   "ms": 759,
+   "id": "inc-2026-1207-010",
+   "domainAgeDays": 8326
+  },
+  {
+   "url": "https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2670_en.pdf",
+   "status": 200,
+   "finalHost": "europa.eu",
+   "title": "",
+   "flags": [],
+   "ms": 528,
+   "id": "inc-2026-1207-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+   "flags": [],
+   "ms": 309,
+   "id": "inc-2026-1207-009",
+   "domainAgeDays": 8350
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/",
+   "status": 200,
+   "finalHost": "www.helpnetsecurity.com",
+   "title": "Meta risks hefty EU fine over millions of scam ads on Facebook and Instagram - Help Net Security",
+   "flags": [],
+   "ms": 675,
+   "id": "inc-2026-1207-009",
+   "domainAgeDays": 8326
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "flags": [],
+   "ms": 262,
+   "id": "inc-2026-1207-008",
+   "domainAgeDays": 8350
+  },
+  {
+   "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "DoorDash User Information Compromised in AI-Assisted Attack - SecurityWeek",
+   "flags": [],
+   "ms": 56,
+   "id": "inc-2026-1207-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/",
+   "status": 200,
+   "finalHost": "www.helpnetsecurity.com",
+   "title": "Chrome’s March 2027 certificate change puts some website operators on a deadline - Help Net Security",
+   "flags": [],
+   "ms": 441,
+   "id": "inc-2026-1207-007",
+   "domainAgeDays": 8326
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/?p=393196",
+   "status": 200,
+   "finalHost": "www.helpnetsecurity.com",
+   "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887) - Help Net Security",
+   "flags": [],
+   "ms": 664,
+   "id": "inc-2026-1207-006",
+   "domainAgeDays": 8326
+  },
+  {
+   "url": "https://securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks - SecurityWeek",
+   "flags": [],
+   "ms": 318,
+   "id": "inc-2026-1207-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Azure Flaw Exploited to Target Secrets at Norwegian Energy Firms - SecurityWeek",
+   "flags": [],
+   "ms": 74,
+   "id": "inc-2026-1207-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "flags": [],
+   "ms": 84,
+   "id": "inc-2026-1207-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=209971",
+   "status": 200,
+   "finalHost": "www.dailysecu.com",
+   "title": "알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출 < 긴급속보 < 이슈 < 기사본문 - 데일리시큐",
+   "flags": [],
+   "ms": 1543,
+   "id": "inc-2026-1207-004",
+   "domainAgeDays": 5736
+  },
+  {
+   "url": "https://www.itdaily.kr/news/articleView.html?idxno=243486",
+   "status": 200,
+   "finalHost": "www.itdaily.kr",
+   "title": "알뜰폰 프리티, 해킹으로 홈페이지 회원정보 유출 < 모바일/네트워크 < 통신 < 기사본문 - 아이티데일리",
+   "flags": [],
+   "ms": 1687,
+   "id": "inc-2026-1207-004",
+   "domainAgeDays": 7154
+  },
+  {
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028488",
+   "status": 200,
+   "finalHost": "www.nbntv.co.kr",
+   "title": "[단독] 프리텔레콤 뒤늦게 5만 7731명 유출 안내···납부정보도 포함 < 단독 < IT·통신 < IT/과학 < 기사본문 - 내외경제TV",
+   "flags": [],
+   "ms": 1607,
+   "id": "inc-2026-1207-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.mt.co.kr/en/stock/2026/12/04/2026120417125760801",
+   "status": 200,
+   "finalHost": "www.mt.co.kr",
+   "title": "NH Investment &amp; Securities reports additional data breach, bringing total affected customers to ",
+   "flags": [],
+   "ms": 1317,
+   "id": "inc-2026-1207-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://kr.investing.com/news/stock-market-news/article-2200722",
+   "status": 403,
+   "finalHost": "kr.investing.com",
+   "title": "",
+   "flags": [
+    "http-403"
+   ],
+   "ms": 37,
+   "id": "inc-2026-1207-003",
+   "domainAgeDays": 11609
+  },
+  {
+   "url": "https://news.mtn.co.kr/article/2026120113100587082",
+   "status": 200,
+   "finalHost": "news.mtn.co.kr",
+   "title": "NH투자증권도 해킹 피해…5042명 개인정보 유출 | MTN 머니투데이방송",
+   "flags": [],
+   "ms": 1549,
+   "id": "inc-2026-1207-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://news.mtn.co.kr/article/2026120708361936690",
+   "status": 200,
+   "finalHost": "news.mtn.co.kr",
+   "title": "NHN클라우드, 광주 데이터센터 해킹…&quot;개인정보 유출은 아직 확인 안 돼&quot; | MTN 머니투데이방송",
+   "flags": [],
+   "ms": 1493,
+   "id": "inc-2026-1207-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210011",
+   "status": 200,
+   "finalHost": "www.dailysecu.com",
+   "title": "NHN클라우드 보안 비상…광주 리전 해킹·평촌 공공기관용 클라우드 디도스 공격 < 긴급속보 < 이슈 < 기사본문 - 데일리시큐",
+   "flags": [],
+   "ms": 1623,
+   "id": "inc-2026-1207-002",
+   "domainAgeDays": 5736
+  },
+  {
+   "url": "https://www.asiatime.co.kr/article/20261207500048",
+   "status": 200,
+   "finalHost": "www.asiatime.co.kr",
+   "title": "NHN클라우드 광주 데이터센터 해킹… &quot;개인정보 유출 미확인&quot;",
+   "flags": [],
+   "ms": 1292,
+   "id": "inc-2026-1207-002",
+   "domainAgeDays": 4926
+  }
+ ]
+}
