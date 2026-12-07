@@ -1,0 +1,557 @@
+[
+ {
+  "id": "inc-2026-1207-015",
+  "title": "도이치텔레콤·노키아, 자동 보정 안테나 시험 성공",
+  "category": "TCH",
+  "severity": "low",
+  "country": "DE",
+  "countryName": "독일",
+  "region": "Europe",
+  "lat": 50.73,
+  "lng": 7.1,
+  "source": "Light Reading",
+  "sourceUrl": "https://www.lightreading.com/wireless/eurobites-deutsche-telekom-tests-nokia-s-auto-adjusting-antenna",
+  "date": "2026-12-03",
+  "summary": "도이치텔레콤과 노키아는 센서로 철탑 흔들림에 따른 정렬 오차를 자동 보정하는 안테나 시험을 마쳤다. 같은 기사에는 노키아의 AI·양자 보안 위협 보고서 소식도 포함됐다.",
+  "tags": [
+   "5g",
+   "antenna",
+   "nokia",
+   "telecom"
+  ],
+  "score": 21,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1207-014",
+  "title": "에릭슨·오렌지 스페인, AI 스케줄러 상용망 시험 20% 개선",
+  "category": "TCH",
+  "severity": "low",
+  "country": "ES",
+  "countryName": "스페인",
+  "region": "Europe",
+  "lat": 40.42,
+  "lng": -3.7,
+  "source": "Light Reading",
+  "sourceUrl": "https://www.lightreading.com/5g/eurobites-ericsson-and-orange-go-ai-native-on-5g-ran-in-spain",
+  "date": "2026-12-04",
+  "summary": "에릭슨과 오렌지 스페인이 마드리드 상용 5G망에서 AI 기반 링크 적응 스케줄러를 시험해 하향 처리량을 20% 넘게 높였다고 밝혔다. 유럽 본토 최초의 상용망 시험이라고 주장한다.",
+  "tags": [
+   "5g",
+   "ai-ran",
+   "ericsson",
+   "telecom"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1207-013",
+  "title": "영국, 공공·핵심기반시설 랜섬웨어 지불 금지 추진",
+  "category": "REG",
+  "severity": "low",
+  "country": "GB",
+  "countryName": "영국",
+  "region": "Europe",
+  "lat": 51.5,
+  "lng": -0.12,
+  "source": "Help Net Security",
+  "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/",
+  "date": "2026-12-03",
+  "summary": "영국 정부는 공공기관과 핵심기반시설 사업자의 랜섬웨어 몸값 지불을 금지하고 중대형 민간기업에 신고 의무를 부과하기로 했다. 세부안은 이달 국가 사이버 행동계획에서 발표될 예정이다. 전문가들은 실효성에 의문을 제기했다.",
+  "tags": [
+   "ransomware",
+   "regulation",
+   "uk",
+   "critical-infrastructure"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs",
+   "https://www.gov.uk/government/news/uk-to-lead-crackdown-on-cyber-criminals-with-ransomware-measures"
+  ],
+  "cves": [],
+  "trust": 100,
+  "sourceTier": "T1",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1207-012",
+  "title": "뉴질랜드 외교통상부 계약관리 시스템 침해",
+  "category": "INC",
+  "severity": "low",
+  "country": "NZ",
+  "countryName": "뉴질랜드",
+  "region": "Oceania",
+  "lat": -41.29,
+  "lng": 174.78,
+  "source": "NZ MFAT",
+  "sourceUrl": "https://www.mfat.govt.nz/br/media-and-resources/contract-management-system-cyber-incident",
+  "date": "2026-12-02",
+  "summary": "뉴질랜드 외교통상부는 국제개발협력 사업 파트너 관리 시스템에 무단 접근이 있었고 11월 22일 식별했다고 밝혔다. 외부 업체가 운영하며 파트너 연락처, 계약 정보와 일부 계좌정보가 포함돼 있다. 다른 시스템은 영향이 없다고 밝혔다.",
+  "tags": [
+   "data-breach",
+   "government",
+   "third-party"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 8
+  },
+  "crossCheckUrls": [
+   "https://www.cshub.com/attacks/news/new-zealand-government-compromised-in-third-party-cyber-attack"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1207-011",
+  "title": "보다폰, 유럽 사업·비즈니스 부문 경영진 개편",
+  "category": "MKT",
+  "severity": "low",
+  "country": "GB",
+  "countryName": "영국",
+  "region": "Europe",
+  "lat": 51.5,
+  "lng": -1.78,
+  "source": "Mobile World Live",
+  "sourceUrl": "https://www.mobileworldlive.com/vodafone/vodafone-europe-business-chiefs-head-for-exit/",
+  "date": "2026-12-03",
+  "summary": "보다폰은 유럽 시장 CEO와 비즈니스 CEO가 퇴임하고 튀르키예 CEO가 신설 유럽 클러스터를 맡는 등 2027년 초 조직 개편을 발표했다. 고객 중심 단순화와 성장을 목표로 한다.",
+  "tags": [
+   "vodafone",
+   "telecom",
+   "management"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.lightreading.com/wireless/eurobites-deutsche-telekom-tests-nokia-s-auto-adjusting-antenna"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1207-010",
+  "title": "pCloud 패스워드 관리자 침해, 암호화 금고 사본 접근",
+  "category": "INC",
+  "severity": "low",
+  "country": "CH",
+  "countryName": "스위스",
+  "region": "Europe",
+  "lat": 47.37,
+  "lng": 8.54,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults",
+  "date": "2026-12-02",
+  "summary": "스위스 pCloud는 11월 27일 pCloud Pass가 공격을 받아 이메일 주소와 암호화된 금고 사본에 접근당했다고 확인했다. 마스터 비밀번호는 저장하지 않아 복호화는 어렵다고 밝혔다. 모든 세션을 로그아웃하고 취약점을 수정했다.",
+  "tags": [
+   "data-breach",
+   "password-manager",
+   "cloud"
+  ],
+  "score": 31,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+   "https://www.helpnetsecurity.com/?p=393089"
+  ],
+  "cves": [],
+  "trust": 90,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1207-009",
+  "title": "EU 집행위, 메타 사기광고 DSA 위반 예비판단",
+  "category": "REG",
+  "severity": "low",
+  "country": "EU",
+  "countryName": "유럽연합",
+  "region": "Europe",
+  "lat": 50.84,
+  "lng": 4.37,
+  "source": "European Commission",
+  "sourceUrl": "https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2670_en.pdf",
+  "date": "2026-12-03",
+  "summary": "유럽연합 집행위는 메타가 페이스북·인스타그램의 사기 광고(AI 유명인 사칭 포함) 위험을 충분히 평가·완화하지 않았다며 DSA 위반으로 예비 판단했다. 확정 시 전 세계 연매출 6%까지 과징금이 가능하다. 메타는 예비 판단을 강하게 반박했다.",
+  "tags": [
+   "dsa",
+   "scam-ads",
+   "regulation",
+   "eu"
+  ],
+  "score": 33,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 15,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads",
+   "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/"
+  ],
+  "cves": [],
+  "trust": 100,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1207-008",
+  "title": "도어대시, AI 도구 이용 공격으로 이용자·배달원 정보 유출",
+  "category": "INC",
+  "severity": "medium",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.77,
+  "lng": -122.42,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
+  "date": "2026-12-03",
+  "summary": "도어대시는 공격자가 자동화된 AI 도구로 시스템을 탐색해 이름·이메일·전화번호·배달 주소를 빼냈다고 공시했다. 접근 기간은 10월 22일~11월 25일이며 미국·호주·캐나다·뉴질랜드 이용자가 포함됐다. 비밀번호와 결제정보는 제외됐고 피해 인원은 공개되지 않았다.",
+  "tags": [
+   "data-breach",
+   "ai-attack",
+   "delivery"
+  ],
+  "score": 35,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 10,
+   "scale": 12,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1207-007",
+  "title": "크롬, 2027년 3월 ECDSA P-256 CA 키 신뢰 중단",
+  "category": "TCH",
+  "severity": "medium",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.39,
+  "lng": -122.08,
+  "source": "Help Net Security",
+  "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/",
+  "date": "2026-12-04",
+  "summary": "구글은 2027년 3월 15일부터 ECDSA P-256 키를 쓰는 인증기관 체인을 크롬이 신뢰하지 않겠다고 밝혔다. 영향받는 사이트는 전체 화면 경고가 표시되며 인증서 교체가 필요하다. 하이브리드 ML-KEM 전환과 2029년 양자내성 목표도 제시했다.",
+  "tags": [
+   "pki",
+   "post-quantum",
+   "chrome",
+   "tls"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 15,
+   "domestic": 8
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1207-006",
+  "title": "Acronis cPanel 백업 플러그인 제로데이 악용, KEV 등재",
+  "category": "VUL",
+  "severity": "high",
+  "country": "CH",
+  "countryName": "스위스",
+  "region": "Europe",
+  "lat": 47.37,
+  "lng": 8.54,
+  "source": "Help Net Security",
+  "sourceUrl": "https://www.helpnetsecurity.com/?p=393196",
+  "date": "2026-12-04",
+  "summary": "Acronis 백업 플러그인의 인증 결함(CVSS 7.5)이 제한적 표적 공격에 악용됐고 CISA가 KEV에 추가했다. 1.9.4 빌드는 패치가 없어 1.9.3 다운그레이드가 권고된다.",
+  "tags": [
+   "zero-day",
+   "kev",
+   "hosting"
+  ],
+  "score": 56,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks"
+  ],
+  "cves": [
+   "CVE-2026-87887"
+  ],
+  "trust": 95,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1207-005",
+  "title": "노르웨이 에너지사 겨냥 Azure APIM 결함 악용",
+  "category": "INC",
+  "severity": "critical",
+  "country": "NO",
+  "countryName": "노르웨이",
+  "region": "Europe",
+  "lat": 59.91,
+  "lng": 10.75,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/",
+  "date": "2026-11-23",
+  "summary": "노르웨이 NSM은 Equinor와 Skagerak Energi 등이 Azure APIM 결함으로 영향을 받았다고 밝혔다. 비밀값과 토큰이 노출됐을 수 있어 교체가 권고된다. 피해 범위는 불명확하다.",
+  "tags": [
+   "azure",
+   "energy",
+   "supply-chain",
+   "credential-theft"
+  ],
+  "score": 76,
+  "scoreFactors": {
+   "target": 30,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1207-004",
+  "title": "알뜰폰 프리티 해킹, 회원 5만7731명 개인정보 유출",
+  "category": "INC",
+  "severity": "critical",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "데일리시큐",
+  "sourceUrl": "https://www.dailysecu.com/news/articleView.html?idxno=209971",
+  "date": "2026-12-05",
+  "summary": "알뜰폰 '프리티'를 운영하는 프리텔레콤은 11월 30일 내부 업무시스템을 통해 외부인이 데이터베이스에 무단 접근했고 12월 1일 로그 분석으로 확인했다고 밝혔다. 회원 5만7665명 등 총 5만7731명의 이름·연락처·주소와 암호화된 주민번호·계좌·카드·운전면허번호 일부가 유출됐다. 공격 IP를 차단하고 KISA와 개인정보위에 신고했으며 보이스피싱 주의를 안내했다.",
+  "tags": [
+   "data-breach",
+   "telecom",
+   "mvno",
+   "korea"
+  ],
+  "score": 78,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.itdaily.kr/news/articleView.html?idxno=243486",
+   "https://www.nbntv.co.kr/news/articleView.html?idxno=4028488"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1207-003",
+  "title": "NH투자증권 해킹 추가 유출, 고객 2859명 계좌정보",
+  "category": "INC",
+  "severity": "critical",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "MoneyToday",
+  "sourceUrl": "https://www.mt.co.kr/en/stock/2026/12/04/2026120417125760801",
+  "date": "2026-12-04",
+  "summary": "NH투자증권은 11월 28~30일 외부 해킹으로 임직원 5042명과 고객 60명 정보가 유출됐다고 밝힌 데 이어 12월 4일 고객 2859명의 이름·계좌번호·계좌 종류가 추가 유출됐다고 공시했다. 비밀번호와 인증정보는 유출되지 않았고 금융위·금감원에 신고했다. 공동대표가 사과했다.",
+  "tags": [
+   "data-breach",
+   "finance",
+   "korea",
+   "securities"
+  ],
+  "score": 78,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://kr.investing.com/news/stock-market-news/article-2200722",
+   "https://news.mtn.co.kr/article/2026120113100587082"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1207-002",
+  "title": "NHN클라우드 광주 리전 침해, GPU 드라이버 취약점 악용",
+  "category": "INC",
+  "severity": "critical",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "머니투데이방송",
+  "sourceUrl": "https://news.mtn.co.kr/article/2026120708361936690",
+  "date": "2026-12-07",
+  "summary": "NHN클라우드가 11월 29일 새벽 광주 리전 컨테이너 환경이 엔비디아 GPU 드라이버 취약점을 통해 침해되고 악성코드가 설치됐다고 12월 7일 공지했다. 일부 고객 인스턴스에서 외부 통신이 확인됐으며 개인정보 유출은 아직 확인되지 않았다. KISA에 신고하고 공격 IP 차단, 노드 격리를 했으며 12월 5일에는 평촌 공공부문 리전이 디도스 공격도 받았다.",
+  "tags": [
+   "cloud",
+   "data-breach",
+   "korea",
+   "malware",
+   "ddos"
+  ],
+  "score": 78,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.dailysecu.com/news/articleView.html?idxno=210011",
+   "https://www.asiatime.co.kr/article/20261207500048"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1207-001",
+  "title": "PingIDM·Azure APIM 치명 취약점 3건 KEV 등재",
+  "category": "VUL",
+  "severity": "critical",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.04,
+  "source": "The Hacker News",
+  "sourceUrl": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+  "date": "2026-12-05",
+  "summary": "CISA가 PingIDM 2건(CVSS 9.3)과 Azure API Management(CVSS 9.8) 취약점을 악용 중으로 KEV에 추가했다. Azure 결함은 노르웨이 에너지 기업 공격에 쓰였으며 마이크로소프트는 비밀값 교체를 권고한다.",
+  "tags": [
+   "kev",
+   "azure",
+   "identity",
+   "energy"
+  ],
+  "score": 81,
+  "scoreFactors": {
+   "target": 30,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/"
+  ],
+  "cves": [
+   "CVE-2026-80325",
+   "CVE-2026-80326",
+   "CVE-2026-139934"
+  ],
+  "trust": 95,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ }
+]
