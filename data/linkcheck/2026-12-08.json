@@ -1,0 +1,358 @@
+{
+ "date": "2026-12-08",
+ "checkedAt": "2026-12-08T00:36:26+00:00",
+ "summary": {
+  "checked": 34,
+  "flagged": 3,
+  "dead": 3,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://www.lightreading.com/sustainability/operators-need-to-know-full-energy-impact-of-ai-use-warns-ngmn",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Operators need to know full energy impact of AI use, warns NGMN",
+   "flags": [],
+   "ms": 98,
+   "id": "inc-2026-1208-018",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.lightreading.com/5g/verizon-goes-on-charm-offensive-with-5g-for-meta-s-personal-ai-agent",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Verizon on Charm offensive with 5G for Meta's personal AI agent",
+   "flags": [],
+   "ms": 94,
+   "id": "inc-2026-1208-017",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecompaper.com/news/bh-telecom-and-alem-sistem-launch-local-security-operations-centre--1591085",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "BH Telecom and ALEM Sistem launch local security operations centre - Telecompaper",
+   "flags": [],
+   "ms": 828,
+   "id": "inc-2026-1208-016",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001002638/000100263826000105/exhibit991-pressreleasedec.htm",
+   "status": 403,
+   "finalHost": "www.sec.gov",
+   "title": "",
+   "flags": [
+    "http-403"
+   ],
+   "ms": 242,
+   "id": "inc-2026-1208-015",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-7-securonix-to-acquire-opentexts-cybersecurity-small-medium-and-consumer-and-brightcloud-businesses",
+   "status": 200,
+   "finalHost": "www.financialcontent.com",
+   "title": "Securonix to Acquire OpenText’s Cybersecurity Small, Medium and Consumer and BrightCloud Businesses ",
+   "flags": [],
+   "ms": 376,
+   "id": "inc-2026-1208-015",
+   "domainAgeDays": 9832
+  },
+  {
+   "url": "https://www.lightreading.com/fttx/verizon-splashes-6-5b-on-fidium-and-1-5b-on-array-spectrum",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum",
+   "flags": [],
+   "ms": 95,
+   "id": "inc-2026-1208-014",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.lightreading.com/broadband/fcc-proposes-to-fine-another-provider-for-lifeline-fraud",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "FCC proposes to fine another provider for Lifeline fraud",
+   "flags": [],
+   "ms": 90,
+   "id": "inc-2026-1208-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120749601",
+   "status": 200,
+   "finalHost": "www.hankyung.com",
+   "title": "급등, 급등, 또 급등…외국인 꽂힌 소보로 뭐길래 | 한국경제",
+   "flags": [],
+   "ms": 515,
+   "id": "inc-2026-1208-012",
+   "domainAgeDays": 9912
+  },
+  {
+   "url": "https://www.news1.kr/finance/market-exr/6377982",
+   "status": 200,
+   "finalHost": "www.news1.kr",
+   "title": "&#x27;암호체계 불안&#x27;에 보안주 또 급등…한국정보인증 28%↑[핫종목] - 뉴스1",
+   "flags": [],
+   "ms": 1146,
+   "id": "inc-2026-1208-012",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/07/fido-alliance-pnpv-solution/",
+   "status": 200,
+   "finalHost": "www.helpnetsecurity.com",
+   "title": "FIDO Alliance’s PNPV solution aims to make phone verification phishing-resistant - Help Net Security",
+   "flags": [],
+   "ms": 380,
+   "id": "inc-2026-1208-011",
+   "domainAgeDays": 8327
+  },
+  {
+   "url": "https://fidoalliance.org/fido-alliance-launches-effort-to-end-industry-reliance-on-phishable-sms-otps/",
+   "status": 200,
+   "finalHost": "fidoalliance.org",
+   "title": "FIDO Alliance Launches Effort to End Industry Reliance on Phishable SMS OTPs | FIDO Alliance",
+   "flags": [],
+   "ms": 152,
+   "id": "inc-2026-1208-011",
+   "domainAgeDays": 5709
+  },
+  {
+   "url": "https://biz.heraldcorp.com/article/10961167",
+   "status": 200,
+   "finalHost": "biz.heraldcorp.com",
+   "title": "빅테크, 암호체계 전환 속도 내는데…갈길 바쁜 한국 - 헤럴드경제",
+   "flags": [],
+   "ms": 1506,
+   "id": "inc-2026-1208-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=209987",
+   "status": 200,
+   "finalHost": "www.dailysecu.com",
+   "title": "정부, 양자내성암호(PQC) 전환 가속화…민간기업 전환 가이드라인 마련 추진 < 정책 < 기사본문 - 데일리시큐",
+   "flags": [],
+   "ms": 1277,
+   "id": "inc-2026-1208-010",
+   "domainAgeDays": 5737
+  },
+  {
+   "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 - SecurityWeek",
+   "flags": [],
+   "ms": 143,
+   "id": "inc-2026-1208-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.news1.kr/industry/sb-founded/6378114",
+   "status": 200,
+   "finalHost": "www.news1.kr",
+   "title": "DHL코리아, 임직원 개인정보 두 차례 유출…2차 사고만 1031명 - 뉴스1",
+   "flags": [],
+   "ms": 1719,
+   "id": "inc-2026-1208-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210048",
+   "status": 200,
+   "finalHost": "www.dailysecu.com",
+   "title": "DHL코리아, 두 차례 해킹 피해…임직원 최소 1,031명 개인정보 유출 < 긴급속보 < 이슈 < 기사본문 - 데일리시큐",
+   "flags": [],
+   "ms": 1147,
+   "id": "inc-2026-1208-008",
+   "domainAgeDays": 5737
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+   "flags": [],
+   "ms": 916,
+   "id": "inc-2026-1208-007",
+   "domainAgeDays": 8351
+  },
+  {
+   "url": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
+   "status": 200,
+   "finalHost": "www.theregister.com",
+   "title": "Woolworths suspends loyalty program as 14 million members’ PII compromised",
+   "flags": [],
+   "ms": 263,
+   "id": "inc-2026-1208-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://cybersecuritynews.com/woolworths-data-breach-2/",
+   "status": 520,
+   "finalHost": "cybersecuritynews.com",
+   "title": "",
+   "flags": [
+    "http-520"
+   ],
+   "ms": 252,
+   "id": "inc-2026-1208-007",
+   "domainAgeDays": 7080
+  },
+  {
+   "url": "https://www.mt.co.kr/society/2026/12/06/2026120615111167901",
+   "status": 200,
+   "finalHost": "www.mt.co.kr",
+   "title": "공소청 1.4만명 이름·소속·직급 털렸다…&quot;직원 사칭 피싱 주의&quot; - 머니투데이",
+   "flags": [],
+   "ms": 426,
+   "id": "inc-2026-1208-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210009",
+   "status": 200,
+   "finalHost": "www.dailysecu.com",
+   "title": "공소청 직원 전용 사이트 해킹…전·현직 직원 1만3927명 개인정보 유출 < 긴급속보 < 이슈 < 기사본문 - 데일리시큐",
+   "flags": [],
+   "ms": 1253,
+   "id": "inc-2026-1208-006",
+   "domainAgeDays": 5737
+  },
+  {
+   "url": "https://www.dt.co.kr/article/12099341",
+   "status": 200,
+   "finalHost": "www.dt.co.kr",
+   "title": "산업은행, 퇴직연금 사이트 뚫렸다…200여명 주민번호 등 유출 | 디지털타임스",
+   "flags": [],
+   "ms": 1243,
+   "id": "inc-2026-1208-005",
+   "domainAgeDays": 9806
+  },
+  {
+   "url": "https://ddaily.co.kr/page/view/2026120713552834348",
+   "status": 200,
+   "finalHost": "www.ddaily.co.kr",
+   "title": "&lsquo;적립금 8조&rsquo; 산업은행 퇴직연금 사이트 뚫렸다&hellip;주민&middot;계좌번호 유출 - 디지털데일리",
+   "flags": [],
+   "ms": 5719,
+   "id": "inc-2026-1208-005",
+   "domainAgeDays": 7939
+  },
+  {
+   "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "US Power Giant NRG Reveals Customer Data Theft - SecurityWeek",
+   "flags": [],
+   "ms": 84,
+   "id": "inc-2026-1208-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001013871/000110465926134787/tm2631255d1_8k.htm",
+   "status": 403,
+   "finalHost": "www.sec.gov",
+   "title": "",
+   "flags": [
+    "http-403"
+   ],
+   "ms": 88,
+   "id": "inc-2026-1208-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.etnews.com/20261207000247",
+   "status": 200,
+   "finalHost": "www.etnews.com",
+   "title": "[단독] 유통업계 개인정보 연쇄 유출…LF몰, 비인가 접근에 당했다 - 전자신문",
+   "flags": [],
+   "ms": 917,
+   "id": "inc-2026-1208-003",
+   "domainAgeDays": 10130
+  },
+  {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210040",
+   "status": 200,
+   "finalHost": "www.dailysecu.com",
+   "title": "LF몰 해킹으로 고객 개인정보 유출…아이디·비밀번호·휴대전화번호 등 7개 항목 < 긴급속보 < 이슈 < 기사본문 - 데일리시큐",
+   "flags": [],
+   "ms": 1236,
+   "id": "inc-2026-1208-003",
+   "domainAgeDays": 5737
+  },
+  {
+   "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Microsoft Warns of Exploited Exchange Zero-Day - SecurityWeek",
+   "flags": [],
+   "ms": 74,
+   "id": "inc-2026-1208-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+   "status": 200,
+   "finalHost": "techcommunity.microsoft.com",
+   "title": "Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693 | Microsoft Community Hub",
+   "flags": [],
+   "ms": 6001,
+   "id": "inc-2026-1208-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
+   "status": 200,
+   "finalHost": "www.helpnetsecurity.com",
+   "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693) - Help Net",
+   "flags": [],
+   "ms": 289,
+   "id": "inc-2026-1208-002",
+   "domainAgeDays": 8327
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "flags": [],
+   "ms": 118,
+   "id": "inc-2026-1208-002",
+   "domainAgeDays": 5885
+  },
+  {
+   "url": "https://www.etnews.com/20261207000350",
+   "status": 200,
+   "finalHost": "www.etnews.com",
+   "title": "랜섬웨어 해킹, 제조현장까지 덮쳤다 - 전자신문",
+   "flags": [],
+   "ms": 901,
+   "id": "inc-2026-1208-001",
+   "domainAgeDays": 10130
+  },
+  {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210051",
+   "status": 200,
+   "finalHost": "www.dailysecu.com",
+   "title": "과기정통부, LG에너지솔루션·LG CNS·NHN클라우드 침해사고 조사…민관합동조사단 구성 가능성 < 긴급속보 < 이슈 < 기사본문 - 데일리시큐",
+   "flags": [],
+   "ms": 1263,
+   "id": "inc-2026-1208-001",
+   "domainAgeDays": 5737
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261207001146",
+   "status": 200,
+   "finalHost": "www.newspim.com",
+   "title": "&quot;전세계는 해킹 3차 대전중&quot;...제조는 랜섬웨어·유통은 API가 빈틈",
+   "flags": [],
+   "ms": 1502,
+   "id": "inc-2026-1208-001",
+   "domainAgeDays": null
+  }
+ ]
+}
