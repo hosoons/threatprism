@@ -1,11 +1,1 @@
-{
- "date": "2026-12-08",
- "mode": "PRODUCTION",
- "status": "sent",
- "startedKst": "09:06:26",
- "lastStep": "sent",
- "writePath": "A (GitHub MCP)",
- "error": null,
- "stepTimes": {"start": "09:06:26", "beacon": "09:06:38", "collected": "09:10:05", "published": "09:35:01", "pdfReady": "09:37:35", "sent": "09:45:30"},
- "preflight": ["09:06:29 attempt 1: push_files=found PushNotification=found Gmail.send_message=found Drive.read_file_content=found Slack.send_message=found servers=GitHub_MCP,Gmail,Google_Drive,Slack"]
-}
+{"date":"2026-12-08","mode":"PRODUCTION","timeline":{"planned":{"production":"09:05","earlyWatchdog":"09:20","publishFrom":"09:35","sendFrom":"09:45","target":"10:00","lateWatchdog":"10:08","delayAfter":"10:10"},"actual":{"start":"09:06","beacon":"09:06","collected":"09:10","published":"09:35","pdfReady":"09:37","sent":"09:45"},"deviations":[]},"collectors":["kr: done 13 candidates","threat-global: done 11 candidates","telecom-industry: done 9 candidates (no REG)","upgrade: 1 of 4 (Exchange CVE-2026-145693, T1 added)","summary-writer: done"],"stats":{"candidates":23,"afterDedupe":19,"added":18,"total":18,"threatIndex":83,"threatLevel":"SEVERE","floors":{"korea>=4":7,"telecom>=3":8,"non-anglo>=3":9},"kevEntries":1814,"gaps":[],"missingCategories":["REG"],"verify":{"checkedItems":18,"cve":{"ok":1,"notfound":0,"rejected":0,"unchecked":0},"cveIds":1,"linkChecked":0,"dropped":0,"cvssMismatch":0,"oldCve":0,"seconds":0.4},"verifyDropped":[]},"held":10,"heldReasons":["INC needs a T1 source or two independent T2 sources","REG needs the government/regulator original (T1)","VUL needs a CISA KEV match or a T1 vendor/CERT source","blacklist: look-alike of etnews.com (fnnews.com)"],"delivery":{"sentAtKst":"2026-12-08 09:45","delayed":false,"label":"정시","lateMinutes":0,"rule":"발송 09:45~10:00 KST, 10:10 초과 시 발송 지연"},"pdf":"generated","push":"sent","email":"sent to 4","slack":"ok","errors":["one hold call killed (exit 137) around 09:20, resumed with shorter calls","upgrade agent run with needMore=false to rescue actively exploited Exchange zero-day"],"status":"done","startedKst":"09:06:26","lastStep":"runlog","writePath":"A (GitHub MCP)","error":null,"stepTimes":{"start":"09:06:26","beacon":"09:06:38","collected":"09:10:05","published":"09:35:01","pdfReady":"09:37:35","sent":"09:45:30"},"preflight":["09:06:29 attempt 1: push_files=found PushNotification=found Gmail.send_message=found Drive.read_file_content=found Slack.send_message=found servers=GitHub_MCP,Gmail,Google_Drive,Slack"]}
