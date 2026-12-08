@@ -1,11 +1,11 @@
 {
  "date": "2026-12-08",
  "mode": "PRODUCTION",
- "status": "running",
+ "status": "sent",
  "startedKst": "09:06:26",
- "lastStep": "beacon",
+ "lastStep": "sent",
  "writePath": "A (GitHub MCP)",
  "error": null,
- "stepTimes": {"start": "09:06:26"},
+ "stepTimes": {"start": "09:06:26", "beacon": "09:06:38", "collected": "09:10:05", "published": "09:35:01", "pdfReady": "09:37:35", "sent": "09:45:30"},
  "preflight": ["09:06:29 attempt 1: push_files=found PushNotification=found Gmail.send_message=found Drive.read_file_content=found Slack.send_message=found servers=GitHub_MCP,Gmail,Google_Drive,Slack"]
 }
