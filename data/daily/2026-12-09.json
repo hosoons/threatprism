@@ -1,0 +1,512 @@
+[
+ {
+  "id": "inc-2026-1209-014",
+  "title": "Kora Security, 2천만달러 시드 유치하며 공개 출범",
+  "category": "MKT",
+  "severity": "info",
+  "country": "IL",
+  "countryName": "이스라엘",
+  "region": "Middle East",
+  "lat": 32.08,
+  "lng": 34.78,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+  "date": "2026-12-08",
+  "summary": "이스라엘 스타트업 Kora Security가 Team8·Striker 주도로 2000만달러 시드 투자를 받고 공개 출범했다. 기업 보안팀용 AI 에이전트를 구축·운영한다.",
+  "tags": [
+   "funding",
+   "ai-security",
+   "startup",
+   "market"
+  ],
+  "score": 11,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 0,
+   "technical": 0,
+   "scale": 3,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1209-013",
+  "title": "Opal, AI 에이전트 도구 호출 실시간 통제 기능 출시",
+  "category": "TCH",
+  "severity": "info",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.77,
+  "lng": -122.42,
+  "source": "Help Net Security",
+  "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/",
+  "date": "2026-12-07",
+  "summary": "Opal Security가 AI 에이전트의 도구 호출을 실행 전에 검사해 허용·차단·우회시키는 기능을 출시했다. 에이전트를 일괄 정지하는 킬 스위치도 제공한다.",
+  "tags": [
+   "ai-security",
+   "ai-agents",
+   "access-control",
+   "product-launch"
+  ],
+  "score": 11,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 0,
+   "technical": 0,
+   "scale": 3,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1209-012",
+  "title": "Arctic Wolf, 양자내성암호 전환 준비 점검 서비스 출시",
+  "category": "TCH",
+  "severity": "info",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 44.86,
+  "lng": -93.38,
+  "source": "Help Net Security",
+  "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/arctic-wolf-quantum-computing-preparedness/",
+  "date": "2026-12-08",
+  "summary": "Arctic Wolf가 PQC 전환 계획을 돕는 점검 서비스를 발표했다. 암호자산 목록화, 하이브리드 적용, 공급업체 정렬, 거버넌스 등 준비 전략을 다룬다.",
+  "tags": [
+   "pqc",
+   "cryptography",
+   "mdr",
+   "product-launch"
+  ],
+  "score": 11,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 0,
+   "technical": 0,
+   "scale": 3,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1209-011",
+  "title": "텔레포니카 독일, 5G 코어 에릭슨 단일화…노키아 제외",
+  "category": "TEL",
+  "severity": "low",
+  "country": "DE",
+  "countryName": "독일",
+  "region": "Europe",
+  "lat": 48.14,
+  "lng": 11.58,
+  "source": "Light Reading",
+  "sourceUrl": "https://www.lightreading.com/mobile-core/nokia-loses-at-telef-nica-germany-in-5g-core-as-ericsson-wins",
+  "date": "2026-12-08",
+  "summary": "텔레포니카 독일이 2개 5G 코어 병행 운용을 끝내고 에릭슨에 의존하기로 했으며 노키아는 빠졌다. AWS는 계속 참여하는 것으로 전해졌다.",
+  "tags": [
+   "telecom",
+   "5g-core",
+   "cloud",
+   "vendor"
+  ],
+  "score": 21,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 0,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1209-010",
+  "title": "NIST, 개인정보 프레임워크 1.1 확정 발표",
+  "category": "REG",
+  "severity": "low",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 39.14,
+  "lng": -77.22,
+  "source": "NIST",
+  "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+  "date": "2026-12-08",
+  "summary": "NIST가 개인정보 위험관리 자율지침인 Privacy Framework 1.1을 확정했다. 사이버보안 프레임워크(CSF) 2.0과 함께 쓰기 쉽게 정비했으며 구현 지침과 CSF 매핑을 추가로 낼 예정이다.",
+  "tags": [
+   "regulation",
+   "privacy",
+   "nist",
+   "framework"
+  ],
+  "score": 21,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 0,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1209-009",
+  "title": "美 대법원, T-모바일 위치정보 과징금 상고 기각",
+  "category": "TEL",
+  "severity": "low",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.04,
+  "source": "Mobile World Live",
+  "sourceUrl": "https://www.mobileworldlive.com/t-mobile-us/supreme-court-rejects-t-mobile-us-fcc-refund-bid/",
+  "date": "2026-12-07",
+  "summary": "미국 대법원이 T-모바일의 상고를 받아들이지 않아 약 9200만달러의 FCC 과징금이 유지됐다. FCC는 통신사가 고객 위치정보를 충분한 동의·보호조치 없이 중개업체에 판매했다고 판단했다.",
+  "tags": [
+   "telecom",
+   "privacy",
+   "location-data",
+   "fcc"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1209-008",
+  "title": "SKT, 국산 NPU '리벨서버' 40대 도입",
+  "category": "TEL",
+  "severity": "low",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "뉴스핌",
+  "sourceUrl": "https://www.newspim.com/news/view/20261208000173",
+  "date": "2026-12-08",
+  "summary": "SK텔레콤이 리벨리온 NPU 기반 추론 서버 40대를 AI 데이터센터에 도입했다. 자체 측정 결과 기존 대비 토큰 처리량 약 8배, 전력 효율 약 4.5배이며 AI 보안 솔루션 등에도 활용한다.",
+  "tags": [
+   "telecom",
+   "ai",
+   "semiconductor"
+  ],
+  "score": 28,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 0,
+   "scale": 3,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1209-007",
+  "title": "EU, AWS·애저를 첫 클라우드 게이트키퍼로 지정",
+  "category": "REG",
+  "severity": "low",
+  "country": "BE",
+  "countryName": "벨기에",
+  "region": "Europe",
+  "lat": 50.85,
+  "lng": 4.35,
+  "source": "European Commission",
+  "sourceUrl": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
+  "date": "2026-12-08",
+  "summary": "EU 집행위원회가 디지털시장법(DMA)에 따라 AWS와 Microsoft Azure를 클라우드 분야 첫 게이트키퍼로 지정했다. 두 회사는 6개월 안에 의무를 준수해야 한다.",
+  "tags": [
+   "regulation",
+   "cloud",
+   "eu",
+   "dma"
+  ],
+  "score": 33,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 0,
+   "scale": 15,
+   "domestic": 8
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1209-006",
+  "title": "국내 랜섬웨어 신고 76.8% 급증, 제조업 집중",
+  "category": "MKT",
+  "severity": "low",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "SBS",
+  "sourceUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882538",
+  "date": "2026-12-08",
+  "summary": "과기정통부·KISA 집계로 올해 상반기 국내 랜섬웨어 피해 신고는 145건으로 전년 동기보다 76.8% 늘었다. 공개 피해 중에서는 제조업 비중이 가장 컸다.",
+  "tags": [
+   "ransomware",
+   "statistics",
+   "manufacturing"
+  ],
+  "score": 33,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 0,
+   "scale": 8,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://zdnet.co.kr/view/?no=20261208172246"
+  ],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "E"
+ },
+ {
+  "id": "inc-2026-1209-005",
+  "title": "삼성증권·NH투자 유출 2만1856명, 경찰 내사",
+  "category": "INC",
+  "severity": "high",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "디지털데일리",
+  "sourceUrl": "https://www.ddaily.co.kr/page/view/2026120813370047253",
+  "date": "2026-12-08",
+  "summary": "경찰이 NH투자증권과 삼성증권의 개인정보 유출 사고에 대해 입건 전 조사에 착수했다. 삼성증권 유출 인원은 1만3895명, NH투자증권은 7961명으로 합계 2만1856명이다.",
+  "tags": [
+   "data-breach",
+   "financial",
+   "investigation"
+  ],
+  "score": 73,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 3,
+   "domestic": 15
+  },
+  "followUpOf": "inc-2026-1207-003",
+  "crossCheckUrls": [
+   "https://view.asiae.co.kr/article/2026120817444218581",
+   "https://www.news1.kr/society/incident-accident/6380373"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1209-004",
+  "title": "해시코프 GitHub 봇 계정 탈취, 서명키 노출 우려",
+  "category": "INC",
+  "severity": "critical",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.0,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+  "date": "2026-12-07",
+  "summary": "공격자가 해시코프 봇 계정 2개로 12개 저장소에 자격증명 탈취 코드를 심어 릴리스·서명 자격증명이 노출됐다. 해시코프는 신규 릴리스를 제한하고 Terraform·Vault 자동 업그레이드 중단을 권고했으며, 배포본 변조 증거는 확인되지 않았다.",
+  "tags": [
+   "supply-chain",
+   "github",
+   "credential-theft",
+   "devops"
+  ],
+  "score": 75,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 15,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+   "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+  ],
+  "cves": [],
+  "trust": 90,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1209-003",
+  "title": "예탁결제원 홈페이지 해킹, 주주 정보 유출 정황",
+  "category": "INC",
+  "severity": "critical",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "세계일보",
+  "sourceUrl": "https://www.segye.com/newsView/20261208515816",
+  "date": "2026-12-08",
+  "summary": "한국예탁결제원이 8일 증권대행 홈페이지에서 외부 해킹 정황을 확인하고 접속을 차단했다. 일부 개인주주의 주소 정보 유출 정황이 파악됐으며 규모는 확인 중이다.",
+  "tags": [
+   "data-breach",
+   "financial",
+   "critical-infrastructure"
+  ],
+  "score": 78,
+  "scoreFactors": {
+   "target": 30,
+   "exploit": 25,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.hankyung.com/article/202612087076i"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1209-002",
+  "title": "LG엔솔, 중단 공장 15곳 중 13곳 재가동",
+  "category": "INC",
+  "severity": "critical",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "뉴스1",
+  "sourceUrl": "https://www.news1.kr/industry/general-industry/6379263",
+  "date": "2026-12-08",
+  "summary": "사이버공격으로 멈춘 LG에너지솔루션의 생산시설 15곳 중 13곳이 생산을 재개했으며 9일 전면 정상화를 목표로 한다. 공격 경로와 피해 범위는 조사 중이다.",
+  "tags": [
+   "cyberattack",
+   "manufacturing",
+   "ot-security"
+  ],
+  "score": 90,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 15,
+   "domestic": 15
+  },
+  "followUpOf": "inc-2026-1208-001",
+  "crossCheckUrls": [
+   "https://zdnet.co.kr/view/?no=20261208172246"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1209-001",
+  "title": "MS 12월 패치 1300여건, Exchange 제로데이는 미해결",
+  "category": "VUL",
+  "severity": "critical",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.0,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+  "date": "2026-12-08",
+  "summary": "마이크로소프트가 12월 정기 패치를 공개했으나 악용 중인 Exchange 제로데이(CVE-2026-145693)는 완화조치만 제공된다. 11월 중순 조치된 Azure API Management 취약점(CVE-2026-139934)도 악용됐으며, 윈도우 내레이터와 Entra Connect 결함 2건은 사전 공개됐다.",
+  "tags": [
+   "zero-day",
+   "patch-tuesday",
+   "microsoft",
+   "exchange"
+  ],
+  "score": 100,
+  "scoreFactors": {
+   "target": 30,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 15,
+   "domestic": 15
+  },
+  "followUpOf": "inc-2026-1208-002",
+  "crossCheckUrls": [
+   "https://www.zerodayinitiative.com/blog/2026/12/8/the-december-2026-security-update-review",
+   "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
+  ],
+  "cves": [
+   "CVE-2026-145693",
+   "CVE-2026-139934",
+   "CVE-2026-135312",
+   "CVE-2026-20961"
+  ],
+  "trust": 95,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ }
+]
