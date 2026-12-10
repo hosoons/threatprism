@@ -8,6 +8,9 @@ import json, os, re, ssl, sys, time, urllib.request, urllib.error, urllib.parse,
 from datetime import datetime, timezone
 
 UA = "Mozilla/5.0 (compatible; ThreatPrismLinkCheck/1.0; +https://hosoons.github.io/threatprism/)"
+BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+# Bot walls and CDN errors say nothing about whether the page exists: report as "blocked", not "dead"
+BLOCKED_STATUS = {401, 403, 429, 451, 520, 521, 522, 523, 524, 525, 526, 527, 530, 999}
 SECOND_LEVEL = {"co.kr", "or.kr", "go.kr", "ne.kr", "ac.kr", "co.uk", "org.uk", "com.au", "co.jp", "com.cn"}
 SOFT404 = re.compile(r"(404|not found|page not found|페이지를 찾을 수 없|존재하지 않)", re.I)
 RDAP = os.environ.get("RDAP_BASE", "https://rdap.org/domain/")
@@ -19,8 +22,8 @@ def reg_domain(host):
         return ".".join(parts[-3:])
     return ".".join(parts[-2:]) if len(parts) >= 2 else host
 
-def fetch(url, timeout=15):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,*/*"})
+def fetch(url, timeout=15, ua=UA):
+    req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "text/html,*/*"})
     ctx = ssl.create_default_context()
     try:
         with urllib.request.urlopen(req, timeout=timeout, context=ctx) as r:
@@ -67,11 +70,16 @@ def safe_browsing(urls):
 def check_url(url):
     t0 = time.time()
     r = fetch(url)
+    if r["status"] in BLOCKED_STATUS or r["status"] == 0:   # one retry with a browser UA (bot walls, transient network errors)
+        time.sleep(1.5)
+        r2 = fetch(url, ua=BROWSER_UA)
+        if r2["status"] and r2["status"] < 400 or (r["status"] == 0 and r2["status"] != 0):
+            r = r2
     host_in = urllib.parse.urlparse(url).hostname or ""
     host_out = urllib.parse.urlparse(r["final"]).hostname or ""
     flags = []
     if r["status"] == 0: flags.append(r.get("error", "net:unknown").split(":")[0] + "-error")
-    elif r["status"] >= 400: flags.append("http-%d" % r["status"])
+    elif r["status"] >= 400: flags.append(("blocked-%d" if r["status"] in BLOCKED_STATUS else "http-%d") % r["status"])
     if r["status"] and reg_domain(host_in) != reg_domain(host_out): flags.append("redirect-offdomain")
     m = re.search(r"<title[^>]*>(.*?)</title>", r.get("body", ""), re.I | re.S)
     title = re.sub(r"\s+", " ", m.group(1)).strip()[:100] if m else ""
@@ -104,7 +112,9 @@ def run(daily_path, out_path):
         if r["url"] in gsb: r["flags"].append("safebrowsing:" + gsb[r["url"]])
         del r["_domain"]
     bad = [r for r in results if r["flags"]]
-    summary = {"checked": len(results), "flagged": len(bad), "dead": sum(1 for r in results if r["status"] == 0 or r["status"] >= 400),
+    blocked = sum(1 for r in results if r["status"] in BLOCKED_STATUS)
+    summary = {"checked": len(results), "flagged": len(bad), "blocked": blocked,
+               "dead": sum(1 for r in results if (r["status"] == 0 or r["status"] >= 400) and r["status"] not in BLOCKED_STATUS),
                "safeBrowsing": "on" if os.environ.get("GSB_API_KEY") else "off"}
     doc = {"date": os.path.basename(daily_path)[:10], "checkedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            "summary": summary, "results": results}
