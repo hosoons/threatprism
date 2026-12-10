@@ -1,9 +1,10 @@
 {
  "date": "2026-12-10",
- "checkedAt": "2026-12-10T00:36:42+00:00",
+ "checkedAt": "2026-12-10T12:32:48+00:00",
  "summary": {
   "checked": 29,
   "flagged": 4,
+  "blocked": 0,
   "dead": 3,
   "safeBrowsing": "off"
  },
@@ -14,7 +15,7 @@
    "finalHost": "www.lightreading.com",
    "title": "Eurobites: Ericsson cozies up to Etisalat for 6G explorations",
    "flags": [],
-   "ms": 119,
+   "ms": 901,
    "id": "inc-2026-1210-014",
    "domainAgeDays": null
   },
@@ -24,7 +25,7 @@
    "finalHost": "www.lightreading.com",
    "title": "Eurobites: Nokia tests digital-twin tech with SK Telecom, Nvidia",
    "flags": [],
-   "ms": 116,
+   "ms": 2363,
    "id": "inc-2026-1210-014",
    "domainAgeDays": null
   },
@@ -34,7 +35,7 @@
    "finalHost": "www.lightreading.com",
    "title": "EchoStar, Crown Castle clash over Dish Wireless payout plan",
    "flags": [],
-   "ms": 115,
+   "ms": 701,
    "id": "inc-2026-1210-013",
    "domainAgeDays": null
   },
@@ -44,21 +45,19 @@
    "finalHost": "www.lightreading.com",
    "title": "Equatys targets mobile satellite services by end 2029",
    "flags": [],
-   "ms": 127,
+   "ms": 139,
    "id": "inc-2026-1210-012",
    "domainAgeDays": null
   },
   {
    "url": "https://www.globenewswire.com/news-release/2026/12/09/3418218/0/en/viasat-awarded-up-to-2-6-billion-equatys-prime-technology-contract-creating-multi-year-revenue-growth-opportunity-and-multiple-pathways-for-value-creation.html",
-   "status": 403,
+   "status": 200,
    "finalHost": "www.globenewswire.com",
-   "title": "",
-   "flags": [
-    "http-403"
-   ],
-   "ms": 127,
+   "title": "Viasat Awarded Up to $2.6 Billion Equatys Prime Technology",
+   "flags": [],
+   "ms": 883,
    "id": "inc-2026-1210-012",
-   "domainAgeDays": 7032
+   "domainAgeDays": null
   },
   {
    "url": "https://www.helpnetsecurity.com/2026/12/08/whatsapp-scam-alert-feature/",
@@ -66,7 +65,7 @@
    "finalHost": "www.helpnetsecurity.com",
    "title": "WhatsApp rolls out Scam Alerts to flag scam-like messages from non-contacts - Help Net Security",
    "flags": [],
-   "ms": 306,
+   "ms": 260,
    "id": "inc-2026-1210-011",
    "domainAgeDays": null
   },
@@ -76,7 +75,7 @@
    "finalHost": "curia.europa.eu",
    "title": "",
    "flags": [],
-   "ms": 937,
+   "ms": 1039,
    "id": "inc-2026-1210-010",
    "domainAgeDays": null
   },
@@ -86,7 +85,7 @@
    "finalHost": "www.eunews.it",
    "title": "EU court rules against Meta over targeted advertising on Facebook and Instagram",
    "flags": [],
-   "ms": 1934,
+   "ms": 1160,
    "id": "inc-2026-1210-010",
    "domainAgeDays": null
   },
@@ -96,7 +95,7 @@
    "finalHost": "news.sktelecom.com",
    "title": "SKT, ‘6G 비전 페스트 2026’ 참가, 피지컬 AI의 두뇌가 될 네트워크 선보인다 &#8211; SK텔레콤 뉴스룸",
    "flags": [],
-   "ms": 974,
+   "ms": 868,
    "id": "inc-2026-1210-009",
    "domainAgeDays": null
   },
@@ -106,7 +105,7 @@
    "finalHost": "www.asiatoday.co.kr",
    "title": "‘6G 시대’ 통신 3사 CEO들의 주안점…SKT ‘네트워킹’·KT ‘해저케이블’·LGU+ ‘사람’ - 아시아투데이",
    "flags": [],
-   "ms": 1486,
+   "ms": 1602,
    "id": "inc-2026-1210-009",
    "domainAgeDays": 7820
   },
@@ -116,7 +115,7 @@
    "finalHost": "www.lightreading.com",
    "title": "Samsung has found AI-RAN use for Nvidia – but not like Nokia's",
    "flags": [],
-   "ms": 47,
+   "ms": 774,
    "id": "inc-2026-1210-008",
    "domainAgeDays": null
   },
@@ -126,7 +125,7 @@
    "finalHost": "www.digitaltoday.co.kr",
    "title": "Nokia to work with SKT, Nvidia on AI-RAN using digital twin",
    "flags": [],
-   "ms": 1510,
+   "ms": 1383,
    "id": "inc-2026-1210-007",
    "domainAgeDays": 4826
   },
@@ -136,9 +135,9 @@
    "finalHost": "sec.cloudapps.cisco.com",
    "title": "Cisco Secure Email Gateway Code Injection Vulnerability",
    "flags": [],
-   "ms": 473,
+   "ms": 489,
    "id": "inc-2026-1210-006",
-   "domainAgeDays": 14454
+   "domainAgeDays": 14455
   },
   {
    "url": "https://securityonline.info/cisco-secure-email-gateway-cve-2026-131530-exploited/",
@@ -148,7 +147,7 @@
    "flags": [
     "net-error"
    ],
-   "ms": 15233,
+   "ms": 31576,
    "id": "inc-2026-1210-006",
    "domainAgeDays": null
   },
@@ -160,7 +159,7 @@
    "flags": [
     "new-domain<90d"
    ],
-   "ms": 889,
+   "ms": 1099,
    "id": "inc-2026-1210-006",
    "domainAgeDays": 75
   },
@@ -170,7 +169,7 @@
    "finalHost": "www.helpnetsecurity.com",
    "title": "Cobalt Strike licenses revoked by Fortra after security incident - Help Net Security",
    "flags": [],
-   "ms": 379,
+   "ms": 191,
    "id": "inc-2026-1210-005",
    "domainAgeDays": null
   },
@@ -180,7 +179,7 @@
    "finalHost": "therecord.media",
    "title": "Fortra revokes all Cobalt Strike licenses after ‘AI-driven’ security incident | The Record from Reco",
    "flags": [],
-   "ms": 236,
+   "ms": 206,
    "id": "inc-2026-1210-005",
    "domainAgeDays": null
   },
@@ -190,9 +189,9 @@
    "finalHost": "my.f5.com",
    "title": "myF5",
    "flags": [],
-   "ms": 590,
+   "ms": 375,
    "id": "inc-2026-1210-004",
-   "domainAgeDays": 11149
+   "domainAgeDays": 11150
   },
   {
    "url": "https://breachnews.com/cyber-attacks/f5-big-ip-apm-vdi-zero-day-exploited/",
@@ -200,7 +199,7 @@
    "finalHost": "breachnews.com",
    "title": "F5 BIG-IP APM Zero-Day CVE-2026-145717 Exploited in Attacks",
    "flags": [],
-   "ms": 163,
+   "ms": 190,
    "id": "inc-2026-1210-004",
    "domainAgeDays": 2935
   },
@@ -212,7 +211,7 @@
    "flags": [
     "net-error"
    ],
-   "ms": 15093,
+   "ms": 31540,
    "id": "inc-2026-1210-004",
    "domainAgeDays": null
   },
@@ -222,7 +221,7 @@
    "finalHost": "www.news1.kr",
    "title": "[단독] 웅진프리드라이프, 개인정보 유출 의심 정황…&quot;비정상 외부 접근 확인&quot; - 뉴스1",
    "flags": [],
-   "ms": 697,
+   "ms": 3290,
    "id": "inc-2026-1210-003",
    "domainAgeDays": null
   },
@@ -232,9 +231,9 @@
    "finalHost": "www.boannews.com",
    "title": "웅진프리드라이프 해킹 정황... 개인정보 유출 가능성 < 긴급경보 < 사건·사고 < 기사본문 - 보안뉴스",
    "flags": [],
-   "ms": 1227,
+   "ms": 977,
    "id": "inc-2026-1210-003",
-   "domainAgeDays": 7849
+   "domainAgeDays": 7850
   },
   {
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210113",
@@ -242,7 +241,7 @@
    "finalHost": "www.dailysecu.com",
    "title": "웅진그룹 계열사 잇단 해킹…웅진프리드라이프 침해사고 발생, 개인정보 유출 조사 < 긴급속보 < 이슈 < 기사본문 - 데일리시큐",
    "flags": [],
-   "ms": 1257,
+   "ms": 889,
    "id": "inc-2026-1210-003",
    "domainAgeDays": 5739
   },
@@ -252,17 +251,19 @@
    "finalHost": "www.securityweek.com",
    "title": "Microsoft &#039;NemesIIS&#039; Vulnerability Exploited in the Wild",
    "flags": [],
-   "ms": 104,
+   "ms": 56,
    "id": "inc-2026-1210-002",
    "domainAgeDays": null
   },
   {
    "url": "https://www.cert.europa.eu/publications/security-advisories/2026-024/",
-   "status": 200,
+   "status": 0,
    "finalHost": "www.cert.europa.eu",
-   "title": "CERT-EU - Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
-   "flags": [],
-   "ms": 861,
+   "title": "",
+   "flags": [
+    "net-error"
+   ],
+   "ms": 32662,
    "id": "inc-2026-1210-002",
    "domainAgeDays": null
   },
@@ -272,7 +273,7 @@
    "finalHost": "msrc.microsoft.com",
    "title": "Security Update Guide - Microsoft Security Response Center",
    "flags": [],
-   "ms": 179,
+   "ms": 233,
    "id": "inc-2026-1210-002",
    "domainAgeDays": null
   },
@@ -282,7 +283,7 @@
    "finalHost": "www.theregister.com",
    "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
    "flags": [],
-   "ms": 263,
+   "ms": 218,
    "id": "inc-2026-1210-002",
    "domainAgeDays": null
   },
@@ -292,7 +293,7 @@
    "finalHost": "www.securityweek.com",
    "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack - Sec",
    "flags": [],
-   "ms": 73,
+   "ms": 62,
    "id": "inc-2026-1210-001",
    "domainAgeDays": null
   },
@@ -302,7 +303,7 @@
    "finalHost": "securityaffairs.com",
    "title": "Transnet declares force majeure after cyber incident disrupts South African ports",
    "flags": [],
-   "ms": 432,
+   "ms": 427,
    "id": "inc-2026-1210-001",
    "domainAgeDays": null
   }
