@@ -1,0 +1,531 @@
+[
+ {
+  "id": "inc-2026-1210-014",
+  "title": "에릭슨·에티살랏 UAE, 6G 준비 및 드론 기지국 협력",
+  "category": "TEL",
+  "severity": "low",
+  "country": "AE",
+  "countryName": "아랍에미리트",
+  "region": "Middle East",
+  "lat": 25.2048,
+  "lng": 55.2708,
+  "source": "Light Reading",
+  "sourceUrl": "https://www.lightreading.com/6g/eurobites-ericsson-cozies-up-to-etisalat-for-6g-explorations",
+  "date": "2026-12-08",
+  "summary": "에릭슨과 e& UAE(에티살랏)가 5G 어드밴스드망의 6G 전환 로드맵·PoC를 위한 협력에 합의한 데 이어, 하루 뒤 UAE의 '주권' 운영 수요를 위한 공중 통신(드론 탑재 'cell on wings') 검증 MoU를 추가 체결했다. 임무필수(mission-critical) 서비스와 장기체공 플랫폼 연결도 범위에 포함된다.",
+  "tags": [
+   "telecom",
+   "6g",
+   "ericsson",
+   "mission-critical"
+  ],
+  "score": 21,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.lightreading.com/virtualization/eurobites-nokia-tests-digital-twin-tech-with-sk-telecom-nvidia"
+  ],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1210-013",
+  "title": "에코스타, 디시 채권자 8.2억달러 지급안…크라운캐슬 반발",
+  "category": "MKT",
+  "severity": "low",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 39.7392,
+  "lng": -104.9903,
+  "source": "Light Reading",
+  "sourceUrl": "https://www.lightreading.com/regulatory-politics/echostar-crown-castle-clash-over-proposed-payouts-to-dish-wireless-creditors",
+  "date": "2026-12-08",
+  "summary": "에코스타가 FCC가 AT&T·스페이스X 주파수 매각 조건으로 만든 24억달러 신탁에서 디시 와이어리스 채권자 521곳에 약 8.24억달러를 연내 지급하는 안을 제시했다. 35억달러 이상을 청구한 크라운캐슬은 합의 대상에서 빠졌고 조기 지급이 신탁을 고갈시킨다며 반발했다. 신탁 규정 변경에는 FCC 승인이 필요하다.",
+  "tags": [
+   "telecom",
+   "m-and-a",
+   "spectrum",
+   "fcc"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1210-012",
+  "title": "Space42·비아샛 합작 Equatys 출범, 위성 160기 26억달러 발주",
+  "category": "MKT",
+  "severity": "low",
+  "country": "AE",
+  "countryName": "아랍에미리트",
+  "region": "Middle East",
+  "lat": 24.4539,
+  "lng": 54.3773,
+  "source": "Light Reading",
+  "sourceUrl": "https://www.lightreading.com/satellite/equatys-targets-mobile-satellite-services-by-end-2029",
+  "date": "2026-12-09",
+  "summary": "UAE Space42와 비아샛이 위성-단말 직접통신(D2D)·이동위성(MSS) 합작사 Equatys를 공식 설립하고 2029년 말 상용 서비스를 목표로 제시했다. 비아샛은 첫 위성 160기에 대한 26억달러 규모 주계약을 맡았으며, 100MHz 이상의 MSS 주파수와 전 세계 400여 이동통신사와의 상업 계약을 기반으로 한다.",
+  "tags": [
+   "telecom",
+   "satellite",
+   "direct-to-device",
+   "m-and-a"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.globenewswire.com/news-release/2026/12/09/3418218/0/en/viasat-awarded-up-to-2-6-billion-equatys-prime-technology-contract-creating-multi-year-revenue-growth-opportunity-and-multiple-pathways-for-value-creation.html"
+  ],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1210-011",
+  "title": "왓츠앱, 비연락처 메시지 대상 온디바이스 사기 경고 도입",
+  "category": "TCH",
+  "severity": "low",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.4848,
+  "lng": -122.1484,
+  "source": "Help Net Security",
+  "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/whatsapp-scam-alert-feature/",
+  "date": "2026-12-08",
+  "summary": "왓츠앱이 연락처에 없는 발신자의 메시지를 단말 내 머신러닝 모델로 분석해 알려진 사기 패턴이면 대화를 일시 중지하고 발신 위치·공통 그룹 여부를 보여주는 선택형 'Scam Alert'를 배포하기 시작했다. 모델 버전은 공개 로그에 기록되고 검증 실패 시 로드되지 않으며, 영어권 국가부터 시작해 2027년 다른 언어로 확대된다.",
+  "tags": [
+   "scam",
+   "messaging",
+   "on-device-ai",
+   "fraud-prevention"
+  ],
+  "score": 28,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 15,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1210-010",
+  "title": "EU 일반법원, 메타 맞춤광고 EEA 전역 금지 결정 적법 판결",
+  "category": "REG",
+  "severity": "low",
+  "country": "LU",
+  "countryName": "룩셈부르크(EU)",
+  "region": "Europe",
+  "lat": 49.6116,
+  "lng": 6.1319,
+  "source": "Court of Justice of the European Union",
+  "sourceUrl": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260176en.pdf",
+  "date": "2026-12-09",
+  "summary": "EU 일반법원은 12월 9일 메타가 EDPB 긴급구속결정(01/2023)에 불복한 소송(T-8/24)을 기각했다. 법원은 맞춤광고가 페이스북·인스타그램 서비스 제공에 객관적으로 필수적이지 않아 계약을 근거로 한 개인정보 처리가 불가하며, EDPB가 EEA 전역 금지를 명할 권한이 있다고 판단했다. 메타는 2개월 10일 내 EU 사법재판소에 상소할 수 있다.",
+  "tags": [
+   "privacy",
+   "gdpr",
+   "regulation",
+   "meta",
+   "eu"
+  ],
+  "score": 33,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 15,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.eunews.it/en/2026/12/09/eu-court-rules-against-meta-over-targeted-advertising-on-facebook-and-instagram/",
+   "https://www.lightreading.com/virtualization/eurobites-nokia-tests-digital-twin-tech-with-sk-telecom-nvidia"
+  ],
+  "cves": [],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1210-009",
+  "title": "SKT, 6G 비전 페스트서 AI-RAN 안전순찰 로봇 시연",
+  "category": "TEL",
+  "severity": "low",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.3925,
+  "lng": 126.639,
+  "source": "SK텔레콤 뉴스룸",
+  "sourceUrl": "https://news.sktelecom.com/233720",
+  "date": "2026-12-09",
+  "summary": "SKT는 과기정통부 주최 '6G 비전 페스트 2026'(12월 9~11일, 송도)에서 하이퍼 AI 네트워크·AI-RAN 등 11개 전시물을 공개했다. SK인천석유화학에서 실증한 화재·쓰러짐 감지 후 사족보행 로봇을 투입하는 AI-RAN 안전순찰과 카메라 없이 전파로 드론·사람을 감지하는 ISAC 기술을 선보였다.",
+  "tags": [
+   "telecom",
+   "6g",
+   "ai-ran",
+   "physical-ai"
+  ],
+  "score": 33,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.asiatoday.co.kr/kn/view.php?key=20261209010003814"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "B"
+ },
+ {
+  "id": "inc-2026-1210-008",
+  "title": "삼성, AI-RAN에 GPU 제한적 활용…인텔 CPU 중심 유지",
+  "category": "TCH",
+  "severity": "low",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.2636,
+  "lng": 127.0286,
+  "source": "Light Reading",
+  "sourceUrl": "https://www.lightreading.com/5g/samsung-has-found-ai-ran-use-for-nvidia-but-not-like-nokia-s",
+  "date": "2026-12-09",
+  "summary": "삼성 네트웍스는 엔비디아 GPU를 일부 망 기능 실험에 쓰고 있지만 저전력 기지국에는 적합하지 않다며 GPU가 주류 사용처가 되지는 않을 것이라고 밝혔다. 삼성 vRAN은 인텔 x86 CPU 중심이며 AMD 다코어 제품용 SW 기반 FEC도 개발했다. 엔비디아에 10억달러 투자를 받은 노키아의 GPU 기반 RAN 전략과 대비된다.",
+  "tags": [
+   "telecom",
+   "ai-ran",
+   "vran",
+   "samsung"
+  ],
+  "score": 33,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1210-007",
+  "title": "노키아·SKT·엔비디아, AI-RAN용 5G 디지털트윈 실증",
+  "category": "TEL",
+  "severity": "low",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.4563,
+  "lng": 126.7052,
+  "source": "Light Reading",
+  "sourceUrl": "https://www.lightreading.com/virtualization/eurobites-nokia-tests-digital-twin-tech-with-sk-telecom-nvidia",
+  "date": "2026-12-09",
+  "summary": "노키아가 인천 6G 비전페스트 2026에서 SK텔레콤 상용 5G망 일부를 엔비디아 Aerial Omniverse 기반으로 복제한 RAN 디지털트윈을 공개했다. 3D 도시지도·기지국 설정·SKT 실측 데이터·레이트레이싱을 결합해 수신신호세기(RSRP)를 평균 92% 정확도로 예측했다. 통신사는 망 변경·SW 업그레이드 영향을 상용망 적용 전에 가상으로 검증할 수 있다.",
+  "tags": [
+   "telecom",
+   "ai-ran",
+   "digital-twin",
+   "6g",
+   "sk-telecom"
+  ],
+  "score": 33,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.digitaltoday.co.kr/en/view/136715/nokia-skt-nvidia-cooperate-on-ai-ran-using-digital-twin"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1210-006",
+  "title": "시스코 보안 이메일 게이트웨이 스팸엔진 결함 악용, 루트 탈취",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.34,
+  "lng": -121.89,
+  "source": "Cisco PSIRT",
+  "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+  "date": "2026-12-09",
+  "summary": "시스코는 Secure Email Gateway의 Anti-Spam 엔진이 이메일 헤더를 처리하는 과정의 코드 인젝션 취약점(CVSS 6.5, 영향도 Critical)이 실제 공격에 악용되고 있다고 밝혔다. 조작된 이메일 한 통으로 인증 없이 루트 권한 명령 실행이 가능하며, CISA가 12월 9일 KEV에 등재했다. Anti-Spam 엔진 3.13.3-118 이상으로 갱신해야 하며 우회책은 없다.",
+  "tags": [
+   "kev",
+   "email-security",
+   "cisco",
+   "rce",
+   "zero-day"
+  ],
+  "score": 63,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://securityonline.info/cisco-secure-email-gateway-cve-2026-131530-exploited/",
+   "https://chipdispatch.com/articles/cisa-gives-federal-agencies-3-days-to-patch-cisco-f5-microsoft-rce-flaws"
+  ],
+  "cves": [
+   "CVE-2026-131530"
+  ],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "B",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1210-005",
+  "title": "포트라, 'AI 기반' 침해 후 코발트스트라이크 라이선스 전면 폐기",
+  "category": "INC",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 44.85,
+  "lng": -93.47,
+  "source": "Help Net Security",
+  "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/",
+  "date": "2026-12-08",
+  "summary": "포트라가 'AI 기반 사이버보안 사건'을 탐지해 코발트스트라이크 다운로드 서버를 내리고 모든 라이선스 키를 폐기·재발급했으며, 구 라이선스를 거부하는 4.13.1 버전을 배포했다. 브랜드보호·이메일 분석 등 4개 제품의 외부 서비스도 일시 중단했다. 회사는 고객정보와 배포 패키지 변조 증거는 없다고 밝혔다.",
+  "tags": [
+   "supply-chain",
+   "red-team-tools",
+   "ai-attack",
+   "license"
+  ],
+  "score": 68,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 15,
+   "domestic": 8
+  },
+  "crossCheckUrls": [
+   "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident"
+  ],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1210-004",
+  "title": "F5 BIG-IP APM VDI 원격코드실행 결함 악용, KEV 등재",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 47.61,
+  "lng": -122.33,
+  "source": "F5",
+  "sourceUrl": "https://my.f5.com/manage/s/article/K000163963",
+  "date": "2026-12-09",
+  "summary": "F5는 VDI 프로필을 쓰는 BIG-IP APM에서 인증 없이 TMM 내부 코드 실행이 가능한 취약점(CVSS 9.8)이 악용됐다고 밝혔고, CISA가 12월 9일 KEV에 등재해 12월 12일까지 조치를 요구했다. 같은 날 F5 AI Guardrails의 관리자 SSRF 취약점(CVE-2026-144435)도 악용 목록에 올랐다.",
+  "tags": [
+   "kev",
+   "vpn",
+   "f5",
+   "rce",
+   "network-equipment"
+  ],
+  "score": 73,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://breachnews.com/cyber-attacks/f5-big-ip-apm-vdi-zero-day-exploited/",
+   "https://securityonline.info/f5-december-2026-patches-cve-2026-145717/",
+   "https://chipdispatch.com/articles/cisa-gives-federal-agencies-3-days-to-patch-cisco-f5-microsoft-rce-flaws"
+  ],
+  "cves": [
+   "CVE-2026-145717",
+   "CVE-2026-144435"
+  ],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "B",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1210-003",
+  "title": "웅진프리드라이프 외부 침입, 고객정보 유출 조사",
+  "category": "INC",
+  "severity": "high",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "뉴스1",
+  "sourceUrl": "https://www.news1.kr/industry/general-industry/6381308",
+  "date": "2026-12-09",
+  "summary": "상조업계 1위 웅진프리드라이프는 12월 7일 정보시스템에 대한 비정상적 외부 접근을 확인하고 전 고객에게 개인정보 유출 가능성을 안내했다. DR 시스템으로 복구했으며 개인정보위·KISA에 신고했고, 유출 여부와 규모는 조사 중이다. 최근 계열사 웅진씽크빅에서도 추가 유출이 확인됐다.",
+  "tags": [
+   "data-breach",
+   "intrusion",
+   "korea"
+  ],
+  "score": 73,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.boannews.com/news/articleView.html?idxno=147890",
+   "https://www.dailysecu.com/news/articleView.html?idxno=210113"
+  ],
+  "cves": [],
+  "trust": 90,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1210-002",
+  "title": "IIS·ASP.NET 'NemesIIS' RCE, 공개 수시간 만에 대량 악용",
+  "category": "VUL",
+  "severity": "critical",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 47.67,
+  "lng": -122.12,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+  "date": "2026-12-09",
+  "summary": "12월 패치로 공개된 .NET Framework ASP.NET 런타임 컴파일 파이프라인의 코드 인젝션 취약점(CVSS 9.8)이 단일 HTTP 요청만으로 인증 없이 원격 코드 실행을 허용한다. Huntress는 공개 후 약 24시간 만에 788개 조직의 IIS 서버 877대가 침해됐다고 밝혔고, CISA는 KEV에 등재해 12월 12일까지 패치를 지시했다. 침해 후 웹셸·Cobalt Strike·크립토마이너 설치와 ASP.NET 머신키 탈취가 관측됐다.",
+  "tags": [
+   "zero-day",
+   "rce",
+   "microsoft",
+   "iis",
+   "kev"
+  ],
+  "score": 80,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 15,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.cert.europa.eu/publications/security-advisories/2026-024/",
+   "https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2026-142748",
+   "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+   "https://chipdispatch.com/articles/cisa-gives-federal-agencies-3-days-to-patch-cisco-f5-microsoft-rce-flaws"
+  ],
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "trust": 100,
+  "sourceTier": "T1",
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1210-001",
+  "title": "남아공 트랜스넷 항만 악성코드 공격, 컨테이너터미널 5곳 마비",
+  "category": "INC",
+  "severity": "critical",
+  "country": "ZA",
+  "countryName": "남아프리카공화국",
+  "region": "Africa",
+  "lat": -29.86,
+  "lng": 31.02,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+  "date": "2026-12-08",
+  "summary": "남아공 국영 항만운영사 트랜스넷 포트터미널스가 터미널 운영시스템(NAVIS)에서 악성코드를 발견해 격리하면서 더반 등 컨테이너터미널 5곳의 운영이 중단됐고 불가항력을 선언했다. 12월 8일부터 두 곳씩 단계적으로 복구 중이며, 회사는 데이터 유출 정황은 없다고 밝혔다. 공격 주체와 악성코드 종류는 공개되지 않았다.",
+  "tags": [
+   "critical-infrastructure",
+   "ports",
+   "malware",
+   "outage",
+   "africa"
+  ],
+  "score": 88,
+  "scoreFactors": {
+   "target": 30,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 15,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://securityaffairs.com/204834/cyber-crime/transnet-declares-force-majeure-after-cyber-incident-disrupts-south-african-ports.html"
+  ],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ }
+]
