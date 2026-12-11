@@ -1,0 +1,289 @@
+{
+ "date": "2026-12-11",
+ "checkedAt": "2026-12-11T00:36:42+00:00",
+ "summary": {
+  "checked": 27,
+  "flagged": 3,
+  "blocked": 3,
+  "dead": 0,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+   "status": 200,
+   "finalHost": "www.nist.gov",
+   "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment | NIST",
+   "flags": [],
+   "ms": 171,
+   "id": "inc-2026-1211-014",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.lightreading.com/operations/eurobites-bics-agrees-to-buy-ibasis-for-107m",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Eurobites: BICS agrees to buy iBasis for €107M",
+   "flags": [],
+   "ms": 112,
+   "id": "inc-2026-1211-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.lightreading.com/semiconductors/verizon-debuts-intel-s-granite-rapids-for-5g-with-samsung",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Verizon debuts Intel's Granite Rapids for 5G with Samsung",
+   "flags": [],
+   "ms": 155,
+   "id": "inc-2026-1211-012",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.fierce-network.com/wireless/verizon-and-samsung-light-next-generation-vran",
+   "status": 403,
+   "finalHost": "www.fierce-network.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1656,
+   "id": "inc-2026-1211-012",
+   "domainAgeDays": 1051
+  },
+  {
+   "url": "https://www.lightreading.com/security/ai-speeds-up-attacks-but-doesn-t-change-cybersecurity-basics-orange",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "AI speeds up cyberattacks but doesn't change basics – Orange",
+   "flags": [],
+   "ms": 112,
+   "id": "inc-2026-1211-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.mobileworldlive.com/orange/orange-warns-ai-helps-cybercriminals-cast-a-wider-net/",
+   "status": 403,
+   "finalHost": "www.mobileworldlive.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1658,
+   "id": "inc-2026-1211-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft - SecurityWeek",
+   "flags": [],
+   "ms": 324,
+   "id": "inc-2026-1211-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://securityaffairs.com/205011/data-breach/two-hacking-groups-claim-to-have-stolen-nearly-one-million-nestle-records.html",
+   "status": 200,
+   "finalHost": "securityaffairs.com",
+   "title": "Two hacking groups claim to have stolen nearly one million Nestlé records",
+   "flags": [],
+   "ms": 555,
+   "id": "inc-2026-1211-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.gsma.com/newsroom/press-release/gsma-tackling-scams-and-strengthening-digital-trust-critical-to-indonesias-next-phase-of-digital-growth/",
+   "status": 403,
+   "finalHost": "www.gsma.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1623,
+   "id": "inc-2026-1211-009",
+   "domainAgeDays": 11529
+  },
+  {
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793080&pWise=sub&pWiseSub=C5",
+   "status": 200,
+   "finalHost": "www.korea.kr",
+   "title": "개인정보위, 초등교사 개인정보 유출한 '아이스크림미디어' 제재 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "flags": [],
+   "ms": 1406,
+   "id": "inc-2026-1211-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://ddaily.co.kr/page/view/2026121009123923425",
+   "status": 200,
+   "finalHost": "www.ddaily.co.kr",
+   "title": "초등교사 서비스서 45만 정보 유출&hellip;아이스크림미디어에 과징금 17억원 - 디지털데일리",
+   "flags": [],
+   "ms": 2184,
+   "id": "inc-2026-1211-008",
+   "domainAgeDays": 7942
+  },
+  {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147911",
+   "status": 200,
+   "finalHost": "www.boannews.com",
+   "title": "초등교사 45만명 개인정보 유출... 교육 콘텐츠 기업 아이스크림미디어 과징금 17억원 < 공공·정책 < 기사본문 - 보안뉴스",
+   "flags": [],
+   "ms": 1141,
+   "id": "inc-2026-1211-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.kisa.or.kr/401/form?postSeq=3817",
+   "status": 200,
+   "finalHost": "www.kisa.or.kr",
+   "title": "KISA 한국인터넷진흥원",
+   "flags": [],
+   "ms": 889,
+   "id": "inc-2026-1211-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://zdnet.co.kr/view/?no=20261210160154",
+   "status": 200,
+   "finalHost": "zdnet.co.kr",
+   "title": "국가안보실 &#34;국가주요기반시설 디지털 자산 전부 파악&#34; - ZDNet korea",
+   "flags": [],
+   "ms": 1859,
+   "id": "inc-2026-1211-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.etnews.com/20261210000430",
+   "status": 200,
+   "finalHost": "www.etnews.com",
+   "title": "[뉴스줌인] 국가 사이버안보 새 전략…컨트롤타워 실효성 확보 과제 - 전자신문",
+   "flags": [],
+   "ms": 793,
+   "id": "inc-2026-1211-007",
+   "domainAgeDays": 10133
+  },
+  {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147916",
+   "status": 200,
+   "finalHost": "www.boannews.com",
+   "title": "정부, 국가 사이버안보 전략 수립... 국가 차원 AI 보안 모델 개발 추진 < 공공·정책 < 기사본문 - 보안뉴스",
+   "flags": [],
+   "ms": 935,
+   "id": "inc-2026-1211-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Cyberattacks Hit Several Munich Re Group Companies - SecurityWeek",
+   "flags": [],
+   "ms": 124,
+   "id": "inc-2026-1211-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://therecord.media/munich-re-cyber-insurance-offline",
+   "status": 200,
+   "finalHost": "therecord.media",
+   "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks | The Record from Recorded Futu",
+   "flags": [],
+   "ms": 201,
+   "id": "inc-2026-1211-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Australia Post Data Breach Impacts 5.3 Million People - SecurityWeek",
+   "flags": [],
+   "ms": 126,
+   "id": "inc-2026-1211-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+   "status": 200,
+   "finalHost": "therecord.media",
+   "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data | The ",
+   "flags": [],
+   "ms": 193,
+   "id": "inc-2026-1211-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+   "flags": [],
+   "ms": 128,
+   "id": "inc-2026-1211-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.scourt.go.kr/portal/news/NewsViewAction.work;jsessionid=vsCmj4abzUMdEWxytfGdR8vImU8KcSdqManYGNOCz9RWaoiYjYI76QVcK1ACjdDx.BJEUWS04_servlet_SCWWW?pageIndex=1&searchWord=&searchOption=&gubun=3&seqnum=2921",
+   "status": 200,
+   "finalHost": "www.scourt.go.kr",
+   "title": "⿡ ȳ - ҽ",
+   "flags": [],
+   "ms": 2263,
+   "id": "inc-2026-1211-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147918",
+   "status": 200,
+   "finalHost": "www.boannews.com",
+   "title": "대법원 포털 우회 접근... 비공개 판례 데이터 유출 < 사건·사고 < 기사본문 - 보안뉴스",
+   "flags": [],
+   "ms": 1310,
+   "id": "inc-2026-1211-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+   "flags": [],
+   "ms": 76,
+   "id": "inc-2026-1211-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://zdnet.co.kr/view/?no=20261210225530",
+   "status": 200,
+   "finalHost": "zdnet.co.kr",
+   "title": "과기정통부, LG 계열사 대상 침해사고 조사 착수 - ZDNet korea",
+   "flags": [],
+   "ms": 1715,
+   "id": "inc-2026-1211-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721995",
+   "status": 200,
+   "finalHost": "www.digitaltoday.co.kr",
+   "title": "LG 계열사 해킹 '중대 사고' 판단…정부, 민관합동조사단 가동 - 디지털투데이 (DigitalToday)",
+   "flags": [],
+   "ms": 1412,
+   "id": "inc-2026-1211-001",
+   "domainAgeDays": 4827
+  },
+  {
+   "url": "https://m.inews24.com/v/2036262",
+   "status": 200,
+   "finalHost": "m.inews24.com",
+   "title": "과기정통부, LG 계열사 3곳 침해사고 조사…민관합동조사단 구성",
+   "flags": [],
+   "ms": 279,
+   "id": "inc-2026-1211-001",
+   "domainAgeDays": 9957
+  }
+ ]
+}
