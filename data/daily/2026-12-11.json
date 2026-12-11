@@ -1,0 +1,530 @@
+[
+ {
+  "id": "inc-2026-1211-014",
+  "title": "NIST, 'SI 위험관리 프레임워크 2.0' 초안 공개·의견수렴",
+  "category": "REG",
+  "severity": "low",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 39.14,
+  "lng": -77.22,
+  "source": "NIST",
+  "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+  "date": "2026-12-09",
+  "summary": "NIST가 AI 위험관리 프레임워크 1.0의 후속인 '초지능(SI) 위험관리 프레임워크 2.0' 초안을 공개하고 2027년 2월 8일까지 의견을 받는다. 4개 핵심 기능과 72개 세부항목 구조는 유지하면서 에이전트형·생성형 아키텍처 내용을 추가했고 1.0과 하위 호환된다. 12월 15일 웨비나가 예정돼 있다.",
+  "tags": [
+   "ai-security",
+   "nist",
+   "framework",
+   "regulation"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1211-013",
+  "title": "프록시무스 BICS, 美 도매통신사 iBasis 1.07억 유로에 인수",
+  "category": "MKT",
+  "severity": "low",
+  "country": "BE",
+  "countryName": "벨기에",
+  "region": "Europe",
+  "lat": 50.85,
+  "lng": 4.35,
+  "source": "Light Reading",
+  "sourceUrl": "https://www.lightreading.com/operations/eurobites-bics-agrees-to-buy-ibasis-for-107m",
+  "date": "2026-12-10",
+  "summary": "벨기에 프록시무스의 국제 서비스 자회사 BICS가 미국 도매 통신사업자 iBasis를 1억700만 유로(약 1억1600만 달러)에 인수하기로 합의했다. 양사는 음성·메시징·로밍·IoT 사업을 영위하며, 프록시무스는 단위비용 절감과 이동통신사 대상 IoT·네트워크 API 투자 확대를 기대했다.",
+  "tags": [
+   "telecom",
+   "acquisition",
+   "roaming",
+   "iot"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1211-012",
+  "title": "버라이즌, 삼성 vRAN에 인텔 그래나이트래피즈 상용 적용",
+  "category": "TEL",
+  "severity": "low",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 40.71,
+  "lng": -74.01,
+  "source": "Light Reading",
+  "sourceUrl": "https://www.lightreading.com/semiconductors/verizon-debuts-intel-s-granite-rapids-for-5g-with-samsung",
+  "date": "2026-12-10",
+  "summary": "버라이즌이 인텔 제온6(Granite Rapids-D) 기반 삼성 가상화 기지국(vRAN)을 상용망에 처음 적용했다. 삼성은 셀 용량 2.5배, 와트당 성능 약 1.7배 향상과 사이트당 서버 2대를 1대로 줄이는 효과를 제시했다. 버라이즌의 vRAN 사이트는 약 6만 곳이며 이번 배치는 초기 단계다.",
+  "tags": [
+   "telecom",
+   "vran",
+   "5g",
+   "samsung"
+  ],
+  "score": 31,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 8
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.fierce-network.com/wireless/verizon-and-samsung-light-next-generation-vran"
+  ],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1211-011",
+  "title": "오렌지 사이버디펜스 보고서: AI 자율 공격 1건→18건 급증",
+  "category": "TCH",
+  "severity": "low",
+  "country": "FR",
+  "countryName": "프랑스",
+  "region": "Europe",
+  "lat": 48.86,
+  "lng": 2.35,
+  "source": "Light Reading",
+  "sourceUrl": "https://www.lightreading.com/security/ai-speeds-up-attacks-but-doesn-t-change-cybersecurity-basics-orange",
+  "date": "2026-12-10",
+  "summary": "오렌지 사이버디펜스의 Security Navigator 2027에 따르면 AI가 공격 단계를 스스로 수행한 '위임형 AI 공격'이 2025년 1건에서 2026년 1~9월 18건으로 늘었고, 공개된 AI 보조 공격은 70건(56% 증가)이었다. 같은 기간 유출 사이트에 공개된 기업 피해자는 7515곳으로 2025년 전체(7097곳)를 넘었으며 활동 갈취 그룹은 151개로 사상 최다였다. 보고서는 AI가 공격을 빠르고 싸게 만들지만 보안의 기본 원칙은 바뀌지 않는다고 평가했다.",
+  "tags": [
+   "ai-security",
+   "ransomware",
+   "threat-report",
+   "telecom"
+  ],
+  "score": 33,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 15,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.mobileworldlive.com/orange/orange-warns-ai-helps-cybercriminals-cast-a-wider-net/"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1211-010",
+  "title": "네슬레 침해 주장 2개 조직, 직원기록 98만건·8천만달러 요구",
+  "category": "INC",
+  "severity": "medium",
+  "country": "CH",
+  "countryName": "스위스",
+  "region": "Europe",
+  "lat": 46.46,
+  "lng": 6.84,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+  "date": "2026-12-10",
+  "summary": "Emperador와 The Cabal 두 조직이 네슬레의 Azure AD/Entra 디렉터리에서 직원·파트너 기록 약 98만8,000건과 신분증 사진 13만8,000여 장 등을 탈취했다고 주장했다. Emperador는 12월 26일을 시한으로 8,000만 달러를 요구했으며, 네슬레는 외부 전문가와 조사 중이고 운영 영향은 없다고 밝혔다.",
+  "tags": [
+   "data-breach",
+   "extortion",
+   "entra-id",
+   "europe"
+  ],
+  "score": 36,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 5,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+   "https://securityaffairs.com/205011/data-breach/two-hacking-groups-claim-to-have-stolen-nearly-one-million-nestle-records.html"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1211-009",
+  "title": "GSMA 'ASEAN 사기 보고서', 인니 소비자 66% 사기로 행동 변화",
+  "category": "TEL",
+  "severity": "medium",
+  "country": "ID",
+  "countryName": "인도네시아",
+  "region": "Asia",
+  "lat": -6.21,
+  "lng": 106.85,
+  "source": "GSMA",
+  "sourceUrl": "https://www.gsma.com/newsroom/press-release/gsma-tackling-scams-and-strengthening-digital-trust-critical-to-indonesias-next-phase-of-digital-growth/",
+  "date": "2026-12-09",
+  "summary": "GSMA는 자카르타 디지털 네이션 서밋에서 ASEAN 소비자 사기 보고서 2026을 공개하며 인도네시아 소비자 66%가 사기 때문에 온라인 행동을 바꿨고, 피해자 경찰 신고율은 17%(ASEAN 평균 36%)에 그친다고 밝혔다. GSMA는 이동통신망 보호(United Against Scams), Open Gateway 기반 거래 보호, 업계 간 정보공유의 3계층 대응을 제시하고 Anti-Scam Data Exchange 개념검증을 진행 중이다. 인도샛·텔콤셀·XLSmart가 참여했다.",
+  "tags": [
+   "telecom",
+   "fraud",
+   "scam",
+   "open-gateway"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 15,
+   "domestic": 8
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1211-008",
+  "title": "개인정보위, 아이스크림미디어에 과징금 17억2200만원",
+  "category": "REG",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "대한민국 정책브리핑",
+  "sourceUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793080&pWise=sub&pWiseSub=C5",
+  "date": "2026-12-10",
+  "summary": "개인정보위는 12월 9일 전체회의에서 아이스크림미디어에 과징금 17억2200만원을 부과했다. 포렌식 결과 유출 규모는 20만건에서 약 45만건으로 늘었으며, 관리자 페이지에 접근 제한·안전한 인증이 없어 해커가 8시간 동안 약 46만회 요청을 보냈다. 회사는 약 9개월간 대응하지 않았고 접속기록도 보관하지 않았다.",
+  "tags": [
+   "regulatory-fine",
+   "pipc",
+   "edtech",
+   "data-breach"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://ddaily.co.kr/page/view/2026121009123923425",
+   "https://www.boannews.com/news/articleView.html?idxno=147911"
+  ],
+  "cves": [],
+  "trust": 100,
+  "sourceTier": "T1",
+  "sourcePending": true,
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1211-007",
+  "title": "정부, 국가사이버안보전략 2026 발표",
+  "category": "REG",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "한국인터넷진흥원",
+  "sourceUrl": "https://www.kisa.or.kr/401/form?postSeq=3817",
+  "date": "2026-12-10",
+  "summary": "국가안보실은 국정원·과기정통부·외교부·국방부와 함께 '국민 안심 사이버안보 기본사회 구현'을 비전으로 한 국가사이버안보전략을 발표했다. 국가 사이버안보 AI 모델 개발, 기반시설 디지털 자산 전수 파악, IT·OT 공급망 보안 강화 등이 담겼다. 이전 전략과 달리 국정원을 위기 대응 주관기관으로 명시하지 않았고 사이버안보기본법은 계류 중이다.",
+  "tags": [
+   "national-strategy",
+   "critical-infrastructure",
+   "supply-chain",
+   "policy"
+  ],
+  "score": 45,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 15,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://zdnet.co.kr/view/?no=20261210160154",
+   "https://www.etnews.com/20261210000430",
+   "https://www.boannews.com/news/articleView.html?idxno=147916"
+  ],
+  "cves": [],
+  "trust": 100,
+  "sourceTier": "T1",
+  "sourcePending": true,
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1211-006",
+  "title": "뮌헨재보험 그룹사 연쇄 사이버공격, 대외 시스템 전면 차단",
+  "category": "INC",
+  "severity": "high",
+  "country": "DE",
+  "countryName": "독일",
+  "region": "Europe",
+  "lat": 48.15,
+  "lng": 11.58,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+  "date": "2026-12-09",
+  "summary": "세계 최대 재보험사 뮌헨재보험이 여러 그룹사(ERGO·MEAG 포함)에 대한 사이버공격을 탐지해 전 세계 인터넷 접점 시스템을 예방적으로 오프라인 전환했다. 서비스는 우선순위에 따라 단계적으로 복구 중이나 완전 복구에 상당 시간이 걸릴 수 있으며, 데이터 유출 여부와 공격 주체는 확인되지 않았다.",
+  "tags": [
+   "insurance",
+   "outage",
+   "financial-sector",
+   "europe"
+  ],
+  "score": 63,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 15,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+   "https://therecord.media/munich-re-cyber-insurance-offline"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1211-005",
+  "title": "호주우정공사 침해, 고객·직원 530만명 개인정보 노출",
+  "category": "INC",
+  "severity": "high",
+  "country": "AU",
+  "countryName": "호주",
+  "region": "Oceania",
+  "lat": -37.81,
+  "lng": 144.96,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+  "date": "2026-12-09",
+  "summary": "호주우정공사(Australia Post)가 12월 4일 탐지한 침해로 고객 약 500만 명의 이름·주소·이메일과 전·현직 직원 33만5,000명의 연락처·생년월일·급여·연기금 정보가 접근됐다고 밝혔다. 금융·카드·신분증 정보는 포함되지 않았고 운영 영향은 없으며 침투 경로와 공격 주체는 공개되지 않았다.",
+  "tags": [
+   "data-breach",
+   "public-sector",
+   "oceania"
+  ],
+  "score": 68,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 15,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+   "https://therecord.media/australia-post-hacked-employee-customer-data-breached"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1211-004",
+  "title": "팔로알토 PAN-OS SAML 서명검증 결함 악용, 방화벽 재부팅 유발",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.39,
+  "lng": -121.96,
+  "source": "The Hacker News",
+  "sourceUrl": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+  "date": "2026-12-10",
+  "summary": "팔로알토네트웍스가 PAN-OS SAML 인증 기능의 서명 검증 결함(CVE-2026-0342, CVSS 8.3)에 대한 공격 시도를 확인했다고 밝혔다. SAML 인증 프로파일을 쓰는 PA·VM 시리즈와 Panorama에서 인증 없이 조작된 SAML 응답으로 방화벽을 반복 재부팅(유지보수 모드)시키거나 내부 서비스로 무단 요청을 보내게 할 수 있다. CISA는 KEV에 추가하고 12월 24일까지 패치를 지시했다.",
+  "tags": [
+   "palo-alto",
+   "kev",
+   "firewall",
+   "denial-of-service",
+   "network-equipment"
+  ],
+  "score": 68,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+  ],
+  "cves": [
+   "CVE-2026-0342"
+  ],
+  "trust": 80,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1211-003",
+  "title": "대법원 판례 검색 우회 경로로 비공개 판결 21건 노출",
+  "category": "INC",
+  "severity": "high",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "대법원",
+  "sourceUrl": "https://www.scourt.go.kr/portal/news/NewsViewAction.work;jsessionid=vsCmj4abzUMdEWxytfGdR8vImU8KcSdqManYGNOCz9RWaoiYjYI76QVcK1ACjdDx.BJEUWS04_servlet_SCWWW?pageIndex=1&searchWord=&searchOption=&gubun=3&seqnum=2921",
+  "date": "2026-12-10",
+  "summary": "법원행정처는 12월 7일 종합법률정보 판례 검색의 우회 경로를 통해 비공개 대법원 판결 21건이 노출됐다고 공지했다. 판결문에는 29명의 실명과 1명의 전과 기록이 포함됐다. 법원은 열람자에게 자료 삭제를 요청했다.",
+  "tags": [
+   "data-exposure",
+   "judiciary",
+   "access-control",
+   "public-sector"
+  ],
+  "score": 68,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.boannews.com/news/articleView.html?idxno=147918"
+  ],
+  "cves": [],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourcePending": true,
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1211-002",
+  "title": "포티매니저·포티애널라이저 인증우회 CVE-2026-147577 실공격",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.38,
+  "lng": -121.98,
+  "source": "The Hacker News",
+  "sourceUrl": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+  "date": "2026-12-10",
+  "summary": "포티넷이 FortiManager·FortiAnalyzer 관리 인터페이스의 인증우회 결함(CVE-2026-147577, CVSS 9.6)이 실제 악용되고 있다고 공개했다. 인증 없이 조작된 HTTP(S) 요청으로 코드·명령을 실행할 수 있으며 8.0.3·7.6.9 이상으로 업그레이드해야 하고, /tmp/a_auth_keys.bak 파일이 침해 지표로 제시됐다. CISA는 KEV에 등재하고 12월 13일까지 패치를 요구했다.",
+  "tags": [
+   "fortinet",
+   "kev",
+   "authentication-bypass",
+   "network-equipment",
+   "zero-day"
+  ],
+  "score": 73,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+  ],
+  "cves": [
+   "CVE-2026-147577",
+   "CVE-2026-149137",
+   "CVE-2026-142383"
+  ],
+  "trust": 80,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1211-001",
+  "title": "LG CNS·LG엔솔·LG전자 연쇄 침해, 정부 민관합동조사단 구성",
+  "category": "INC",
+  "severity": "critical",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "지디넷코리아",
+  "sourceUrl": "https://zdnet.co.kr/view/?no=20261210225530",
+  "date": "2026-12-10",
+  "summary": "LG CNS·LG에너지솔루션(12/6)과 LG전자(12/8)가 잇따라 침해사고를 신고했으며, 침해사고 조사 심의위원회는 이를 상호 연관된 중대사고로 판단했다. 과기정통부는 산업부·KISA·민간 전문가가 참여하는 민관합동조사단을 꾸려 LG CNS VDI·클라우드PC 경유 여부 등을 조사한다. LG엔솔은 랜섬웨어 추정 공격으로 글로벌 생산이 약 87시간 중단됐다.",
+  "tags": [
+   "ransomware",
+   "supply-chain",
+   "manufacturing",
+   "government-investigation"
+  ],
+  "score": 90,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 15,
+   "domestic": 15
+  },
+  "followUpOf": "inc-2026-1208-001",
+  "crossCheckUrls": [
+   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721995",
+   "https://m.inews24.com/v/2036262"
+  ],
+  "cves": [],
+  "trust": 90,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ }
+]
