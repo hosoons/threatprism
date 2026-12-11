@@ -1,1 +1,96 @@
-{"date": "2026-12-11", "mode": "PRODUCTION", "status": "sent", "startedKst": "09:05:27", "lastStep": "sent", "writePath": "A", "error": null, "stepTimes": {"start": "09:05:27", "beacon": "09:05:38", "collected": "09:10:17", "published": "09:35:01", "pdfReady": "09:37:49", "sent": "09:45:29"}, "preflight": ["09:05:30 attempt=1 push_files=found PushNotification=found Gmail.send_message=found Drive.read_file_content=found Slack.send_message=found servers=GitHub_MCP,Gmail,Google_Drive,Slack"]}
+{
+ "date": "2026-12-11",
+ "mode": "PRODUCTION",
+ "timeline": {
+  "planned": {
+   "production": "09:05",
+   "earlyWatchdog": "09:20",
+   "publishFrom": "09:35",
+   "sendFrom": "09:45",
+   "target": "10:00",
+   "lateWatchdog": "10:08",
+   "delayAfter": "10:10"
+  },
+  "actual": {
+   "start": "09:05",
+   "beacon": "09:05",
+   "collected": "09:10",
+   "published": "09:35",
+   "pdfReady": "09:37",
+   "sent": "09:45"
+  },
+  "deviations": []
+ },
+ "collectors": [
+  "collector-kr: done 12 candidates ",
+  " collector-threat-global: done 14 candidates (several single-source/non-T2, may be held) ",
+  " collector-telecom-industry: done 8 candidates (Orange BE, MTN GH T3-only; FCC REG lacks gov original)"
+ ],
+ "stats": {
+  "candidates": 17,
+  "afterDedupe": 14,
+  "added": 14,
+  "total": 14,
+  "threatIndex": 78,
+  "threatLevel": "HIGH",
+  "floors": {
+   "korea>=4": 4,
+   "telecom>=3": 4,
+   "non-anglo>=3": 9
+  },
+  "kevEntries": 1825,
+  "gaps": [],
+  "missingCategories": [],
+  "verify": {
+   "checkedItems": 14,
+   "cve": {
+    "ok": 4,
+    "notfound": 0,
+    "rejected": 0,
+    "unchecked": 0
+   },
+   "cveIds": 4,
+   "linkChecked": 0,
+   "dropped": 0,
+   "cvssMismatch": 0,
+   "oldCve": 0,
+   "seconds": 0.4
+  },
+  "verifyDropped": []
+ },
+ "held": 14,
+ "heldReasons": [
+  "INC needs a T1 source or two independent T2 sources",
+  "REG needs the government/regulator original (T1)",
+  "trust 20 < 60",
+  "trust 40 < 60"
+ ],
+ "delivery": {
+  "sentAtKst": "2026-12-11 09:45",
+  "delayed": false,
+  "label": "정시",
+  "lateMinutes": 0,
+  "rule": "발송 09:45~10:00 KST, 10:10 초과 시 발송 지연"
+ },
+ "pdf": "generated",
+ "push": "sent",
+ "email": "sent to 5",
+ "slack": "ok",
+ "errors": [
+  "none"
+ ],
+ "status": "done",
+ "writePath": "A",
+ "stepTimes": {
+  "start": "09:05:27",
+  "beacon": "09:05:38",
+  "collected": "09:10:17",
+  "published": "09:35:01",
+  "pdfReady": "09:37:49",
+  "sent": "09:45:29"
+ },
+ "preflight": [
+  "09:05:30 attempt=1 push_files=found PushNotification=found Gmail.send_message=found Drive.read_file_content=found Slack.send_message=found servers=GitHub_MCP,Gmail,Google_Drive,Slack"
+ ],
+ "startedKst": "09:05:27"
+}
