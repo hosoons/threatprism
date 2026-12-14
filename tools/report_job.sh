@@ -97,6 +97,15 @@ if ! git diff --cached --quiet; then
   push_retry
 fi
 
+# Guard 4: if a newer commit changed the inputs while this run was building (typo fixes right after the 09:35 publish),
+# a later run of this workflow will build and post the final version - skip this stale Slack post (avoids duplicates).
+git fetch -q origin main || true
+LATEST_HASH=$( (git show origin/main:data/briefing.json; git show "origin/main:data/daily/$D.json") 2>/dev/null | sha256sum | cut -c1-16)
+if [ "${GITHUB_EVENT_NAME:-}" = "push" ] && [ -n "$LATEST_HASH" ] && [ "$LATEST_HASH" != "$INPUT_HASH" ]; then
+  echo "inputs changed on main since this build ($INPUT_HASH -> $LATEST_HASH) - skip Slack post, the newer run will post"
+  exit 0
+fi
+
 for m in $MODES; do
   if [ "$m" = "daily" ]; then HOOK="${SLACK_WEBHOOK_DAILY:-}"; else HOOK="${SLACK_WEBHOOK_WEEKLY:-}"; fi
   SLACK_WEBHOOK="$HOOK" REPORT_KIND="$m" REPORT_JSON="report-$m.json" python3 tools/post_slack.py
