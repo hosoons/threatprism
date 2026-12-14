@@ -1,0 +1,381 @@
+{
+ "date": "2026-12-14",
+ "checkedAt": "2026-12-14T00:36:58+00:00",
+ "summary": {
+  "checked": 36,
+  "flagged": 4,
+  "blocked": 4,
+  "dead": 0,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://www.telecompaper.com/news/tigo-and-claro-win-honduras-spectrum-auction--1591489",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "Tigo and Claro win Honduras spectrum auction - Telecompaper",
+   "flags": [],
+   "ms": 611,
+   "id": "inc-2026-1214-015",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.mobileworldlive.com/europe/regulator-flags-norwegian-ran-sharing-concerns/",
+   "status": 200,
+   "finalHost": "www.mobileworldlive.com",
+   "title": "Regulator flags Norwegian RAN sharing... - Mobile World Live",
+   "flags": [],
+   "ms": 104,
+   "id": "inc-2026-1214-014",
+   "domainAgeDays": 6422
+  },
+  {
+   "url": "https://telecomtv.com/content/6g/what-s-up-with-6g-auctions-exa-infrastructure-at-t-56863",
+   "status": 200,
+   "finalHost": "www.telecomtv.com",
+   "title": "What’s up with… 6G auctions, EXA Infrastructure, AT&amp;T, Defining 6G Networks | TelecomTV",
+   "flags": [],
+   "ms": 784,
+   "id": "inc-2026-1214-014",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://about.att.com/blogs/2026/ast-volte-call.html",
+   "status": 403,
+   "finalHost": "about.att.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1660,
+   "id": "inc-2026-1214-013",
+   "domainAgeDays": 14842
+  },
+  {
+   "url": "https://www.ericsson.com/en/press-releases/2026/12/swisscom-group-and-ericsson-expand-strategic-partnership-from-switzerland-to-italy",
+   "status": 403,
+   "finalHost": "www.ericsson.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1651,
+   "id": "inc-2026-1214-012",
+   "domainAgeDays": 13655
+  },
+  {
+   "url": "https://news.sktelecom.com/233875",
+   "status": 200,
+   "finalHost": "news.sktelecom.com",
+   "title": "[6G 비전 페스트 2026] AI와 만나 달라진 통신망, SKT 전시관에서 본 6G의 미래 &#8211; SK텔레콤 뉴스룸",
+   "flags": [],
+   "ms": 1124,
+   "id": "inc-2026-1214-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://zdnet.co.kr/view/?no=20261209110116",
+   "status": 200,
+   "finalHost": "zdnet.co.kr",
+   "title": "통신 3사, AI 결합한 '6G 통신' 청사진 띄웠다 - ZDNet korea",
+   "flags": [],
+   "ms": 2398,
+   "id": "inc-2026-1214-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://inews24.com/view/2035592",
+   "status": 200,
+   "finalHost": "inews24.com",
+   "title": "&quot;계정&middot;웹 서비스 보안 허점 파고든 해커&hellip;침해사고 원인 89.2%&quot;",
+   "flags": [],
+   "ms": 356,
+   "id": "inc-2026-1214-010",
+   "domainAgeDays": 9960
+  },
+  {
+   "url": "https://byline.network/2026/12/9-534/",
+   "status": 200,
+   "finalHost": "byline.network",
+   "title": "AI 시대, 공격자는 빠르고 광범위하게 ‘보안 사각지대’ 노린다 &ndash; 바이라인네트워크",
+   "flags": [],
+   "ms": 135,
+   "id": "inc-2026-1214-010",
+   "domainAgeDays": 4058
+  },
+  {
+   "url": "https://biz.heraldcorp.com/article/10965004",
+   "status": 200,
+   "finalHost": "biz.heraldcorp.com",
+   "title": "KT to turn 3,500 telephone exchanges into AI edge computing hubs - The Herald Business",
+   "flags": [],
+   "ms": 1605,
+   "id": "inc-2026-1214-009",
+   "domainAgeDays": 5305
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+   "flags": [],
+   "ms": 732,
+   "id": "inc-2026-1214-008",
+   "domainAgeDays": 8357
+  },
+  {
+   "url": "https://therecord.media/germany-ransomware-blacksuit-chaos",
+   "status": 200,
+   "finalHost": "therecord.media",
+   "title": "German police dismantle Chaos ransomware network, four arrested in Ukraine | The Record from Recorde",
+   "flags": [],
+   "ms": 514,
+   "id": "inc-2026-1214-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://securityaffairs.com/205293/cyber-crime/operation-checkmate-disrupts-chaos-ransomware-network-linked-to-670-victims.html",
+   "status": 200,
+   "finalHost": "securityaffairs.com",
+   "title": "Operation Checkmate Disrupts Chaos Ransomware Network Linked to 670 Victims",
+   "flags": [],
+   "ms": 328,
+   "id": "inc-2026-1214-008",
+   "domainAgeDays": 10138
+  },
+  {
+   "url": "https://www.etnews.com/20261210000178",
+   "status": 200,
+   "finalHost": "www.etnews.com",
+   "title": "금융위, 핀테크 해킹 막는다…중소업체 웹서비스 24시간 무상 관제 - 전자신문",
+   "flags": [],
+   "ms": 920,
+   "id": "inc-2026-1214-007",
+   "domainAgeDays": 10136
+  },
+  {
+   "url": "https://news.bizwatch.co.kr/article/finance/2026/12/10/0016",
+   "status": 200,
+   "finalHost": "news.bizwatch.co.kr",
+   "title": "두 달 새 40곳·60억 피해…전금·온투업 '밤엔 서비스 차단'",
+   "flags": [],
+   "ms": 910,
+   "id": "inc-2026-1214-007",
+   "domainAgeDays": 5046
+  },
+  {
+   "url": "https://www.dailian.co.kr/news/view/1725697/",
+   "status": 200,
+   "finalHost": "www.dailian.co.kr",
+   "title": "해킹 취약점 발견되면 서비스 중단…금융위, PG·온투업 보안규제 강화",
+   "flags": [],
+   "ms": 2612,
+   "id": "inc-2026-1214-007",
+   "domainAgeDays": 8377
+  },
+  {
+   "url": "https://www.sidae.com/article/2026121010380415779",
+   "status": 200,
+   "finalHost": "www.sidae.com",
+   "title": "해킹 취약한 중소 금융사…AI 점검·24시간 관제 지원",
+   "flags": [],
+   "ms": 298,
+   "id": "inc-2026-1214-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://fsc.go.kr/no010101/88342?curPage=&srchBeginDt=&srchCtgry=&srchEndDt=&srchKey=&srchText=",
+   "status": 200,
+   "finalHost": "fsc.go.kr",
+   "title": "보도자료 - 위원회 소식 - 알림마당 - 금융위원회",
+   "flags": [],
+   "ms": 13762,
+   "id": "inc-2026-1214-007",
+   "domainAgeDays": 10395
+  },
+  {
+   "url": "https://prnewswire.com/news-releases/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions-302964307.html",
+   "status": 200,
+   "finalHost": "www.prnewswire.com",
+   "title": "Ericsson AI RAN: live and delivering tangible benefits in multiple regions",
+   "flags": [],
+   "ms": 167,
+   "id": "inc-2026-1214-006",
+   "domainAgeDays": 11541
+  },
+  {
+   "url": "https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions",
+   "status": 403,
+   "finalHost": "www.ericsson.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1581,
+   "id": "inc-2026-1214-006",
+   "domainAgeDays": 13655
+  },
+  {
+   "url": "https://www.kisa.or.kr/402/form?postSeq=2665",
+   "status": 200,
+   "finalHost": "www.kisa.or.kr",
+   "title": "KISA 한국인터넷진흥원",
+   "flags": [],
+   "ms": 1075,
+   "id": "inc-2026-1214-005",
+   "domainAgeDays": 11104
+  },
+  {
+   "url": "https://zdnet.co.kr/view?no=20261209160930",
+   "status": 200,
+   "finalHost": "zdnet.co.kr",
+   "title": "KISA, 랜섬웨어 복구 도구 자체 개발...의료 영상 데이터 250만 장 살려내 - ZDNet korea",
+   "flags": [],
+   "ms": 3721,
+   "id": "inc-2026-1214-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "flags": [],
+   "ms": 379,
+   "id": "inc-2026-1214-004",
+   "domainAgeDays": 8357
+  },
+  {
+   "url": "https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html",
+   "status": 200,
+   "finalHost": "securityaffairs.com",
+   "title": "Ryanair Confirms 500,000 Passengers Exposed in Breach at Payment Firm Apexx",
+   "flags": [],
+   "ms": 186,
+   "id": "inc-2026-1214-004",
+   "domainAgeDays": 10138
+  },
+  {
+   "url": "https://www.irishexaminer.com/news/arid-41949574.html",
+   "status": 200,
+   "finalHost": "www.irishexaminer.com",
+   "title": "Personal details of 500,000 Ryanair passengers exposed in breach",
+   "flags": [],
+   "ms": 394,
+   "id": "inc-2026-1214-004",
+   "domainAgeDays": 10093
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+   "flags": [],
+   "ms": 652,
+   "id": "inc-2026-1214-003",
+   "domainAgeDays": 8357
+  },
+  {
+   "url": "https://thenextweb.com/news/cyber-command-hacked-pentagon-software-factories-offline",
+   "status": 200,
+   "finalHost": "thenextweb.com",
+   "title": "Foreign hackers breached two US Cyber Command networks, NBC News reports",
+   "flags": [],
+   "ms": 204,
+   "id": "inc-2026-1214-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.computing.co.uk/news/2026/security/hackers-breach-us-cyber-command",
+   "status": 403,
+   "finalHost": "www.computing.co.uk",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1564,
+   "id": "inc-2026-1214-003",
+   "domainAgeDays": 10986
+  },
+  {
+   "url": "https://newsweek.com/cyber-command-hack-cyberattack-ai-military-pentagon-hegseth-12813537",
+   "status": 200,
+   "finalHost": "www.newsweek.com",
+   "title": "US Cyber Command, Air Force Hit with Cyberattacks, Military Operations Unclear - Newsweek",
+   "flags": [],
+   "ms": 89,
+   "id": "inc-2026-1214-003",
+   "domainAgeDays": 11898
+  },
+  {
+   "url": "https://securityaffairs.com/205256/intelligence/foreign-nation-state-actors-reportedly-breaches-two-us-cyber-command-networks.html",
+   "status": 200,
+   "finalHost": "securityaffairs.com",
+   "title": "Foreign Nation-State Actors Reportedly Breaches Two US Cyber Command Networks",
+   "flags": [],
+   "ms": 349,
+   "id": "inc-2026-1214-003",
+   "domainAgeDays": 10138
+  },
+  {
+   "url": "https://securityaffairs.com/205223/hacking/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+   "status": 200,
+   "finalHost": "securityaffairs.com",
+   "title": "U.S. CISA adds JetBrains TeamCity, Fortinet, and Palo Alto Networks PAN-OS flaws to its Known Exploi",
+   "flags": [],
+   "ms": 297,
+   "id": "inc-2026-1214-002",
+   "domainAgeDays": 10138
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html?hl=en_GB&version=v1",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+   "flags": [],
+   "ms": 270,
+   "id": "inc-2026-1214-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "flags": [],
+   "ms": 561,
+   "id": "inc-2026-1214-002",
+   "domainAgeDays": 8357
+  },
+  {
+   "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/amp/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "JetBrains TeamCity Vulnerability Exploited",
+   "flags": [],
+   "ms": 488,
+   "id": "inc-2026-1214-002",
+   "domainAgeDays": 9033
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "flags": [],
+   "ms": 398,
+   "id": "inc-2026-1214-001",
+   "domainAgeDays": 8357
+  },
+  {
+   "url": "https://this.weekinsecurity.com/this-week-in-security-december-13-2026-edition/",
+   "status": 200,
+   "finalHost": "this.weekinsecurity.com",
+   "title": "this week in security — december 13 2026 edition",
+   "flags": [],
+   "ms": 95,
+   "id": "inc-2026-1214-001",
+   "domainAgeDays": null
+  }
+ ]
+}
