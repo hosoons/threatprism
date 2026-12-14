@@ -1,0 +1,576 @@
+[
+ {
+  "id": "inc-2026-1214-015",
+  "title": "온두라스, 13년 만의 주파수 경매서 티고·클라로 낙찰",
+  "category": "MKT",
+  "severity": "low",
+  "country": "HN",
+  "countryName": "온두라스",
+  "region": "North America",
+  "lat": 14.07,
+  "lng": -87.19,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/tigo-and-claro-win-honduras-spectrum-auction--1591489",
+  "date": "2026-12-10",
+  "summary": "온두라스 규제기관 Conatel이 700MHz와 1.7GHz AWS 대역 경매로 6,020만 달러를 거뒀다. 밀리콤(티고)과 아메리카 모빌(클라로)이 낙찰받았고 추가 투자 2,820만 달러를 약속했다. 9월 1차 경매는 응찰 1곳으로 무효였다.",
+  "tags": [
+   "spectrum",
+   "auction",
+   "latam",
+   "telecom"
+  ],
+  "score": 21,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1214-014",
+  "title": "노르웨이 경쟁당국, 텔리아·리세 RAN 공유 합작 우려 제기",
+  "category": "MKT",
+  "severity": "low",
+  "country": "NO",
+  "countryName": "노르웨이",
+  "region": "Europe",
+  "lat": 59.9,
+  "lng": 10.75,
+  "source": "Mobile World Live",
+  "sourceUrl": "https://www.mobileworldlive.com/europe/regulator-flags-norwegian-ran-sharing-concerns/",
+  "date": "2026-12-10",
+  "summary": "노르웨이 경쟁당국이 텔리아 노르웨이와 아이스(Lyse) 간 RAN 공유 합작이 경쟁을 약화시킬 수 있다는 예비 의견을 보냈다. 양사는 이행을 보류했고 2027년 1월 4일까지 의견을 제출해야 하며, 당국은 임시 중지도 검토 중이다.",
+  "tags": [
+   "ran-sharing",
+   "competition",
+   "telecom",
+   "regulation"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://telecomtv.com/content/6g/what-s-up-with-6g-auctions-exa-infrastructure-at-t-56863"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1214-013",
+  "title": "AT&T·AST, 위성-지상망 VoLTE 통화 핸드오프 첫 성공",
+  "category": "TEL",
+  "severity": "low",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 32.9,
+  "lng": -96.8,
+  "source": "AT&T",
+  "sourceUrl": "https://about.att.com/blogs/2026/ast-volte-call.html",
+  "date": "2026-12-10",
+  "summary": "AT&T와 AST스페이스모바일이 텍사스 미들랜드에서 댈러스 단말로 건 통화가 지상망에서 위성으로, 다시 지상망으로 끊김 없이 넘어갔다고 밝혔다. 퍼스트넷 위성 서비스 등으로 확대할 계획이나 상용 일정은 제시되지 않았다.",
+  "tags": [
+   "satellite",
+   "d2d",
+   "volte",
+   "telecom"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "B"
+ },
+ {
+  "id": "inc-2026-1214-012",
+  "title": "에릭슨, 스위스컴·패스트웹과 이탈리아 RAN 확대 계약",
+  "category": "MKT",
+  "severity": "low",
+  "country": "CH",
+  "countryName": "스위스",
+  "region": "Europe",
+  "lat": 46.95,
+  "lng": 7.45,
+  "source": "Ericsson",
+  "sourceUrl": "https://www.ericsson.com/en/press-releases/2026/12/swisscom-group-and-ericsson-expand-strategic-partnership-from-switzerland-to-italy",
+  "date": "2026-12-10",
+  "summary": "스위스컴 그룹과 에릭슨이 장기 계약으로 협력을 이탈리아까지 확대했다. 패스트웹이 에릭슨을 추가 RAN 공급사로 선정하고, 스위스에서는 에릭슨이 RAN·코어 단독 공급을 유지한다. 5G SA, 자동화, 에너지 효율이 핵심이다.",
+  "tags": [
+   "ericsson",
+   "ran",
+   "vendor",
+   "telecom"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "B"
+ },
+ {
+  "id": "inc-2026-1214-011",
+  "title": "SKT, 6G 비전페스트서 하이퍼 AI 네트워크·ISAC·위성 D2D 공개",
+  "category": "TEL",
+  "severity": "low",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "SK텔레콤",
+  "sourceUrl": "https://news.sktelecom.com/233875",
+  "date": "2026-12-11",
+  "summary": "SK텔레콤은 12월 9~11일 열린 6G 비전페스트 2026에서 기지국에 AI 연산을 결합한 하이퍼 AI 네트워크, AI-RAN, 노키아·엔비디아와의 RAN 디지털트윈, 통신·센싱 통합(ISAC), 위성 직접통신 시뮬레이터를 선보였다. AI-RAN 방식으로 AI 첫 응답 시간을 66% 줄였다고 밝혔다.",
+  "tags": [
+   "telecom",
+   "6g",
+   "ai-ran",
+   "south-korea"
+  ],
+  "score": 28,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://zdnet.co.kr/view/?no=20261209110116"
+  ],
+  "cves": [],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourcePending": true,
+  "sourceGrade": "B"
+ },
+ {
+  "id": "inc-2026-1214-010",
+  "title": "KISA 협력 포렌식 세미나: 침해사고 원인 89%가 계정탈취·웹취약점",
+  "category": "TCH",
+  "severity": "low",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "아이뉴스24",
+  "sourceUrl": "https://inews24.com/view/2035592",
+  "date": "2026-12-09",
+  "summary": "플레인비트는 9일 KISA 침해사고 정보공유 세미나에서 12월 8일까지 이관된 침해사고가 1,653건이며 하반기 월평균이 상반기의 약 2배(192.2건)라고 밝혔다. 원인이 확인된 사고의 89.2%는 계정 탈취(49.6%)와 웹 취약점(39.7%)이었고, 서버·웹 해킹·랜섬웨어가 전체의 82%를 차지했다.",
+  "tags": [
+   "incident-statistics",
+   "ransomware",
+   "account-takeover",
+   "south-korea"
+  ],
+  "score": 33,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://byline.network/2026/12/9-534/"
+  ],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1214-009",
+  "title": "KT, 전국 전화국 3,500곳 'AI 엣지' 허브 전환 구상",
+  "category": "TEL",
+  "severity": "low",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.39,
+  "lng": 126.64,
+  "source": "The Korea Herald",
+  "sourceUrl": "https://biz.heraldcorp.com/article/10965004",
+  "date": "2026-12-10",
+  "summary": "KT가 6G 비전 페스트에서 전국 약 3,500개 전화국을 전력·광망을 활용한 AI 추론용 엣지 허브로 전환하겠다고 밝혔다. 지하 통신구 점검 로봇과 조선소 용접 로봇 등 시범 적용이 진행 중이며 UAM 상용화는 2028년 목표다.",
+  "tags": [
+   "ai-edge",
+   "6g",
+   "kt",
+   "telecom"
+  ],
+  "score": 33,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://telecomtv.com/content/6g/what-s-up-with-6g-auctions-exa-infrastructure-at-t-56863"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1214-008",
+  "title": "獨 경찰, BlackSuit 후신 Chaos 랜섬웨어 유출 사이트 압수·4명 체포",
+  "category": "INC",
+  "severity": "medium",
+  "country": "DE",
+  "countryName": "독일",
+  "region": "Europe",
+  "lat": 52.37,
+  "lng": 9.73,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit",
+  "date": "2026-12-11",
+  "summary": "독일 올덴부르크 검찰과 니더작센 주 경찰은 'Operation Checkmate'로 11월 Chaos 랜섬웨어의 다크웹 사이트를 압수했고 BlackSuit·Royal과 동일 조직임을 확인했다. 우크라이나 당국이 FBI와 협력해 24~34세 4명을 체포했으며 전 세계 피해자 670곳 이상, 피해액 약 3억7천만 달러에 달한다.",
+  "tags": [
+   "ransomware",
+   "law-enforcement",
+   "takedown",
+   "blacksuit",
+   "europol"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 10,
+   "scale": 15,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://therecord.media/germany-ransomware-blacksuit-chaos",
+   "https://securityaffairs.com/205293/cyber-crime/operation-checkmate-disrupts-chaos-ransomware-network-linked-to-670-victims.html"
+  ],
+  "cves": [],
+  "trust": 90,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1214-007",
+  "title": "금융위, 전금·온투업 해킹 47건·60억 무단이체에 보안강화책",
+  "category": "REG",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "전자신문",
+  "sourceUrl": "https://www.etnews.com/20261210000178",
+  "date": "2026-12-10",
+  "summary": "금융위원회는 10일 중소 금융회사 보안강화 간담회를 열고, 9월 말 이후 전자금융업자 35곳·온투업자 5곳에서 침해사고 47건과 관리자 계정 탈취에 따른 약 60억원 무단이체 8건이 발생했다고 밝혔다. 사전등록 IP 접속, 관리자 이중인증, 신고 즉시 계좌동결 등을 이달 중 가이드라인에 담는다.",
+  "tags": [
+   "regulation",
+   "fintech",
+   "financial-sector",
+   "south-korea"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://news.bizwatch.co.kr/article/finance/2026/12/10/0016",
+   "https://www.dailian.co.kr/news/view/1725697/",
+   "https://www.sidae.com/article/2026121010380415779",
+   "https://fsc.go.kr/no010101/88342?curPage=&srchBeginDt=&srchCtgry=&srchEndDt=&srchKey=&srchText="
+  ],
+  "cves": [],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1214-006",
+  "title": "에릭슨, AI RAN 상용망 6만 개 사이트 적용 발표",
+  "category": "TCH",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.39,
+  "lng": 126.64,
+  "source": "PR Newswire (Ericsson)",
+  "sourceUrl": "https://prnewswire.com/news-releases/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions-302964307.html",
+  "date": "2026-12-11",
+  "summary": "에릭슨이 인천 6G 비전 페스트에서 AI RAN이 상용망 6만 개 이상 사이트에 적용됐다고 밝혔다. 다운링크 처리량 최대 25% 향상 등은 벤더 주장 수치다. SKT와 AI-RAN MoU, LG유플러스와 패킷 프론트홀 검증도 언급했다.",
+  "tags": [
+   "ai-ran",
+   "ericsson",
+   "6g",
+   "telecom"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "E"
+ },
+ {
+  "id": "inc-2026-1214-005",
+  "title": "KISA, 자체 개발 랜섬웨어 복구도구로 의료영상 250만장 복구",
+  "category": "TCH",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "한국인터넷진흥원",
+  "sourceUrl": "https://www.kisa.or.kr/402/form?postSeq=2665",
+  "date": "2026-12-08",
+  "summary": "KISA는 자체 개발한 랜섬웨어 복구도구 3종으로 올해 약 162.7억원 규모의 피해를 예방했다고 밝혔다. 병원 의료영상(PACS) 약 250만장(1.91TB)과 제조업체 2곳의 파일 약 52만개를 경찰청·사회보장정보원과 협력해 복구했다.",
+  "tags": [
+   "ransomware",
+   "recovery",
+   "kisa",
+   "south-korea"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://zdnet.co.kr/view?no=20261209160930"
+  ],
+  "cves": [],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourcePending": true,
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1214-004",
+  "title": "라이언에어, 결제대행사 APEXX 침해로 승객 50만 명 정보 노출",
+  "category": "INC",
+  "severity": "medium",
+  "country": "IE",
+  "countryName": "아일랜드",
+  "region": "Europe",
+  "lat": 53.43,
+  "lng": -6.27,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+  "date": "2026-12-11",
+  "summary": "라이언에어는 12월 11일 제3자 결제 서비스 APEXX가 12월 3일경 무단 접근을 당해 승객 약 50만 명의 이름·연락처·예약번호가 노출됐다고 밝혔다. 결제정보는 포함되지 않았고 라이언에어는 APEXX를 통한 결제 처리를 중단했다. 제트2·버진애틀랜틱 등 다른 APEXX 고객사 영향도 보고됐다.",
+  "tags": [
+   "data-breach",
+   "supply-chain",
+   "aviation",
+   "third-party",
+   "phishing"
+  ],
+  "score": 43,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 5,
+   "technical": 10,
+   "scale": 15,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html",
+   "https://www.irishexaminer.com/news/arid-41949574.html"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1214-003",
+  "title": "美 사이버사령부 내부망 2곳 침해 보도, 국방부 SW 개발 중단",
+  "category": "INC",
+  "severity": "medium",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.87,
+  "lng": -77.06,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon",
+  "date": "2026-12-11",
+  "summary": "NBC News 보도에 따르면 외국 해커가 미 사이버사령부의 내부망 2곳에 침입했으며 피해 범위는 불분명하다. 국방부는 12월 4일 소프트웨어 공급망 공격에 대응해 SW 개발 업무를 중단·격리했고, 비기밀 개발 환경의 무단 활동을 복구했으며 기밀망 영향은 없다고 밝혔다.",
+  "tags": [
+   "nation-state",
+   "supply-chain",
+   "government",
+   "military",
+   "breach"
+  ],
+  "score": 46,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 15,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://thenextweb.com/news/cyber-command-hacked-pentagon-software-factories-offline",
+   "https://www.computing.co.uk/news/2026/security/hackers-breach-us-cyber-command",
+   "https://newsweek.com/cyber-command-hack-cyberattack-ai-military-pentagon-hegseth-12813537",
+   "https://securityaffairs.com/205256/intelligence/foreign-nation-state-actors-reportedly-breaches-two-us-cyber-command-networks.html"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1214-002",
+  "title": "JetBrains TeamCity 인증우회 CVE-2026-136858 KEV 등재, 빌드 에이전트 탈취",
+  "category": "VUL",
+  "severity": "high",
+  "country": "CZ",
+  "countryName": "체코",
+  "region": "Europe",
+  "lat": 50.08,
+  "lng": 14.43,
+  "source": "CISA KEV (via Security Affairs)",
+  "sourceUrl": "https://securityaffairs.com/205223/hacking/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+  "date": "2026-12-10",
+  "summary": "TeamCity On-Premises의 에이전트 등록 인증우회(CVE-2026-136858, CVSS 9.1)로 비인증 공격자가 빌드 에이전트를 가장해 빌드 비밀값을 가로챌 수 있다. 12월 2일 공개 직후 watchTowr가 악용 시도를 관측했고 CISA는 12월 10일 KEV에 추가했다. 2026.3, 2026.2.3, 2026.1.7 이상으로 업데이트가 필요하다.",
+  "tags": [
+   "vulnerability",
+   "kev",
+   "supply-chain",
+   "ci-cd",
+   "authentication-bypass"
+  ],
+  "score": 61,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html?hl=en_GB&version=v1",
+   "https://bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents",
+   "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/amp/"
+  ],
+  "cves": [
+   "CVE-2026-136858"
+  ],
+  "trust": 110,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1214-001",
+  "title": "MS, IIS 경로우회 제로데이 CVE-2026-105519 긴급 OOB 패치",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 47.64,
+  "lng": -122.13,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+  "date": "2026-12-10",
+  "summary": "Microsoft는 12월 10일 IIS의 경로 동등성 처리 결함 CVE-2026-105519(CVSS 8.1)가 실제 악용되고 있다며 정기 패치 이틀 만에 긴급 외부 업데이트를 배포했다. 비인증 원격 공격자가 접근 제한 우회·정보 노출·원격 코드 실행까지 노릴 수 있으며, ASP.NET 머신키 탈취 점검이 권고된다. CISA도 KEV에 등재했다.",
+  "tags": [
+   "zero-day",
+   "iis",
+   "microsoft",
+   "kev",
+   "web-server"
+  ],
+  "score": 68,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 15,
+   "domestic": 8
+  },
+  "crossCheckUrls": [
+   "https://securityaffairs.com/205223/hacking/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+   "https://this.weekinsecurity.com/this-week-in-security-december-13-2026-edition/"
+  ],
+  "cves": [
+   "CVE-2026-105519"
+  ],
+  "trust": 95,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ }
+]
