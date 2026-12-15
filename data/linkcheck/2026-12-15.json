@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-15",
+ "checkedAt": "2026-12-15T00:36:29+00:00",
+ "summary": {
+  "checked": 30,
+  "flagged": 3,
+  "blocked": 3,
+  "dead": 0,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://www.lightreading.com/regulatory-politics/eurobites-uk-regulator-says-no-to-nexfibre-substantial-deal",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Eurobites: UK regulator says no to Nexfibre-Substantial deal",
+   "flags": [],
+   "ms": 160,
+   "id": "inc-2026-1215-016",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.police.govt.nz/node/87416",
+   "status": 200,
+   "finalHost": "www.police.govt.nz",
+   "title": "International arrest made in ManageMyHeath cyber-attack | New Zealand Police",
+   "flags": [],
+   "ms": 2353,
+   "id": "inc-2026-1215-015",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.1news.co.nz/2026/12/12/person-in-morocco-arrested-over-managemyhealth-cyber-attack/",
+   "status": 200,
+   "finalHost": "www.1news.co.nz",
+   "title": "Person arrested in Morocco over ManageMyHealth cyber-attack",
+   "flags": [],
+   "ms": 2612,
+   "id": "inc-2026-1215-015",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/",
+   "status": 200,
+   "finalHost": "www.helpnetsecurity.com",
+   "title": "Police disrupt over 300 servers and domains used by Akira ransomware - Help Net Security",
+   "flags": [],
+   "ms": 455,
+   "id": "inc-2026-1215-015",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.gsma.com/newsroom/press-release/bt-telefonica-germany-and-vodafone-explore-quantum-computing-with-gsma-foundry-and-qcentroid/",
+   "status": 403,
+   "finalHost": "www.gsma.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1695,
+   "id": "inc-2026-1215-014",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecomtv.com/content/access-evolution/gsma-foundry-launches-quantum-playbook-for-telcos-56860/",
+   "status": 200,
+   "finalHost": "www.telecomtv.com",
+   "title": "GSMA Foundry launches quantum playbook for telcos, Access Evolution | TelecomTV",
+   "flags": [],
+   "ms": 434,
+   "id": "inc-2026-1215-014",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.ofcom.org.uk/phones-and-broadband/telecoms-infrastructure/investigation-into-daisys-compliance-with-duties-to-assess-telecoms-security-risks",
+   "status": 403,
+   "finalHost": "www.ofcom.org.uk",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1705,
+   "id": "inc-2026-1215-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/public-correspondence/2026/open-letter-to-communications-providers-identifying-and-assessing-risks-of-security-compromise.pdf",
+   "status": 403,
+   "finalHost": "www.ofcom.org.uk",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1703,
+   "id": "inc-2026-1215-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Deloitte discloses data breach affecting employee payroll info",
+   "flags": [],
+   "ms": 1200,
+   "id": "inc-2026-1215-012",
+   "domainAgeDays": 8358
+  },
+  {
+   "url": "https://securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Deloitte Notifies US Employees of Payroll Data Breach - SecurityWeek",
+   "flags": [],
+   "ms": 417,
+   "id": "inc-2026-1215-012",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.lightreading.com/5g/jensen-huang-and-elon-musk-have-triggered-alarm-in-telecom",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Jensen Huang and Elon Musk have triggered alarm in telecom",
+   "flags": [],
+   "ms": 70,
+   "id": "inc-2026-1215-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+   "flags": [],
+   "ms": 581,
+   "id": "inc-2026-1215-010",
+   "domainAgeDays": 8358
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Police Seize Over 300 Servers and Domains, &#8364;3 Million in Akira Ransomware Takedown",
+   "flags": [],
+   "ms": 146,
+   "id": "inc-2026-1215-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261214000255",
+   "status": 200,
+   "finalHost": "www.newspim.com",
+   "title": "SKT·카카오·KT '모두의 AI', 서비스 차별점은...",
+   "flags": [],
+   "ms": 1431,
+   "id": "inc-2026-1215-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
+   "status": 200,
+   "finalHost": "therecord.media",
+   "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping | The Record from Recor",
+   "flags": [],
+   "ms": 233,
+   "id": "inc-2026-1215-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Thai Opposition Leader&#39;s iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+   "flags": [],
+   "ms": 72,
+   "id": "inc-2026-1215-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "flags": [],
+   "ms": 1180,
+   "id": "inc-2026-1215-007",
+   "domainAgeDays": 8358
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "&#9889; Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "flags": [],
+   "ms": 68,
+   "id": "inc-2026-1215-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog/",
+   "status": 200,
+   "finalHost": "securityaffairs.com",
+   "title": "U.S. CISA adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway ",
+   "flags": [],
+   "ms": 1244,
+   "id": "inc-2026-1215-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/whatsapp-fixes-flaw-uncovered-while-disrupting-scam-campaign/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "WhatsApp Fixes Flaw Uncovered While Disrupting Scam Campaign - SecurityWeek",
+   "flags": [],
+   "ms": 137,
+   "id": "inc-2026-1215-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html?hl=en",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",
+   "flags": [],
+   "ms": 257,
+   "id": "inc-2026-1215-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "flags": [],
+   "ms": 99,
+   "id": "inc-2026-1215-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.news1.kr/it-science/security-hacking/6384212",
+   "status": 200,
+   "finalHost": "www.news1.kr",
+   "title": "관리망까지 뚫렸나…NHN클라우드, 해킹 후 4개 리전 인증서 교체 - 뉴스1",
+   "flags": [],
+   "ms": 675,
+   "id": "inc-2026-1215-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://ddaily.co.kr/page/view/2026121409573520320",
+   "status": 200,
+   "finalHost": "www.ddaily.co.kr",
+   "title": "[주간 클라우드 동향/12월②] 클라우드 침해사고 잇따라&hellip;하이퍼바이저&middot;클라우드PC까지 뚫렸다 - 디지털데일리",
+   "flags": [],
+   "ms": 2668,
+   "id": "inc-2026-1215-004",
+   "domainAgeDays": 7946
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+   "flags": [],
+   "ms": 101,
+   "id": "inc-2026-1215-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://securityaffairs.com/205275/apt/sharepoint-zero-day-exploited-two-months-before-patch-as-hackers-compromise-netscaler-firewalls.html",
+   "status": 200,
+   "finalHost": "securityaffairs.com",
+   "title": "SharePoint Zero-Day Exploited Two Months Before Patch as Hackers Compromise NetScaler Firewalls",
+   "flags": [],
+   "ms": 419,
+   "id": "inc-2026-1215-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-admins-to-patch-actively-exploited-sharepoint-flaws/amp/",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "CISA warns admins to patch actively exploited SharePoint flaws",
+   "flags": [],
+   "ms": 545,
+   "id": "inc-2026-1215-003",
+   "domainAgeDays": 8358
+  },
+  {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210215",
+   "status": 200,
+   "finalHost": "www.dailysecu.com",
+   "title": "[긴급] MS ‘NemesIIS’ 악용 전 세계 3,395대 서버 피해…한국 제약기업 기밀자료 유출 정황도 < 긴급속보 < 이슈 < 기사본문 - 데일리시큐",
+   "flags": [],
+   "ms": 1192,
+   "id": "inc-2026-1215-002",
+   "domainAgeDays": 5744
+  },
+  {
+   "url": "https://byline.network/2026/12/11-746/",
+   "status": 200,
+   "finalHost": "byline.network",
+   "title": "마이크로소프트 웹서버 취약점 2건 긴급 보안 업데이트 배포 &ndash; 바이라인네트워크",
+   "flags": [],
+   "ms": 416,
+   "id": "inc-2026-1215-002",
+   "domainAgeDays": 4059
+  },
+  {
+   "url": "https://www.zscaler.com/kr/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net",
+   "status": 200,
+   "finalHost": "www.zscaler.com",
+   "title": "CVE-2026-142748: Pre-Auth RCE IIS/ASP.NET | ThreatLabz",
+   "flags": [],
+   "ms": 601,
+   "id": "inc-2026-1215-002",
+   "domainAgeDays": null
+  }
+ ]
+}
