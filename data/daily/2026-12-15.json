@@ -1,0 +1,605 @@
+[
+ {
+  "id": "inc-2026-1215-016",
+  "title": "英 CMA, 넥스파이버의 서브스탠셜 인수 불허",
+  "category": "MKT",
+  "severity": "low",
+  "country": "GB",
+  "countryName": "영국",
+  "region": "Europe",
+  "lat": 51.5,
+  "lng": -0.12,
+  "source": "Light Reading",
+  "sourceUrl": "https://www.lightreading.com/regulatory-politics/eurobites-uk-regulator-says-no-to-nexfibre-substantial-deal",
+  "date": "2026-12-14",
+  "summary": "영국 경쟁시장청(CMA)이 리버티글로벌·텔레포니카·인프라비아 소유 넥스파이버의 서브스탠셜(Netomnia·Brsk·YouFibre 모회사) 인수가 도매 광대역 경쟁을 크게 저해한다며 불허했다. 중부·북부 잉글랜드에서 VMO2망과 중복되는 점이 쟁점이었다.",
+  "tags": [
+   "merger",
+   "broadband",
+   "regulation",
+   "uk"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1215-015",
+  "title": "NZ 경찰: 모로코서 KAZU 랜섬웨어 운영 혐의자 체포",
+  "category": "INC",
+  "severity": "low",
+  "country": "NZ",
+  "countryName": "뉴질랜드",
+  "region": "Oceania",
+  "lat": -41.29,
+  "lng": 174.78,
+  "source": "New Zealand Police",
+  "sourceUrl": "https://www.police.govt.nz/node/87416",
+  "date": "2026-12-12",
+  "summary": "뉴질랜드 경찰은 모로코 당국이 KAZU 랜섬웨어 운영 혐의자(모로코 국적)를 체포했다고 밝혔다. 이 조직은 약 10만 명 환자 정보가 유출된 ManageMyHealth 공격을 주장했고 최근 12개월간 전 세계 42개 피해자와 연계된다. 미 국토안보수사국·법무부 등이 수사에 참여했다.",
+  "tags": [
+   "ransomware",
+   "arrest",
+   "healthcare",
+   "law-enforcement"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://www.1news.co.nz/2026/12/12/person-in-morocco-arrested-over-managemyhealth-cyber-attack/",
+   "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/"
+  ],
+  "cves": [],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1215-014",
+  "title": "GSMA 파운드리·QCentroid, BT·보다폰·텔레포니카 독일과 통신망 양자컴퓨팅 시험",
+  "category": "TCH",
+  "severity": "low",
+  "country": "GB",
+  "countryName": "영국",
+  "region": "Europe",
+  "lat": 51.5,
+  "lng": -0.12,
+  "source": "GSMA",
+  "sourceUrl": "https://www.gsma.com/newsroom/press-release/bt-telefonica-germany-and-vodafone-explore-quantum-computing-with-gsma-foundry-and-qcentroid/",
+  "date": "2026-12-10",
+  "summary": "GSMA Foundry와 QCentroid가 양자컴퓨팅 구현 플레이북과 8주 과정 디스커버리 샌드박스를 공개했다. BT와 보다폰은 장비 절전 모드 스케줄링, 텔레포니카 독일은 기지국 위치 선정 등 망 계획 최적화에 적용 가능성을 시험하며, 암호 보안이 아닌 망 운영 최적화가 대상이다.",
+  "tags": [
+   "quantum",
+   "telecom",
+   "gsma",
+   "network-optimization"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.telecomtv.com/content/access-evolution/gsma-foundry-launches-quantum-playbook-for-telcos-56860/"
+  ],
+  "cves": [],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1215-013",
+  "title": "영국 Ofcom, 데이지(O2 비즈니스) 통신보안 위험평가 의무 위반 조사 개시",
+  "category": "REG",
+  "severity": "low",
+  "country": "GB",
+  "countryName": "영국",
+  "region": "Europe",
+  "lat": 51.5,
+  "lng": -0.12,
+  "source": "Ofcom",
+  "sourceUrl": "https://www.ofcom.org.uk/phones-and-broadband/telecoms-infrastructure/investigation-into-daisys-compliance-with-duties-to-assess-telecoms-security-risks",
+  "date": "2026-11-27",
+  "summary": "Ofcom이 O2 비즈니스로 영업하던 Daisy Communications가 2024·2025년 통신보안 위험평가 서면 문서를 제출하지 못했다며 통신보안규정 11(b)항과 통신법 105A조 위반 여부 조사를 개시했다. 같은 날 전 통신사업자에 공개서한을 보내 위험등록부만으로는 부족하며 평가 기록을 날짜·결론과 함께 정리하라고 요구했다. (11월 27일 발표로 수집 창 밖이며 후속 보도 없음)",
+  "tags": [
+   "regulation",
+   "telecom",
+   "telecom-security",
+   "uk",
+   "compliance"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/public-correspondence/2026/open-letter-to-communications-providers-identifying-and-assessing-risks-of-security-compromise.pdf"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1215-012",
+  "title": "딜로이트 미국 직원 급여기록 침해, SSN·계좌번호 노출",
+  "category": "INC",
+  "severity": "low",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.04,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info",
+  "date": "2026-12-14",
+  "summary": "딜로이트가 9월 21일 확인한 침해로 미국 법인 직원의 급여 기록이 접근됐음을 직원에게 통지했다. 이름·SSN·생년월일·계좌 및 라우팅 번호·법인카드 번호·보수 정보가 포함되며 피해 인원과 침투 경로는 공개되지 않았다. 고객 시스템은 영향이 없고 공격 조직도 지목되지 않았다.",
+  "tags": [
+   "data-breach",
+   "insider-data",
+   "consulting",
+   "payroll"
+  ],
+  "score": 31,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1215-011",
+  "title": "'엔비디아·SpaceX 의존' 통신업계 경고, 노키아 지분 절반 이상 축소",
+  "category": "MKT",
+  "severity": "low",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.4,
+  "lng": -122.0,
+  "source": "Light Reading",
+  "sourceUrl": "https://www.lightreading.com/5g/jensen-huang-and-elon-musk-have-triggered-alarm-in-telecom",
+  "date": "2026-12-14",
+  "summary": "Light Reading 분석은 엔비디아의 GPU 기반 AI-RAN과 SpaceX의 자체 모바일망 구상이 통신업계의 공급망 의존 위험을 키운다고 지적했다. 엔비디아는 약 1년 전 노키아에 10억 달러를 투자했으나 지분을 절반 넘게 줄였고, SpaceX는 퀄컴을 통해 수만 개 기지국 구축을 계획 중이다.",
+  "tags": [
+   "ai-ran",
+   "supply-chain",
+   "telecom",
+   "vendor-risk"
+  ],
+  "score": 31,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 8
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1215-010",
+  "title": "Akira 랜섬웨어 '디스토피아' 작전: 서버 300여 대 압수·루마니아 체포",
+  "category": "INC",
+  "severity": "low",
+  "country": "RO",
+  "countryName": "루마니아",
+  "region": "Europe",
+  "lat": 44.43,
+  "lng": 26.1,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+  "date": "2026-12-14",
+  "summary": "유로폴·유로저스트 주도로 13개국이 12월 9일 Akira 랜섬웨어 인프라를 공동 단속해 서버·도메인 300여 개를 압수·무력화하고 750여 대를 포렌식 이미징했다. 루마니아에서 방탄호스팅 제공 혐의자 1명을 체포했고 300만 유로 이상의 암호화폐·현금을 압수했다. 독일만 피해 기관 1,650곳 이상에 통지했다.",
+  "tags": [
+   "ransomware",
+   "law-enforcement",
+   "takedown",
+   "bulletproof-hosting"
+  ],
+  "score": 33,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 15,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/",
+   "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+  ],
+  "cves": [],
+  "trust": 90,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1215-009",
+  "title": "SKT·KT·카카오 '모두의 AI' 15일 출시…통신망 기반 AI 에이전트",
+  "category": "TEL",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "뉴스핌",
+  "sourceUrl": "https://www.newspim.com/news/view/20261214000255",
+  "date": "2026-12-14",
+  "summary": "과기정통부와 SKT·카카오·KT가 15일 오전 10시 국민 대상 AI 서비스 '모두의 AI'를 출시한다. SKT '에이닷올'은 전화·문자로 이용자 승인 업무를 대행하고, KT는 전문 에이전트 생태계를, 카카오는 카카오톡 기반 서비스를 제공하며, 에이전트 실행 전 과정에 보안 조치를 적용한다고 밝혔다.",
+  "tags": [
+   "telecom",
+   "ai-agent",
+   "korea"
+  ],
+  "score": 45,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 15,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1215-008",
+  "title": "태국 야당 대표 아이폰, 재부팅 후에도 남는 파라곤 스파이웨어 감염",
+  "category": "INC",
+  "severity": "medium",
+  "country": "TH",
+  "countryName": "태국",
+  "region": "Asia",
+  "lat": 13.75,
+  "lng": 100.5,
+  "source": "The Record",
+  "sourceUrl": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
+  "date": "2026-12-10",
+  "summary": "시티즌랩은 태국 야당 대표 아이폰에서 2~6월 사이 반복 감염된 신규 파라곤 스파이웨어를 확인했다. iOS 기능을 가로채 업데이트·재부팅 후에도 일부 기능이 유지되며 통화기록과 메신저 대화 탈취가 가능하다. 특정 정부 고객은 확인되지 않았다.",
+  "tags": [
+   "spyware",
+   "ios",
+   "mercenary-spyware"
+  ],
+  "score": 51,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 3,
+   "domestic": 8
+  },
+  "crossCheckUrls": [
+   "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1215-007",
+  "title": "해시코프 HCP Terraform 침해, 일부 고객 영향·서비스 중단 지속",
+  "category": "INC",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.8,
+  "lng": -122.4,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services",
+  "date": "2026-12-11",
+  "summary": "IBM 자회사 해시코프는 12월 9일 HCP Terraform 환경 무단 접근을 확인하고 서비스를 중단했다. 11일 업데이트에서 소수 고객이 영향받아 개별 통보했다고 밝혔으나 복구 일정은 없다. 앞서 CI 봇 계정 탈취 사건과의 연관성은 확인되지 않았다.",
+  "tags": [
+   "supply-chain",
+   "cloud",
+   "data-breach"
+  ],
+  "score": 61,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 8
+  },
+  "followUpOf": "inc-2026-1209-004",
+  "crossCheckUrls": [
+   "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1215-006",
+  "title": "WhatsApp 안드로이드 IP 노출 결함 CVE-2026-23871, KEV 등재",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.48,
+  "lng": -122.15,
+  "source": "Security Affairs",
+  "sourceUrl": "https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog/",
+  "date": "2026-12-10",
+  "summary": "CISA가 12월 9일 WhatsApp 안드로이드 입력검증 결함(CVE-2026-23871, CVSS 3.5)을 KEV에 추가했다. 조작된 광고 회신 메시지가 표시되면 단말 IP 정보가 공격자에게 노출될 수 있으며 사기 메시지에 악용된 정황이 있다. 2.26.17.4 이상으로 업데이트해야 한다.",
+  "tags": [
+   "whatsapp",
+   "kev",
+   "android",
+   "mobile",
+   "scam"
+  ],
+  "score": 65,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 25,
+   "technical": 5,
+   "scale": 15,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.securityweek.com/whatsapp-fixes-flaw-uncovered-while-disrupting-scam-campaign/",
+   "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html?hl=en"
+  ],
+  "cves": [
+   "CVE-2026-23871"
+  ],
+  "trust": 110,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1215-005",
+  "title": "Vite 개발서버 RCE CVE-2026-140097 악용, Havoc 로더 배포",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.4,
+  "lng": -122.1,
+  "source": "The Hacker News",
+  "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+  "date": "2026-12-11",
+  "summary": "Vite 개발서버의 이스케이프 결함(CVE-2026-140097, CVSS 9.1)이 12월 1일부터 악용되어 Rust 로더로 Havoc 임플란트가 설치됐다. 12월 11일 CISA KEV에 등재됐으며 SecurityWeek는 12월 14일 CVE 공개 전 악용 사실을 보도했다.",
+  "tags": [
+   "kev",
+   "rce",
+   "supply-chain",
+   "exploited-in-the-wild"
+  ],
+  "score": 66,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 8
+  },
+  "crossCheckUrls": [],
+  "cves": [
+   "CVE-2026-140097"
+  ],
+  "trust": 80,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1215-004",
+  "title": "NHN클라우드, 침해 후 4개 리전 쿠버네티스 인증서 교체",
+  "category": "INC",
+  "severity": "high",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 35.16,
+  "lng": 126.85,
+  "source": "뉴스1",
+  "sourceUrl": "https://www.news1.kr/it-science/security-hacking/6384212",
+  "date": "2026-12-15",
+  "summary": "NHN클라우드가 광주 국가AI데이터센터 침해 이후 국내외 4개 리전의 쿠버네티스(NKS) 클러스터 인증서를 교체한 것으로 나타났다. 보안기업 스텔시움은 관리 권한 침해가 광주 GPU 서버를 넘어섰을 가능성을 제기했으나, 실제 인증정보 유출에 따른 조치인지는 확인되지 않았다.",
+  "tags": [
+   "cloud",
+   "data-breach",
+   "kubernetes",
+   "korea"
+  ],
+  "score": 68,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 15,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://ddaily.co.kr/page/view/2026121409573520320"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1215-003",
+  "title": "중국 연계 PLUME CASTLE, SharePoint 제로데이·NetScaler 부트킷 악용",
+  "category": "INC",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.4,
+  "lng": -122.1,
+  "source": "The Hacker News",
+  "sourceUrl": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+  "date": "2026-12-11",
+  "summary": "구글·맨디언트는 중국 연계 PLUME CASTLE이 SharePoint 인증우회(CVE-2026-56164, CVSS 5.3)를 패치 2개월 전 제로데이로 악용했다고 밝혔다. 이들은 펌웨어 업그레이드 후에도 남는 FLASHHILL 부트킷을 NetScaler 게이트웨이에 심었고 통신·항공우주 등 북미·유럽 조직이 표적이었다.",
+  "tags": [
+   "apt",
+   "china-nexus",
+   "zero-day",
+   "telecom",
+   "netscaler"
+  ],
+  "score": 71,
+  "scoreFactors": {
+   "target": 30,
+   "exploit": 25,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://securityaffairs.com/205275/apt/sharepoint-zero-day-exploited-two-months-before-patch-as-hackers-compromise-netscaler-firewalls.html",
+   "https://www.bleepingcomputer.com/news/security/cisa-warns-admins-to-patch-actively-exploited-sharepoint-flaws/amp/"
+  ],
+  "cves": [
+   "CVE-2026-56164"
+  ],
+  "trust": 110,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1215-002",
+  "title": "NemesIIS 악용 서버 3,395대…국내 제약사 기밀 5.5GB 유출 정황",
+  "category": "VUL",
+  "severity": "critical",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "데일리시큐",
+  "sourceUrl": "https://www.dailysecu.com/news/articleView.html?idxno=210215",
+  "date": "2026-12-13",
+  "summary": "MS IIS·ASP.NET 원격코드실행 취약점 NemesIIS(CVSS 9.8) 악용 서버가 헌트레스 집계로 3,395대로 늘었고, 루포비스는 국내 제약사 내부 서버 6대에서 약 5.5GB가 유출된 정황을 보고했다. MS는 자동화 공격 프레임워크 ARTEX 사용을 확인했으며, 패치 후에도 웹셸·머신키 점검이 필요하다.",
+  "tags": [
+   "zero-day",
+   "iis",
+   "ransomware",
+   "exploited",
+   "korea"
+  ],
+  "score": 90,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 15,
+   "domestic": 15
+  },
+  "followUpOf": "inc-2026-1210-002",
+  "crossCheckUrls": [
+   "https://byline.network/2026/12/11-746/",
+   "https://www.zscaler.com/kr/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net"
+  ],
+  "cves": [
+   "CVE-2026-142748",
+   "CVE-2026-105519"
+  ],
+  "trust": 80,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourcePending": true,
+  "sourceGrade": "D",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1215-001",
+  "title": "NHN클라우드 하이퍼바이저 침해, 광주서 판교로 확산…페이코 606만명 유출",
+  "category": "INC",
+  "severity": "critical",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.39,
+  "lng": 127.11,
+  "source": "디지털데일리",
+  "sourceUrl": "https://ddaily.co.kr/page/view/2026121409573520320",
+  "date": "2026-12-14",
+  "summary": "NHN클라우드 광주리전에서 시작된 침해가 엔비디아 GPU 드라이버 취약점 악용으로 하이퍼바이저를 거쳐 판교리전으로 번져 고객사 NHN페이코 개인회원 약 570만명·가맹점 36만명 정보가 유출됐다. 일부에서 AI 침투도구 ARTEX 연루가 거론되나 공식 확인되지 않았고, NHN클라우드는 KISA에 신고했다.",
+  "tags": [
+   "cloud",
+   "data-breach",
+   "hypervisor",
+   "gpu-driver",
+   "korea"
+  ],
+  "score": 90,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 15,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.news1.kr/it-science/security-hacking/6384212"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ }
+]
