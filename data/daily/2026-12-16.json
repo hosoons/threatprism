@@ -1,0 +1,504 @@
+[
+ {
+  "id": "inc-2026-1216-013",
+  "title": "오프콤, 1.4GHz 상위 25MHz 경매 2027년 1월 14일 이후 접수 개시",
+  "category": "REG",
+  "severity": "low",
+  "country": "GB",
+  "countryName": "영국",
+  "region": "Europe",
+  "lat": 51.5,
+  "lng": -0.1,
+  "source": "Ofcom",
+  "sourceUrl": "https://www.ofcom.org.uk/spectrum/innovative-use-of-spectrum/1.4-ghz-band-available-for-mobile",
+  "date": "2026-12-14",
+  "summary": "오프콤이 1492-1517MHz 25MHz 블록을 모바일용으로 경매하며 신청은 2027년 1월 14일 이후 열릴 예정이고 낙찰 절차는 2월 말 이전 완료 예정이다. 인접 1452-1492MHz는 이미 영국 이동통신사가 사용 중이다.",
+  "tags": [
+   "spectrum",
+   "regulation",
+   "uk",
+   "mobile"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1216-012",
+  "title": "BT, 노키아와 IP 코어 계약 2034년까지 연장",
+  "category": "MKT",
+  "severity": "low",
+  "country": "GB",
+  "countryName": "영국",
+  "region": "Europe",
+  "lat": 51.5,
+  "lng": -0.1,
+  "source": "Light Reading",
+  "sourceUrl": "https://www.lightreading.com/network-platforms/eurobites-bt-extends-ip-core-contract-with-nokia-as-it-braces-for-ai-onslaught",
+  "date": "2026-12-15",
+  "summary": "BT가 노키아와 IP 코어 계약을 2034년까지 연장하고 FP5 기반 IP 라우팅, 코히런트 광학, NSP 자동화를 도입한다. AI 트래픽 증가에 대비한 용량 확충과 AI 지원 네트워크 운영이 목적이다.",
+  "tags": [
+   "telecom",
+   "vendor",
+   "ip-core",
+   "nokia"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1216-011",
+  "title": "3GPP Rel-21 6G 이행 경로 '옵션1' 채택, 오렌지·보다폰·퀄컴 반발",
+  "category": "TCH",
+  "severity": "low",
+  "country": "CH",
+  "countryName": "스위스(3GPP)",
+  "region": "Europe",
+  "lat": 46.2,
+  "lng": 6.1,
+  "source": "Mobile World Live",
+  "sourceUrl": "https://www.mobileworldlive.com/5g/verizon-cto-applauds-3gpp-6g-migration-moves/",
+  "date": "2026-12-15",
+  "summary": "3GPP가 Release 21에서 6G RAN 노드가 앵커가 되어 5G NR 셀과 집성하는 단순화된 옵션1을 채택했고 스플릿 베어러는 제외했다. 버라이즌 CTO는 환영했으나 오렌지·보다폰·퀄컴은 불충분한 타협이라고 반발했다.",
+  "tags": [
+   "6g",
+   "3gpp",
+   "telecom",
+   "standards"
+  ],
+  "score": 31,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 8
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1216-010",
+  "title": "금감원, 잇단 금융권 해킹에 '디지털금융보안국' 신설 추진",
+  "category": "REG",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "헤럴드경제",
+  "sourceUrl": "https://biz.heraldcorp.com/article/10969396",
+  "date": "2026-12-15",
+  "summary": "금융위와 금감원이 디지털IT 부문 산하에 디지털금융보안국(가칭) 신설을 논의 중이며 IT검사국·전자금융검사국도 디지털금융검사국으로 재편을 검토한다. 금융보안원도 인력을 확충하고 중소 금융사에 무상 보안관제를 확대한다. 정부 공식 발표가 아닌 보도 기반이다.",
+  "tags": [
+   "regulation",
+   "finance",
+   "korea",
+   "organization"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "followUpOf": "inc-2026-1214-007",
+  "crossCheckUrls": [
+   "https://www.straightnews.co.kr/news/articleView.html?idxno=317719",
+   "https://weekly.hankooki.com/news/articleView.html?idxno=7198921",
+   "https://www.fsc.go.kr/no010101"
+  ],
+  "cves": [],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1216-009",
+  "title": "메트라이프, 11월 사이버공격서 미국 고객정보 탈취 확인",
+  "category": "INC",
+  "severity": "medium",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 40.75,
+  "lng": -73.99,
+  "source": "ABC7 New York",
+  "sourceUrl": "https://abc7ny.com/post/metlife-confirms-customer-data-stolen-november-cyberattack/20166160",
+  "date": "2026-12-15",
+  "summary": "메트라이프는 11월 18일 미국 그룹복지(U.S. Group Benefits) 포털에서 보안 사고를 확인했고, 포털 내 일부 데이터가 노출된 것으로 판단했다고 SEC 공시(8-K)에서 밝혔다. 일부 시스템을 하루 미만 차단했으며 외부 포렌식 전문가를 투입하고 수사기관에 통보했다. 노출 데이터 유형과 피해 고객 수는 공시에 명시되지 않았다.",
+  "tags": [
+   "data-breach",
+   "insurance",
+   "finance"
+  ],
+  "score": 45,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 5,
+   "technical": 12,
+   "scale": 15,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://www.sec.gov/Archives/edgar/data/0001099219/000109921926000069/met-20261118.htm"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "E"
+ },
+ {
+  "id": "inc-2026-1216-008",
+  "title": "KISA, 침해사고 급증에 기업 보안점검 권고…계정·API·공급망·백업",
+  "category": "TCH",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 34.99,
+  "lng": 126.71,
+  "source": "디지털데일리",
+  "sourceUrl": "https://www.ddaily.co.kr/page/view/2026121414514946223",
+  "date": "2026-12-14",
+  "summary": "KISA는 12월 9일 '최근 침해사고 급증에 따른 기업 보안점검 권고'를 내고, 9월 이후 계정·인증키 탈취, API 취약점 악용, 공급망·클라우드 경유, 가상화·백업 공격 4개 유형의 비중이 2024년의 약 6배로 커졌다고 밝혔다. 자산 파악, 접근통제, 주기적 재검증의 3단계 대응과 이상 징후 즉시 신고를 권고했다.",
+  "tags": [
+   "advisory",
+   "supply-chain",
+   "cloud-security",
+   "korea"
+  ],
+  "score": 53,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 15,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1216-007",
+  "title": "Amnesty: 美 Kryptos Logic, 인텔렉사 프레데터 스파이웨어에 제로데이 공급",
+  "category": "INC",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 34.05,
+  "lng": -118.24,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+  "date": "2026-12-15",
+  "summary": "Amnesty 보안랩과 Lighthouse Reports는 미국 보안업체 Kryptos Logic이 2021~2024년 인텔렉사의 프레데터 스파이웨어에 iOS·안드로이드 제로데이 익스플로잇을 공급했다고 폭로했다. 그리스 기자와 이집트 야권 인사가 표적이 됐으며, Kryptos는 과거 거래는 인정하되 미 재무부 제재 인지 후 중단했다고 반박했다.",
+  "tags": [
+   "spyware",
+   "zero-day",
+   "mobile",
+   "ios",
+   "android"
+  ],
+  "score": 56,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 8
+  },
+  "crossCheckUrls": [
+   "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+   "https://www.lighthousereports.com/investigation/hidden-exploits/"
+  ],
+  "cves": [
+   "CVE-2023-41991",
+   "CVE-2023-41992",
+   "CVE-2023-41993",
+   "CVE-2023-4762"
+  ],
+  "trust": 95,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1216-006",
+  "title": "과기정통부, 알뜰폰 21개사 긴급점검회의·연내 KISA 모의해킹 착수",
+  "category": "TEL",
+  "severity": "high",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "한겨레(Supple 전재)",
+  "sourceUrl": "https://supple.kr/news/cmxioekic5lmvvrxhu3qa0zpn",
+  "date": "2026-12-11",
+  "summary": "과기정통부가 알뜰폰 사업자 개인정보 유출이 잇따르자 11일 KISA·21개 사업자와 긴급점검회의를 열고 자체점검 체크리스트를 배포하기로 했다. 연내 KISA 모의해킹을 포함한 민관 합동점검에 착수하며, 프리텔레콤 5만7731명 등 KT스카이라이프·이야기모바일·KG모바일·티플러스가 유출을 공지했다.",
+  "tags": [
+   "mvno",
+   "telecom",
+   "data-breach",
+   "korea",
+   "regulator"
+  ],
+  "score": 60,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 0,
+   "technical": 10,
+   "scale": 15,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.koreancenter.or.kr/news/articleView.html?idxno=1452909",
+   "https://www.digitaltoday.co.kr/en/view/138342/msit-to-check-security-gaps-in-budget-carrier-sector-to-run-penetration-tests-this-year"
+  ],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "E"
+ },
+ {
+  "id": "inc-2026-1216-005",
+  "title": "Vite 결함 악용, Claude Code·Codex 자격증명 노리는 백도어 확인",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.04,
+  "source": "The Hacker News",
+  "sourceUrl": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+  "date": "2026-12-14",
+  "summary": "CVE-2026-140097(CVSS 9.1) Vite 결함을 노출된 개발 서버에서 악용해 Claude Code·Codex·Gemini CLI 등 AI 코딩 도구의 자격증명과 토큰을 탈취하는 임플란트가 12월 12일 7시간 동안 세 가지 버전으로 확인됐다.",
+  "tags": [
+   "exploited",
+   "supply-chain",
+   "ai-tools",
+   "credential-theft"
+  ],
+  "score": 61,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 3
+  },
+  "followUpOf": "inc-2026-1215-005",
+  "crossCheckUrls": [
+   "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+  ],
+  "cves": [
+   "CVE-2026-140097"
+  ],
+  "trust": 80,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1216-004",
+  "title": "울워스 사이버공격 후속: 매출 손실 1.8억 호달러, 선반 공백",
+  "category": "INC",
+  "severity": "high",
+  "country": "AU",
+  "countryName": "호주",
+  "region": "Oceania",
+  "lat": -33.87,
+  "lng": 151.21,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+  "date": "2026-12-15",
+  "summary": "호주 최대 유통사 울워스가 12월 4일·8일 공격으로 약 1,400만 건 고객 레코드가 노출된 데 이어 온라인 쇼핑 중단과 물류 차질로 1.8억 호주달러 손실을 ASX에 공시했다. 공급업체 피해와 뉴질랜드 온라인몰 중단도 이어지고 있다.",
+  "tags": [
+   "data-breach",
+   "retail",
+   "supply-chain",
+   "australia"
+  ],
+  "score": 73,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 15,
+   "domestic": 8
+  },
+  "crossCheckUrls": [
+   "https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians",
+   "https://www.esecurityplanet.com/threats/news-woolworths-data-breach-dark-web-sample-australia-apac/"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1216-003",
+  "title": "VMware vCenter 인증우회 CVE-2026-123903, CISA KEV 등재",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.0,
+  "source": "CISA",
+  "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+  "date": "2026-12-15",
+  "summary": "CISA가 12월 15일 브로드컴 VMware vCenter 디렉터리 서비스(vmdir)의 인증우회 결함 CVE-2026-123903(CVSS 9.8)을 악용 사실 확인 취약점(KEV)에 추가했다. 11월 24일 VMSA-2026-0011로 패치됐고 공개 PoC가 존재한다.",
+  "tags": [
+   "vcenter",
+   "auth-bypass",
+   "kev",
+   "zero-day",
+   "virtualization"
+  ],
+  "score": 73,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter",
+   "https://www.itnews.com.au/news/vmware-fixes-third-vcenter-auth-bypass-days-after-patching-exploited-flaw-630604"
+  ],
+  "cves": [
+   "CVE-2026-123903"
+  ],
+  "trust": 105,
+  "sourceTier": "T1",
+  "kev": true,
+  "sourceGrade": "A",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1216-002",
+  "title": "인천국제공항보안 ERP 서버 랜섬웨어 감염, 임직원 정보 유출 우려",
+  "category": "INC",
+  "severity": "critical",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "서울신문",
+  "sourceUrl": "https://seoul.co.kr/news/society/2026/12/15/20261215500236",
+  "date": "2026-12-15",
+  "summary": "인천국제공항공사 자회사 인천국제공항보안의 ERP 서버가 10일 밤 랜섬웨어에 감염됐다. 개인정보 DB는 감염되지 않았지만 연동 서버를 통해 임직원 이름·사번·주민번호·급여 정보가 유출됐을 가능성이 있다. 회사는 KISA와 사이버보안센터에 신고하고 서버를 격리했다.",
+  "tags": [
+   "ransomware",
+   "critical-infrastructure",
+   "airport",
+   "korea"
+  ],
+  "score": 83,
+  "scoreFactors": {
+   "target": 30,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 3,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://biz.heraldcorp.com/article/10970494",
+   "https://www.news1.kr/local/incheon/6388043"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "E"
+ },
+ {
+  "id": "inc-2026-1216-001",
+  "title": "NemesIIS 악용 AI 도구 ARTEX, 美 정부기관 서버 80여 대 웹셸 설치",
+  "category": "INC",
+  "severity": "critical",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.0,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+  "date": "2026-12-14",
+  "summary": "Infrawatch는 중국어권 공격자가 에이전틱 AI 침투 프레임워크 ARTEX로 NemesIIS(CVE-2026-142748)를 악용해 12월 9~10일 미국 연방기관·법원 등 65개 정부기관 서버 81대에 웹셸을 심었고 31대는 SYSTEM 권한을 장악했다고 밝혔다. Sophos·Huntress는 Weaxor·.sorry 랜섬웨어 배포도 확인했고, Microsoft도 ARTEX 악용을 관측했다고 밝혔다.",
+  "tags": [
+   "zero-day",
+   "ransomware",
+   "ai-attack",
+   "webshell",
+   "government"
+  ],
+  "score": 90,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 15,
+   "domestic": 15
+  },
+  "followUpOf": "inc-2026-1210-002",
+  "crossCheckUrls": [
+   "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
+   "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"
+  ],
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "trust": 110,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ }
+]
