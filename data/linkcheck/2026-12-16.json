@@ -1,0 +1,325 @@
+{
+ "date": "2026-12-16",
+ "checkedAt": "2026-12-16T00:36:17+00:00",
+ "summary": {
+  "checked": 30,
+  "flagged": 6,
+  "blocked": 6,
+  "dead": 0,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://www.ofcom.org.uk/spectrum/innovative-use-of-spectrum/1.4-ghz-band-available-for-mobile",
+   "status": 403,
+   "finalHost": "www.ofcom.org.uk",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1678,
+   "id": "inc-2026-1216-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.lightreading.com/network-platforms/eurobites-bt-extends-ip-core-contract-with-nokia-as-it-braces-for-ai-onslaught",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Eurobites: BT extends IP core contract with Nokia",
+   "flags": [],
+   "ms": 113,
+   "id": "inc-2026-1216-012",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.mobileworldlive.com/5g/verizon-cto-applauds-3gpp-6g-migration-moves/",
+   "status": 403,
+   "finalHost": "www.mobileworldlive.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1647,
+   "id": "inc-2026-1216-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://biz.heraldcorp.com/article/10969396",
+   "status": 200,
+   "finalHost": "biz.heraldcorp.com",
+   "title": "금융권 해킹 잇따르자…금감원 ‘디지털금융보안국’ 신설 추진 - 헤럴드경제",
+   "flags": [],
+   "ms": 1624,
+   "id": "inc-2026-1216-010",
+   "domainAgeDays": 5307
+  },
+  {
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317719",
+   "status": 200,
+   "finalHost": "www.straightnews.co.kr",
+   "title": "금융권 해킹 잇따르자…금감원, 보안 전담국 신설 추진 < 이슈와전망 < 금융 < 금융·증시 < 기사본문 - 스트레이트뉴스",
+   "flags": [],
+   "ms": 1777,
+   "id": "inc-2026-1216-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7198921",
+   "status": 200,
+   "finalHost": "weekly.hankooki.com",
+   "title": "금감원, 잇단 금융권 해킹에 보안 전담국 신설 추진…금융보안원도 인력 확충 < 금융 < 경제 < 기사본문 - 주간한국",
+   "flags": [],
+   "ms": 1894,
+   "id": "inc-2026-1216-010",
+   "domainAgeDays": 9759
+  },
+  {
+   "url": "https://www.fsc.go.kr/no010101",
+   "status": 200,
+   "finalHost": "www.fsc.go.kr",
+   "title": "보도자료 - 위원회 소식 - 알림마당 - 금융위원회",
+   "flags": [],
+   "ms": 1901,
+   "id": "inc-2026-1216-010",
+   "domainAgeDays": 10397
+  },
+  {
+   "url": "https://abc7ny.com/post/metlife-confirms-customer-data-stolen-november-cyberattack/20166160",
+   "status": 200,
+   "finalHost": "abc7ny.com",
+   "title": "MetLife confirms customer data stolen in November cyberattack - ABC7 New York",
+   "flags": [],
+   "ms": 306,
+   "id": "inc-2026-1216-009",
+   "domainAgeDays": 10168
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001099219/000109921926000069/met-20261118.htm",
+   "status": 403,
+   "finalHost": "www.sec.gov",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 2250,
+   "id": "inc-2026-1216-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.ddaily.co.kr/page/view/2026121414514946223",
+   "status": 403,
+   "finalHost": "www.ddaily.co.kr",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 3283,
+   "id": "inc-2026-1216-008",
+   "domainAgeDays": 7947
+  },
+  {
+   "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Security Firm Allegedly Supplied Zero-Days for Predator Spyware",
+   "flags": [],
+   "ms": 112,
+   "id": "inc-2026-1216-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "flags": [],
+   "ms": 91,
+   "id": "inc-2026-1216-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+   "status": 200,
+   "finalHost": "www.lighthousereports.com",
+   "title": "Hidden Exploits - Lighthouse Reports",
+   "flags": [],
+   "ms": 1095,
+   "id": "inc-2026-1216-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://supple.kr/news/cmxioekic5lmvvrxhu3qa0zpn",
+   "status": 200,
+   "finalHost": "supple.kr",
+   "title": "알뜰폰 사업자 잇따른 해킹에…과기정통부, 연내 보안점검 착수 - 서플",
+   "flags": [],
+   "ms": 1213,
+   "id": "inc-2026-1216-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1452909",
+   "status": 200,
+   "finalHost": "www.koreancenter.or.kr",
+   "title": "연합뉴스 한민족센터",
+   "flags": [],
+   "ms": 2679,
+   "id": "inc-2026-1216-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/en/view/138342/msit-to-check-security-gaps-in-budget-carrier-sector-to-run-penetration-tests-this-year",
+   "status": 200,
+   "finalHost": "www.digitaltoday.co.kr",
+   "title": "MSIT to check security gaps in budget carrier sector, run penetration tests this year",
+   "flags": [],
+   "ms": 2279,
+   "id": "inc-2026-1216-006",
+   "domainAgeDays": 4832
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "flags": [],
+   "ms": 53,
+   "id": "inc-2026-1216-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "flags": [],
+   "ms": 43,
+   "id": "inc-2026-1216-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores ",
+   "flags": [],
+   "ms": 47,
+   "id": "inc-2026-1216-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+   "flags": [],
+   "ms": 313,
+   "id": "inc-2026-1216-004",
+   "domainAgeDays": 8359
+  },
+  {
+   "url": "https://www.esecurityplanet.com/threats/news-woolworths-data-breach-dark-web-sample-australia-apac/",
+   "status": 403,
+   "finalHost": "www.esecurityplanet.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1672,
+   "id": "inc-2026-1216-004",
+   "domainAgeDays": 9139
+  },
+  {
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "status": 200,
+   "finalHost": "www.cisa.gov",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog | CISA",
+   "flags": [],
+   "ms": 39,
+   "id": "inc-2026-1216-003",
+   "domainAgeDays": 2931
+  },
+  {
+   "url": "https://rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter",
+   "status": 200,
+   "finalHost": "www.rapid7.com",
+   "title": "CVE-2026-123903: Critical VMware Directory Service Authentication Bypass affects vCenter",
+   "flags": [],
+   "ms": 527,
+   "id": "inc-2026-1216-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.itnews.com.au/news/vmware-fixes-third-vcenter-auth-bypass-days-after-patching-exploited-flaw-630604",
+   "status": 200,
+   "finalHost": "www.itnews.com.au",
+   "title": "VMware fixes third vCenter auth bypass days after patching exploited flaw - iTnews",
+   "flags": [],
+   "ms": 2209,
+   "id": "inc-2026-1216-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://seoul.co.kr/news/society/2026/12/15/20261215500236",
+   "status": 200,
+   "finalHost": "seoul.co.kr",
+   "title": "공항 보안도 뚫렸나…인천공항 보안 자회사 랜섬웨어 감염 | 서울신문",
+   "flags": [],
+   "ms": 1393,
+   "id": "inc-2026-1216-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://biz.heraldcorp.com/article/10970494",
+   "status": 200,
+   "finalHost": "biz.heraldcorp.com",
+   "title": "공항도 뚫렸나…인천공항 보안 자회사 랜섬웨어 감염, ‘개인정보 유출 우려’ - 헤럴드경제",
+   "flags": [],
+   "ms": 1254,
+   "id": "inc-2026-1216-002",
+   "domainAgeDays": 5307
+  },
+  {
+   "url": "https://www.news1.kr/local/incheon/6388043",
+   "status": 200,
+   "finalHost": "www.news1.kr",
+   "title": "인천공항 보안 자회사 랜섬웨어 감염…임직원 개인정보 유출 가능성 - 뉴스1",
+   "flags": [],
+   "ms": 580,
+   "id": "inc-2026-1216-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks - SecurityWeek",
+   "flags": [],
+   "ms": 89,
+   "id": "inc-2026-1216-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
+   "status": 200,
+   "finalHost": "www.helpnetsecurity.com",
+   "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers - Help Net Se",
+   "flags": [],
+   "ms": 638,
+   "id": "inc-2026-1216-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+   "status": 403,
+   "finalHost": "www.darkreading.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1607,
+   "id": "inc-2026-1216-001",
+   "domainAgeDays": 8552
+  }
+ ]
+}
