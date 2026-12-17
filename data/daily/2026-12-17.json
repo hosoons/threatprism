@@ -1,0 +1,570 @@
+[
+ {
+  "id": "inc-2026-1217-015",
+  "title": "Skylo, 위성-단말 직접통신(D2D) 풀스택 공개…통신사 20곳 제휴",
+  "category": "TCH",
+  "severity": "low",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.4,
+  "lng": -122.1,
+  "source": "Light Reading",
+  "sourceUrl": "https://www.lightreading.com/satellite/skylo-mobile-satellite-is-not-just-insurance-for-no-coverage",
+  "date": "2026-12-16",
+  "summary": "Skylo가 3GPP 기반 RAN, 5G 코어, 과금까지 포함한 6계층 D2D 위성 스택을 공개했다. 41개국 면허, 통신사 20곳 제휴, 등록 단말 2,500만 대 이상이며 현재는 협대역 메시징 중심이다.",
+  "tags": [
+   "satellite",
+   "d2d",
+   "5g-ntn",
+   "telecom"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1217-014",
+  "title": "영국 정부, BT의 파산 TalkTalk 인수 승인…CMA 우려에도 공익 근거",
+  "category": "MKT",
+  "severity": "low",
+  "country": "GB",
+  "countryName": "영국",
+  "region": "Europe",
+  "lat": 51.5,
+  "lng": -0.12,
+  "source": "Light Reading",
+  "sourceUrl": "https://www.lightreading.com/regulatory-politics/eurobites-uk-government-greenlights-bt-s-takeover-of-talktalk",
+  "date": "2026-12-16",
+  "summary": "영국 문화부 장관이 약 4억 파운드 규모의 BT-TalkTalk 인수를 필수 광대역·음성 서비스 보호를 이유로 승인했다. CMA가 경쟁 우려를 제기했으나 정부는 공익 판단을 우선했고, 경쟁사 버진미디어O2는 추가 대응을 시사했다.",
+  "tags": [
+   "telecom",
+   "m-and-a",
+   "regulation",
+   "uk"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1217-013",
+  "title": "LG전자, T-Mobile US 5G SA망서 차량용 소프트웨어 정의 안테나 시험",
+  "category": "TEL",
+  "severity": "low",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 47.6,
+  "lng": -122.3,
+  "source": "Mobile World Live",
+  "sourceUrl": "https://www.mobileworldlive.com/industry/lg-t-mobile-us-test-ai-automotive-antenna/",
+  "date": "2026-12-16",
+  "summary": "LG전자가 시애틀 T-Mobile US 5G 단독모드(SA)망에서 차량용 소프트웨어 정의 안테나를 시험해 4G 대비 데이터 전송률 20% 향상과 안정적 접속을 확인했다. LG는 결과를 내년 1월 CES 2027에서 공개할 예정이며 상용 출시를 준비 중이다.",
+  "tags": [
+   "telecom",
+   "5g",
+   "automotive",
+   "t-mobile"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 8
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1217-012",
+  "title": "FCC, 12월 17일 전체회의서 불법 로보콜 차단 강화 의견수렴안 표결",
+  "category": "REG",
+  "severity": "low",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.0,
+  "source": "Federal Register (FCC)",
+  "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25605/sunshine-act-meetings-open-commission-meeting-thursday-december-17-2026",
+  "date": "2026-12-16",
+  "summary": "FCC가 12월 17일 공개 전체회의에서 불법 로보콜 표적·근절 방안(후속 규칙제정공고)을 포함한 7개 안건을 표결한다고 연방관보에 공고했다(12/16). 7GHz 대역 275MHz 경매 착수 NPRM과 레거시 규칙의 All-IP 전환 개편도 안건에 포함됐다. 통신사 호처리·스팸 차단 의무에 영향을 줄 수 있는 규제 동향이다.",
+  "tags": [
+   "fcc",
+   "robocall",
+   "regulation",
+   "telecom",
+   "spectrum"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://regulations.justia.com/regulations/fedreg/2026/12/16/2026-25605.html"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1217-011",
+  "title": "스마일게이트, 스토브 입점사·이용자 정보 6,953건 유출",
+  "category": "INC",
+  "severity": "low",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.4,
+  "lng": 127.11,
+  "source": "디일렉(THE ELEC)",
+  "sourceUrl": "https://www.thelec.kr/news/articleView.html?idxno=66938",
+  "date": "2026-12-16",
+  "summary": "스마일게이트가 13일 외부인의 비인가 접근을 확인했으며 게임 플랫폼 스토브 입점사·회원·고객센터 이용자의 이메일 주소와 회원번호 등 6,953건이 유출됐다. 결제정보와 주민등록번호는 포함되지 않았다. 회사는 공격 IP를 차단하고 72시간 이내 관계기관에 신고했으며 대상자에게 개별 통지했다.",
+  "tags": [
+   "data-breach",
+   "gaming",
+   "korea"
+  ],
+  "score": 33,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.ddaily.co.kr/page/view/2026121616482812910",
+   "https://news.mtn.co.kr/article/2026121616015715579"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "E"
+ },
+ {
+  "id": "inc-2026-1217-010",
+  "title": "체코 내무부 사이버공격, 여권·신분증 발급 차질",
+  "category": "INC",
+  "severity": "medium",
+  "country": "CZ",
+  "countryName": "체코",
+  "region": "Europe",
+  "lat": 50.1,
+  "lng": 14.4,
+  "source": "The Record",
+  "sourceUrl": "https://therecord.media/czech-republic-cyberattack-babis",
+  "date": "2026-12-16",
+  "summary": "체코 내무부 내부망이 공격받아 인터넷에서 분리됐고 여권·신분증·운전면허 서비스가 중단됐다. 총리는 체계적 실패라고 비판했으며 2014년 이후 변경되지 않은 계정이 진입로였고 완전 복구에는 수개월이 걸릴 수 있다.",
+  "tags": [
+   "government",
+   "data-breach",
+   "europe"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 10,
+   "scale": 15,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1217-009",
+  "title": "Ivanti ITSM(CVSS 10.0)·vTM(9.8) 치명 결함, 싱가포르 CSA 긴급 패치 경보",
+  "category": "VUL",
+  "severity": "medium",
+  "country": "SG",
+  "countryName": "싱가포르",
+  "region": "Asia",
+  "lat": 1.35,
+  "lng": 103.82,
+  "source": "싱가포르 CSA",
+  "sourceUrl": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-181/",
+  "date": "2026-12-16",
+  "summary": "싱가포르 CSA가 Ivanti ITSM의 역직렬화 RCE(CVE-2026-126124, CVSS 10.0)와 vTM 관리자 인증우회(CVE-2026-141275, 9.8)에 즉시 패치를 권고했다. 둘 다 비인증 원격 공격이 가능하나 악용 여부는 확인되지 않았다. vTM은 22.9R7 이상으로 업데이트해야 한다.",
+  "tags": [
+   "ivanti",
+   "patch",
+   "authentication-bypass",
+   "rce"
+  ],
+  "score": 46,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 5,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 8
+  },
+  "crossCheckUrls": [
+   "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Virtual-Traffic-Manager-CVE-2026-141275-CVE-2026-142393?language=en_US"
+  ],
+  "cves": [
+   "CVE-2026-126124",
+   "CVE-2026-141275"
+  ],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourceGrade": "A",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1217-008",
+  "title": "獨 BSI, 키나두 백도어 감염 안드로이드 태블릿에 경고 팝업",
+  "category": "INC",
+  "severity": "high",
+  "country": "DE",
+  "countryName": "독일",
+  "region": "Europe",
+  "lat": 52.5,
+  "lng": 13.4,
+  "source": "The Hacker News",
+  "sourceUrl": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+  "date": "2026-12-16",
+  "summary": "독일 BSI가 저가 안드로이드 태블릿 펌웨어에 심어진 키나두(Keenadu) 백도어 감염 기기에 경고를 표시하기 시작했다. 통신 트래픽을 싱크홀링하고 도이치텔레콤 시큐리티가 지원하며, 제거에는 정상 펌웨어 업데이트가 필요하다. 카스퍼스키는 올해 22만 대 이상 감염을 탐지했다.",
+  "tags": [
+   "supply-chain",
+   "android",
+   "botnet",
+   "mobile"
+  ],
+  "score": 58,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 15,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://securityaffairs.com/205732/malware/germany-warns-android-users-of-keenadu-malware-infections-through-device-pop-ups.html"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1217-007",
+  "title": "ONLYOFFICE Workspace CVE-2026-142119 제로데이 악용, CISA KEV 등재",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.0,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+  "date": "2026-12-16",
+  "summary": "CISA가 ONLYOFFICE Workspace의 ViewState 검증 결함(CVE-2026-142119, CVSS 9.8)을 KEV에 등재했다. Mono 기반 리눅스 배포본에서 비인증 공격자가 서비스 계정 권한으로 임의 명령을 실행할 수 있으며 제로데이로 악용됐다. 12.9.0에서 수정됐고 연방기관 조치 기한은 12월 18일이다.",
+  "tags": [
+   "zero-day",
+   "kev",
+   "rce",
+   "onlyoffice"
+  ],
+  "score": 61,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+  ],
+  "cves": [
+   "CVE-2026-142119"
+  ],
+  "trust": 95,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1217-006",
+  "title": "FortiWeb CVE-2026-142383 악용, 악성 관리자 계정 생성",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.4,
+  "lng": -122.0,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts",
+  "date": "2026-12-16",
+  "summary": "포티넷 FortiWeb 관리 GUI의 경로 순회 인증우회(CVSS 9.8)가 12월 9일 패치 후 PoC 공개와 함께 12월 15일부터 악용되고 있다. 공격자는 패치 후에도 남는 관리자 계정을 만들고 설정 백업, 자격증명, TLS 개인키를 탈취했다.",
+  "tags": [
+   "fortinet",
+   "zero-day",
+   "waf",
+   "exploited"
+  ],
+  "score": 66,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 8
+  },
+  "crossCheckUrls": [
+   "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+  ],
+  "cves": [
+   "CVE-2026-142383"
+  ],
+  "trust": 95,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1217-005",
+  "title": "VMware Tools CVE-2023-20867, CISA '랜섬웨어 악용' 표기 갱신",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.0,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks",
+  "date": "2026-12-16",
+  "summary": "CISA가 KEV 갱신에서 VMware Tools vgauth 인증우회 결함 CVE-2023-20867이 랜섬웨어 캠페인에 쓰이고 있다고 표기했다. ESXi 루트 권한이 있어야 악용 가능하며, 중국 연계 UNC3886이 vCenter 결함과 연계해 ESXi 백도어를 심은 전력이 있다. CISA는 2021년 이후 VMware 취약점 37건을 악용 사례로 분류했고 그중 12건이 랜섬웨어와 연관된다.",
+  "tags": [
+   "vmware",
+   "ransomware",
+   "kev",
+   "esxi"
+  ],
+  "score": 68,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+  ],
+  "cves": [
+   "CVE-2023-20867"
+  ],
+  "trust": 105,
+  "sourceTier": "T1",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1217-004",
+  "title": "NemesIIS 자가전파 웜 확산, MS 패치만으론 제거 안 돼",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 47.6,
+  "lng": -122.1,
+  "source": "The Record",
+  "sourceUrl": "https://therecord.media/nemesiis-autohunt",
+  "date": "2026-12-16",
+  "summary": "ESET이 IIS 서버를 스캔해 NemesIIS를 악용하는 자가전파 웜 'NemesIIS Autohunt'를 확인했다. 소포스는 12월 8~13일 약 1,200개 고객사 1,600여 서버의 관련 활동을 조사했고, MS는 패치로 기존 악성코드와 지속성이 제거되지 않는다고 경고했다.",
+  "tags": [
+   "worm",
+   "microsoft",
+   "iis",
+   "exploited"
+  ],
+  "score": 73,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 15,
+   "domestic": 8
+  },
+  "crossCheckUrls": [
+   "https://therecord.media/trend-micro-nemesiis-breach"
+  ],
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "trust": 80,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1217-003",
+  "title": "CISA KEV 22건 추가: Veeam VSPC 등 악용 확인(12/16)",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.0,
+  "source": "CISA",
+  "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+  "date": "2026-12-16",
+  "summary": "CISA가 KEV에 22건을 추가했다. Veeam Service Provider Console의 파일 쓰기 RCE(CVE-2026-58072)와 에이전트 인증 우회(CVE-2026-58073) 외에 Zyxel 방화벽, Apple, Apache Tomcat, F5 BIG-IP 결함이 포함된다. 캐나다 사이버센터는 12월 2일 Veeam 두 결함의 실공격을 경고했다.",
+  "tags": [
+   "kev",
+   "zero-day",
+   "backup",
+   "firewall"
+  ],
+  "score": 73,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks"
+  ],
+  "cves": [
+   "CVE-2026-58072",
+   "CVE-2026-58073"
+  ],
+  "trust": 105,
+  "sourceTier": "T1",
+  "kev": true,
+  "sourceGrade": "A",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1217-002",
+  "title": "시스코 ASA/FTD 최고 위험도(CVSS 10) RCE 악용 확인",
+  "category": "VUL",
+  "severity": "critical",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.4,
+  "lng": -121.9,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks",
+  "date": "2026-12-16",
+  "summary": "시스코가 Secure Firewall ASA·FTD의 VPN 웹서버 원격코드실행 취약점(CVSS 10.0)이 2026년 11월부터 악용됐다고 밝혔다. IKEv2 원격접속 VPN 또는 SSL VPN 사용 시 영향받으며 우회책이 없고 9월 보안 강화 릴리스로 패치된다.",
+  "tags": [
+   "cisco",
+   "firewall",
+   "vpn",
+   "zero-day"
+  ],
+  "score": 80,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 15,
+   "domestic": 15
+  },
+  "crossCheckUrls": [],
+  "cves": [
+   "CVE-2026-131524"
+  ],
+  "trust": 80,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1217-001",
+  "title": "NHN클라우드 침해 여파 확산: 기아샵 90만명·숭실대 3.2만명",
+  "category": "INC",
+  "severity": "critical",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.39,
+  "lng": 127.11,
+  "source": "보안뉴스",
+  "sourceUrl": "https://www.boannews.com/news/articleView.html?idxno=147991",
+  "date": "2026-12-14",
+  "summary": "NHN클라우드 침해가 고객사로 번져 NHN커머스 운영 기아샵 고객 약 90만명의 이름·차대번호·차량계약번호 등이 유출됐고, 티딜과 숭실대(3만1,718명)도 피해를 입었다. SK텔레콤 피해도 거론되나 세부 내용은 공개되지 않았다. 앞선 페이코 606만명 유출에 이은 후속 피해 확인이다.",
+  "tags": [
+   "data-breach",
+   "cloud",
+   "supply-chain",
+   "korea"
+  ],
+  "score": 85,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 15,
+   "domestic": 15
+  },
+  "followUpOf": "inc-2026-1215-001",
+  "crossCheckUrls": [
+   "https://news.mtn.co.kr/article/2026121120274242004"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ }
+]
