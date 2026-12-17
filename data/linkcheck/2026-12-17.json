@@ -1,0 +1,267 @@
+{
+ "date": "2026-12-17",
+ "checkedAt": "2026-12-17T00:36:36+00:00",
+ "summary": {
+  "checked": 25,
+  "flagged": 2,
+  "blocked": 2,
+  "dead": 0,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://www.lightreading.com/satellite/skylo-mobile-satellite-is-not-just-insurance-for-no-coverage",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Skylo: Mobile satellite is not just insurance for no coverage",
+   "flags": [],
+   "ms": 121,
+   "id": "inc-2026-1217-015",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.lightreading.com/regulatory-politics/eurobites-uk-government-greenlights-bt-s-takeover-of-talktalk",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Eurobites: UK government greenlights BT's takeover of TalkTalk",
+   "flags": [],
+   "ms": 104,
+   "id": "inc-2026-1217-014",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.mobileworldlive.com/industry/lg-t-mobile-us-test-ai-automotive-antenna/",
+   "status": 403,
+   "finalHost": "www.mobileworldlive.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1647,
+   "id": "inc-2026-1217-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25605/sunshine-act-meetings-open-commission-meeting-thursday-december-17-2026",
+   "status": 200,
+   "finalHost": "www.federalregister.gov",
+   "title": "Federal Register :: Sunshine Act Meetings; Open Commission Meeting Thursday, December 17, 2026",
+   "flags": [],
+   "ms": 249,
+   "id": "inc-2026-1217-012",
+   "domainAgeDays": 6846
+  },
+  {
+   "url": "https://regulations.justia.com/regulations/fedreg/2026/12/16/2026-25605.html",
+   "status": 403,
+   "finalHost": "regulations.justia.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1657,
+   "id": "inc-2026-1217-012",
+   "domainAgeDays": 8851
+  },
+  {
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66938",
+   "status": 200,
+   "finalHost": "www.thelec.kr",
+   "title": "스마일게이트 해킹…개인정보 6953건 유출 < IT‧게임 < 기사본문 - 디일렉(THE ELEC)",
+   "flags": [],
+   "ms": 1184,
+   "id": "inc-2026-1217-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.ddaily.co.kr/page/view/2026121616482812910",
+   "status": 200,
+   "finalHost": "www.ddaily.co.kr",
+   "title": "스마일게이트, 개인정보 6953건 유출&hellip;`스토브` 입점사&middot;회원정보 등(종합) - 디지털데일리",
+   "flags": [],
+   "ms": 1655,
+   "id": "inc-2026-1217-011",
+   "domainAgeDays": 7948
+  },
+  {
+   "url": "https://news.mtn.co.kr/article/2026121616015715579",
+   "status": 200,
+   "finalHost": "news.mtn.co.kr",
+   "title": "스마일게이트, 개인정보 유출 사고…이메일 등 7000건 | MTN 머니투데이방송",
+   "flags": [],
+   "ms": 1178,
+   "id": "inc-2026-1217-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://therecord.media/czech-republic-cyberattack-babis",
+   "status": 200,
+   "finalHost": "therecord.media",
+   "title": "Czech PM blames years of security failures for Interior Ministry cyberattack | The Record from Recor",
+   "flags": [],
+   "ms": 253,
+   "id": "inc-2026-1217-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Czech government shuts down IT systems to contain cyberattack",
+   "flags": [],
+   "ms": 355,
+   "id": "inc-2026-1217-010",
+   "domainAgeDays": 8360
+  },
+  {
+   "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-181/",
+   "status": 200,
+   "finalHost": "www.csa.gov.sg",
+   "title": "Critical Vulnerabilities in Ivanti IT Service Management and Ivanti Virtual Traffic Manager | Cyber ",
+   "flags": [],
+   "ms": 781,
+   "id": "inc-2026-1217-009",
+   "domainAgeDays": 1021
+  },
+  {
+   "url": "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Virtual-Traffic-Manager-CVE-2026-141275-CVE-2026-142393?language=en_US",
+   "status": 200,
+   "finalHost": "hub.ivanti.com",
+   "title": "Ivanti Innovators Hub",
+   "flags": [],
+   "ms": 541,
+   "id": "inc-2026-1217-009",
+   "domainAgeDays": 8802
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "flags": [],
+   "ms": 127,
+   "id": "inc-2026-1217-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://securityaffairs.com/205732/malware/germany-warns-android-users-of-keenadu-malware-infections-through-device-pop-ups.html",
+   "status": 200,
+   "finalHost": "securityaffairs.com",
+   "title": "Germany warns Android users of Keenadu malware infections through device pop-ups",
+   "flags": [],
+   "ms": 453,
+   "id": "inc-2026-1217-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day - SecurityWeek",
+   "flags": [],
+   "ms": 88,
+   "id": "inc-2026-1217-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+   "status": 200,
+   "finalHost": "securityaffairs.com",
+   "title": "U.S. CISA adds ONLYOFFICE Workspace, and VMware vCenter Server flaws to its Known Exploited Vulnerab",
+   "flags": [],
+   "ms": 426,
+   "id": "inc-2026-1217-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "flags": [],
+   "ms": 1142,
+   "id": "inc-2026-1217-006",
+   "domainAgeDays": 8360
+  },
+  {
+   "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack - SecurityWeek",
+   "flags": [],
+   "ms": 72,
+   "id": "inc-2026-1217-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "flags": [],
+   "ms": 869,
+   "id": "inc-2026-1217-005",
+   "domainAgeDays": 8360
+  },
+  {
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "status": 200,
+   "finalHost": "www.cisa.gov",
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog | CISA",
+   "flags": [],
+   "ms": 92,
+   "id": "inc-2026-1217-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://therecord.media/nemesiis-autohunt",
+   "status": 200,
+   "finalHost": "therecord.media",
+   "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw | The Record from Recorded Future",
+   "flags": [],
+   "ms": 208,
+   "id": "inc-2026-1217-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://therecord.media/trend-micro-nemesiis-breach",
+   "status": 200,
+   "finalHost": "therecord.media",
+   "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability | The Record from ",
+   "flags": [],
+   "ms": 200,
+   "id": "inc-2026-1217-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "flags": [],
+   "ms": 841,
+   "id": "inc-2026-1217-002",
+   "domainAgeDays": 8360
+  },
+  {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147991",
+   "status": 200,
+   "finalHost": "www.boannews.com",
+   "title": "[NHN클라우드 해킹] 기아샵·티딜·NHN페이코 ‘해킹 도미노’... 12월14일 현황 < 긴급경보 < 사건·사고 < 기사본문 - 보안뉴스",
+   "flags": [],
+   "ms": 1333,
+   "id": "inc-2026-1217-001",
+   "domainAgeDays": 7856
+  },
+  {
+   "url": "https://news.mtn.co.kr/article/2026121120274242004",
+   "status": 200,
+   "finalHost": "news.mtn.co.kr",
+   "title": "NHN 클라우드 해킹 여파 확산…이번엔 기아샵 90만명 개인정보 털렸다 | MTN 머니투데이방송",
+   "flags": [],
+   "ms": 919,
+   "id": "inc-2026-1217-001",
+   "domainAgeDays": null
+  }
+ ]
+}
