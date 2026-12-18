@@ -1,0 +1,583 @@
+[
+ {
+  "id": "inc-2026-1218-015",
+  "title": "Ofcom, 넷플릭스 등 대형 스트리밍에 TV급 콘텐츠·접근성 규범 확정",
+  "category": "REG",
+  "severity": "low",
+  "country": "GB",
+  "countryName": "영국",
+  "region": "Europe",
+  "lat": 51.51,
+  "lng": -0.12,
+  "source": "Ofcom",
+  "sourceUrl": "https://www.ofcom.org.uk/siteassets/resources/documents/consultations/category-1-10-weeks/200217-consultation-tier-1-standards-code/statement-tier-1-standards-code.pdf?v=430585",
+  "date": "2026-12-16",
+  "summary": "영국 Ofcom이 12월 16일 월 이용자 50만 명 초과 주문형 서비스(Tier 1)에 방송 규범에 준하는 콘텐츠 기준과 접근성 규범을 확정했다. 준수 의무는 2027년 12월 16일부터이며 지침·조사 절차는 2027년 초 의견수렴한다. 통신 보안 규제는 아니지만 플랫폼 규제 동향 참고용이다.",
+  "tags": [
+   "regulation",
+   "ofcom",
+   "streaming",
+   "policy"
+  ],
+  "score": 21,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.ofcom.org.uk/consultations-and-statements",
+   "https://www.broadbandtvnews.com/2026/12/16/ofcom-introduces-tv-style-content-rules-for-netflix-prime-video-and-disney/"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1218-014",
+  "title": "AT&T, 오픈랜 트래픽 70% 달성…600MHz 무선장비에 노키아 복귀",
+  "category": "MKT",
+  "severity": "low",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 32.78,
+  "lng": -96.8,
+  "source": "Light Reading",
+  "sourceUrl": "https://www.lightreading.com/open-ran/at-t-brings-nokia-back-in-cozy-open-ran-with-ericsson",
+  "date": "2026-12-17",
+  "summary": "AT&T가 무선 트래픽의 70%가 오픈랜 지원 플랫폼에서 처리된다고 밝혀 목표를 달성했다. 신규 600MHz 무선장치는 에릭슨과 노키아가 공급하며 노키아 장비는 표준 오픈랜 인터페이스로 에릭슨 베이스밴드와 연동된다. 다만 '오픈 지원'이 실제 개방형 운영과 같은지는 분석가들이 의문을 제기한다.",
+  "tags": [
+   "open-ran",
+   "telecom",
+   "vendor",
+   "supply-chain"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://about.att.com/story/2026/att-achieves-open-ran-goal.html",
+   "https://www.fierce-network.com/wireless/att-says-70-its-traffic-now-runs-open-capable-platforms"
+  ],
+  "cves": [],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1218-013",
+  "title": "도이치텔레콤, 코어망 통합 'Magenta AI Assistant' 12월 15일 독일·그리스 출시",
+  "category": "TEL",
+  "severity": "low",
+  "country": "DE",
+  "countryName": "독일",
+  "region": "Europe",
+  "lat": 50.73,
+  "lng": 7.1,
+  "source": "Deutsche Telekom",
+  "sourceUrl": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/12/goodbye-language-barriers-more-than-words-magenta-ai-assistant-revolutionizes-phone-calls",
+  "date": "2026-12-14",
+  "summary": "도이치텔레콤이 12월 15일 독일·그리스에서 통화 중 17개 언어 실시간 번역·요약·질의응답을 제공하는 네트워크 내장형 AI 비서를 출시했다. 앱 없이 모든 휴대폰에서 쓰며 통화는 녹음·저장·AI 학습에 쓰지 않고 EU 내에서 처리한다고 밝혔다. 2027년 6월까지 베타 무료이며 이후 일·주·월 이용권을 판매한다.",
+  "tags": [
+   "telecom",
+   "ai",
+   "core-network",
+   "privacy"
+  ],
+  "score": 31,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 8
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/sprachbarriere-ade-mehr-als-worte-magenta-ai-assistant-revolutioniert-das-telefonat",
+   "https://www.cio.de/article/4260282/telekom-kontert-whatsapp-ki-assistent-uebersetzt-direkt-im-netz.html"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "B"
+ },
+ {
+  "id": "inc-2026-1218-012",
+  "title": "3GPP 하이라이트 13호: 5G-Advanced PQC 이행·256비트 알고리즘 도입",
+  "category": "TCH",
+  "severity": "medium",
+  "country": "CH",
+  "countryName": "스위스(3GPP)",
+  "region": "Europe",
+  "lat": 46.2,
+  "lng": 6.14,
+  "source": "3GPP",
+  "sourceUrl": "https://www.3gpp.org/ftp/Information/Highlights/3GPP_Highlights_Issue_13_WEB_Single.pdf",
+  "date": "2026-12-14",
+  "summary": "3GPP 2026년 12월호 뉴스레터에 따르면 SA3는 TLS 1.3·DTLS 1.3·IKEv2 프로파일의 PQC 키 캡슐화와 벤더 인증서 프로파일에 대한 단계적 이행을 추진하며, 단독 및 하이브리드 방식을 모두 포함한다. Rel-20에서는 5G-Advanced AS/NAS에 256비트 암호·무결성 알고리즘을 도입하고, 6G 보안 연구(TR 33.801-01)와 6G용 PQC 전환 연구(TR 33.703)도 병행한다. 정확한 발행일은 문서에 명시되지 않아 12월호로 표기한다.",
+  "tags": [
+   "post-quantum",
+   "3gpp",
+   "telecom",
+   "6g",
+   "standards"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 15,
+   "domestic": 8
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1218-011",
+  "title": "통신주, AI 해킹 우려 속 사이버보안 수혜주로 부상",
+  "category": "MKT",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "한국경제",
+  "sourceUrl": "https://www.hankyung.com/article/202612151480i",
+  "date": "2026-12-15",
+  "summary": "기업용 통신망 기반 보안·양자보안·관제 수요 확대로 통신주가 보안 수혜주로 거론된다. LG에너지솔루션 생산 중단 보도일(7일) LG유플러스 6.85%, SKT 2.71%, KT 1.24% 상승했고 KT는 15일 2.61% 오른 4만7,100원에 마감했다.",
+  "tags": [
+   "telecom",
+   "market",
+   "quantum-security",
+   "korea"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1218-010",
+  "title": "통신 3사 AI 매출 비중 5.4%…AI데이터센터 수조원 투자 부담",
+  "category": "MKT",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "뉴스핌",
+  "sourceUrl": "https://newspim.com/news/view/20261216000443",
+  "date": "2026-12-17",
+  "summary": "나이스신용평가에 따르면 올해 3분기 누적 통신 3사의 AI 관련 매출 비중은 5.4%에 그쳤다. SKT는 SK하이퍼에 7,500억원, KT는 5년간 약 6조원, LG유플러스는 파주 200MW AIDC 등 누적 2.75조원 투자를 승인해 수익화가 과제다.",
+  "tags": [
+   "telecom",
+   "aidc",
+   "market",
+   "korea"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1218-009",
+  "title": "방미통위, 이통3사·삼성·애플 참여 '유통환경개선협의체' 출범",
+  "category": "TEL",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "헤럴드경제",
+  "sourceUrl": "https://biz.heraldcorp.com/article/10973040",
+  "date": "2026-12-17",
+  "summary": "방송미디어통신위원회가 17일 이동통신 3사, 삼성전자, 애플코리아, 유통협회, 알뜰통신사협회, 전문가 등 15명으로 구성된 협의체 위촉식과 첫 회의를 열었다. 9월 발표한 단말기 유통환경 시책의 이행을 점검하며 복잡한 해지 절차, 과도한 위약금, 설명과 다른 요금 문제 등을 논의한다.",
+  "tags": [
+   "telecom",
+   "regulation",
+   "kmcc",
+   "korea"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1218-008",
+  "title": "美 법무부, 위기통신 레거시 시스템 침해 인정…NemesIIS 악용 보도, DB 백업 유출",
+  "category": "INC",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.0,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+  "date": "2026-12-17",
+  "summary": "미 법무부가 폐기 예정이던 위기통신 레거시 시스템(AWS GovCloud)에 대한 사이버공격을 인정하고 시스템을 오프라인 전환했다. 언론은 12월 8일 패치된 IIS/ASP.NET RCE 결함 NemesIIS가 악용돼 데이터베이스 8개 백업이 유출된 것으로 보도했다. 공격자는 미확인이다.",
+  "tags": [
+   "nemesiis",
+   "government",
+   "data-breach",
+   "zero-day",
+   "iis"
+  ],
+  "score": 61,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+  ],
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "trust": 95,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1218-007",
+  "title": "F5 BIG-IP iControl REST 결함 CVE-2026-41225, CISA KEV 등재·악용 확인",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 47.61,
+  "lng": -122.33,
+  "source": "Security Affairs",
+  "sourceUrl": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html",
+  "date": "2026-12-17",
+  "summary": "CISA가 12월 16일 KEV 22건 추가분에 F5 BIG-IP iControl REST의 권한 API 오용 결함(CVE-2026-41225)을 포함해 악용을 확인했다. 관리자(Manager) 이상 인증된 공격자가 임의 명령을 실행하는 구성 객체를 만들 수 있으며, 연방기관 조치 기한은 12월 19일이다. CVSS는 출처별로 7.2(Security Affairs)와 9.1(타 매체)로 달라 CVE 레코드 확인이 필요하다.",
+  "tags": [
+   "kev",
+   "f5",
+   "big-ip",
+   "exploited",
+   "remote-code-execution"
+  ],
+  "score": 61,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 8
+  },
+  "crossCheckUrls": [
+   "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-056/"
+  ],
+  "cves": [
+   "CVE-2026-41225"
+  ],
+  "trust": 120,
+  "sourceTier": "T1",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1218-006",
+  "title": "Abbott 암진단 사업부 침해 피해 약 1,450만 명 보도, 12월 11일 통지 개시",
+  "category": "INC",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 42.3,
+  "lng": -87.9,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+  "date": "2026-12-17",
+  "summary": "Abbott은 7월 공개한 암진단(구 Exact Sciences) 사업부 침해의 분석을 마치고 12월 11일부터 피해자 통지를 시작했다. 침해 추적 사이트는 약 1,450만 명이 영향받았다고 집계했으나 SecurityWeek은 검증하지 못했다. ShinyHunters가 음성 피싱으로 침투했고 SSN·의료기록 등이 유출됐다.",
+  "tags": [
+   "data-breach",
+   "healthcare",
+   "shinyhunters",
+   "vishing",
+   "extortion"
+  ],
+  "score": 63,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 15,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://oag.ca.gov/system/files/Exact%20Sciences%20-%20Template%20Notification%20Letter.pdf"
+  ],
+  "cves": [],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1218-005",
+  "title": "독일 도이츠 SerDia 업데이트 채널 탈취, 수백 곳 1,000여 대에 자격증명 탈취 악성코드",
+  "category": "INC",
+  "severity": "high",
+  "country": "DE",
+  "countryName": "독일",
+  "region": "Europe",
+  "lat": 50.9,
+  "lng": 7.0,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer",
+  "date": "2026-12-15",
+  "summary": "독일 엔진 제조사 도이츠의 진단 소프트웨어 SerDia 업데이트 경로가 침해돼 12월 2일부터 수백 개 기관의 1,000여 대 기기에 브라우저·SSH·클라우드 자격증명 탈취 스크립트가 배포됐다. 마이크로소프트는 12월 14일 보고서에서 에이전트형 공격 프레임워크 사용 정황을 밝혔고 업데이터 비활성화와 자격증명 교체를 권고했다. 특정 업데이트 스크립트 변조 여부는 확인되지 않았다.",
+  "tags": [
+   "supply-chain",
+   "infostealer",
+   "germany",
+   "ot",
+   "ai-agent"
+  ],
+  "score": 63,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 15,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1218-004",
+  "title": "SAP NetWeaver CVE-2026-120017(CVSS 10.0) 악용, SAML 서명 검증 우회",
+  "category": "VUL",
+  "severity": "high",
+  "country": "DE",
+  "countryName": "독일",
+  "region": "Europe",
+  "lat": 49.3,
+  "lng": 8.6,
+  "source": "The Hacker News",
+  "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+  "date": "2026-12-16",
+  "summary": "SAP NetWeaver AS ABAP의 SAML 2.0 서비스 공급자가 서명을 검증하지 않아 인증 없이 DDIC·SAP* 같은 임의 사용자로 로그인할 수 있다. 11월 패치 약 한 달 뒤 Onapsis가 12월 둘째 주 자동화 도구를 이용한 악용을 확인했고, CISA가 KEV에 등재해 12월 19일까지 조치를 요구했다. SAML 로그온을 켠 시스템이 대상이다.",
+  "tags": [
+   "sap",
+   "authentication-bypass",
+   "kev",
+   "exploited",
+   "erp"
+  ],
+  "score": 66,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 8
+  },
+  "crossCheckUrls": [],
+  "cves": [
+   "CVE-2026-120017"
+  ],
+  "trust": 80,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1218-003",
+  "title": "Barracuda ESG CVE-2026-151754(CVSS 9.2) 악용, 루트 장악·로그 삭제",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.3,
+  "lng": -121.9,
+  "source": "The Hacker News",
+  "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+  "date": "2026-12-17",
+  "summary": "Barracuda는 이메일 보안 게이트웨이(ESG)의 인증 없는 명령 주입 결함(CVSS 4.0 기준 9.2)이 일부 장비에서 악용됐다고 밝혔다. 공격자는 루트 권한을 얻어 지속성 파일을 심고 로그를 지웠다. 9.2~9.4 계열은 패치 BNSF-40690을 적용하고 9.1 이하는 9.4.0.033으로 업그레이드해야 하며, 패치로 기존 침해 흔적은 제거되지 않는다.",
+  "tags": [
+   "zero-day",
+   "email-security",
+   "barracuda",
+   "exploited",
+   "network-appliance"
+  ],
+  "score": 66,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 8
+  },
+  "crossCheckUrls": [
+   "https://trust.barracuda.com/security/cve-2026-151754"
+  ],
+  "cves": [
+   "CVE-2026-151754"
+  ],
+  "trust": 105,
+  "sourceTier": "T1",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true,
+  "cvssMismatch": {
+   "claimed": [
+    4.0
+   ],
+   "record": [
+    9.2
+   ]
+  }
+ },
+ {
+  "id": "inc-2026-1218-002",
+  "title": "IIS2Bleed(CVE-2026-145705) 악용 확인, MS·CISA 경고…machineKey 유출 후 RCE 가능",
+  "category": "VUL",
+  "severity": "critical",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 47.6,
+  "lng": -122.1,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+  "date": "2026-12-17",
+  "summary": "Windows HTTP.sys의 인증 없는 메모리 읽기 결함(CVSS 7.5)을 MS가 12월 16일 악용 증거 확보로 갱신했고 CISA도 KEV에 등재해 12월 19일까지 조치를 요구했다. machineKey 등이 유출되면 ViewState를 통한 RCE로 이어질 수 있다. 패치 불가 시 HTTP/2·HTTP/3 비활성화가 임시 대안이다.",
+  "tags": [
+   "zero-day",
+   "iis",
+   "windows",
+   "kev",
+   "exploited"
+  ],
+  "score": 75,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 15,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+  ],
+  "cves": [
+   "CVE-2026-145705"
+  ],
+  "trust": 95,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1218-001",
+  "title": "우리은행 제휴서비스 시스템 해킹 1.4만건·SC제일은행 236명 유출",
+  "category": "INC",
+  "severity": "critical",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "세계일보",
+  "sourceUrl": "https://segye.com/newsView/20261217516119",
+  "date": "2026-12-17",
+  "summary": "우리은행 외부 제휴서비스 신청 시스템이 해킹돼 직원 1만3,437건과 신청인 738건 등 1만4,175건의 이름·ID·전화번호·이메일이 유출됐다. 주민번호와 금융정보는 포함되지 않았고 AI를 활용한 공격으로 파악됐다. SC제일은행도 인터넷뱅킹 부가서비스에서 고객 236명의 이용자번호와 계좌번호가 유출됐다.",
+  "tags": [
+   "data-breach",
+   "banking",
+   "ai-attack",
+   "korea"
+  ],
+  "score": 78,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750215.html"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ }
+]
