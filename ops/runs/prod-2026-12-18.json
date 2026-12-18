@@ -1,1 +1,104 @@
-{"date":"2026-12-18","mode":"PRODUCTION","status":"running","startedKst":"09:05","lastStep":"beacon","writePath":"A","error":null,"stepTimes":{"start":"09:05","beacon":"09:05"},"preflight":["09:05 attempt1 push_files=Y PushNotification=Y Gmail=Y Drive=Y Slack=Y servers=GitHub_MCP,Gmail,Google_Drive,Slack"]}
+{
+ "date": "2026-12-18",
+ "mode": "PRODUCTION",
+ "timeline": {
+  "planned": {
+   "production": "09:05",
+   "earlyWatchdog": "09:20",
+   "publishFrom": "09:35",
+   "sendFrom": "09:45",
+   "target": "10:00",
+   "lateWatchdog": "10:08",
+   "delayAfter": "10:10"
+  },
+  "actual": {
+   "start": "09:05",
+   "beacon": "09:05",
+   "collect-done": "09:07",
+   "collected": "09:11",
+   "published": "09:35",
+   "pdfReady": "09:37",
+   "sent": "09:45"
+  },
+  "deviations": []
+ },
+ "collectors": [
+  "kr:10 candidates",
+  "threat:6",
+  "industry:5",
+  "upgrade:2/14",
+  "extraKr:4",
+  "extraIndustry:3",
+  "extraThreat:3",
+  "roundC:3+2"
+ ],
+ "stats": {
+  "candidates": 22,
+  "afterDedupe": 15,
+  "added": 15,
+  "total": 15,
+  "threatIndex": 72,
+  "threatLevel": "HIGH",
+  "floors": {
+   "korea>=4": 4,
+   "telecom>=3": 6,
+   "non-anglo>=3": 8
+  },
+  "kevEntries": 1853,
+  "gaps": [],
+  "missingCategories": [],
+  "verify": {
+   "checkedItems": 15,
+   "cve": {
+    "ok": 5,
+    "notfound": 0,
+    "rejected": 0,
+    "unchecked": 0
+   },
+   "cveIds": 5,
+   "linkChecked": 0,
+   "dropped": 0,
+   "cvssMismatch": 1,
+   "oldCve": 0,
+   "seconds": 0.3
+  },
+  "verifyDropped": []
+ },
+ "held": 14,
+ "heldReasons": [
+  "INC needs a T1 source or two independent T2 sources",
+  "REG needs the government/regulator original (T1)",
+  "VUL needs a CISA KEV match or a T1 vendor/CERT source",
+  "trust 20 < 60"
+ ],
+ "delivery": {
+  "sentAtKst": "2026-12-18 09:45",
+  "delayed": false,
+  "label": "정시",
+  "lateMinutes": 0,
+  "rule": "발송 09:45~10:00 KST, 10:10 초과 시 발송 지연"
+ },
+ "pdf": "generated",
+ "push": "sent",
+ "email": "sent to 5",
+ "slack": "ok",
+ "errors": [
+  "none"
+ ],
+ "status": "done",
+ "startedKst": "09:05",
+ "lastStep": "sent",
+ "writePath": "A",
+ "stepTimes": {
+  "start": "09:05",
+  "beacon": "09:05",
+  "collected": "09:11",
+  "published": "09:35",
+  "pdfReady": "09:37",
+  "sent": "09:45"
+ },
+ "preflight": [
+  "09:05 attempt1 push_files=Y PushNotification=Y Gmail=Y Drive=Y Slack=Y servers=GitHub_MCP,Gmail,Google_Drive,Slack"
+ ],
+ "proofread": "4 fixes"
+}
