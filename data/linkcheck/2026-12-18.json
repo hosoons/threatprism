@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-18",
+ "checkedAt": "2026-12-18T00:35:55+00:00",
+ "summary": {
+  "checked": 28,
+  "flagged": 4,
+  "blocked": 4,
+  "dead": 0,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://www.ofcom.org.uk/siteassets/resources/documents/consultations/category-1-10-weeks/200217-consultation-tier-1-standards-code/statement-tier-1-standards-code.pdf?v=430585",
+   "status": 403,
+   "finalHost": "www.ofcom.org.uk",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1622,
+   "id": "inc-2026-1218-015",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.ofcom.org.uk/consultations-and-statements",
+   "status": 403,
+   "finalHost": "www.ofcom.org.uk",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1612,
+   "id": "inc-2026-1218-015",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.broadbandtvnews.com/2026/12/16/ofcom-introduces-tv-style-content-rules-for-netflix-prime-video-and-disney/",
+   "status": 307,
+   "finalHost": "www.broadbandtvnews.com",
+   "title": "",
+   "flags": [],
+   "ms": 86,
+   "id": "inc-2026-1218-015",
+   "domainAgeDays": 8735
+  },
+  {
+   "url": "https://www.lightreading.com/open-ran/at-t-brings-nokia-back-in-cozy-open-ran-with-ericsson",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "AT&T brings Nokia back in cozy open RAN with Ericsson",
+   "flags": [],
+   "ms": 92,
+   "id": "inc-2026-1218-014",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://about.att.com/story/2026/att-achieves-open-ran-goal.html",
+   "status": 403,
+   "finalHost": "about.att.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1615,
+   "id": "inc-2026-1218-014",
+   "domainAgeDays": 14846
+  },
+  {
+   "url": "https://www.fierce-network.com/wireless/att-says-70-its-traffic-now-runs-open-capable-platforms",
+   "status": 403,
+   "finalHost": "www.fierce-network.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1625,
+   "id": "inc-2026-1218-014",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/12/goodbye-language-barriers-more-than-words-magenta-ai-assistant-revolutionizes-phone-calls",
+   "status": 200,
+   "finalHost": "www.telekom.com",
+   "title": "Goodbye, Language Barriers! More Than Words: Magenta AI Assistant Revolutionizes Phone Calls",
+   "flags": [],
+   "ms": 868,
+   "id": "inc-2026-1218-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/sprachbarriere-ade-mehr-als-worte-magenta-ai-assistant-revolutioniert-das-telefonat",
+   "status": 200,
+   "finalHost": "www.telekom.com",
+   "title": "Sprachbarriere ade! Mehr als Worte: Magenta AI Assistant revolutioniert das Telefonat",
+   "flags": [],
+   "ms": 687,
+   "id": "inc-2026-1218-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.cio.de/article/4260282/telekom-kontert-whatsapp-ki-assistent-uebersetzt-direkt-im-netz.html",
+   "status": 200,
+   "finalHost": "www.cio.de",
+   "title": "Telekom kontert WhatsApp: KI-Assistent übersetzt direkt im Netz | CIO DE",
+   "flags": [],
+   "ms": 645,
+   "id": "inc-2026-1218-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.3gpp.org/ftp/Information/Highlights/3GPP_Highlights_Issue_13_WEB_Single.pdf",
+   "status": 200,
+   "finalHost": "www.3gpp.org",
+   "title": "",
+   "flags": [],
+   "ms": 248,
+   "id": "inc-2026-1218-012",
+   "domainAgeDays": 10292
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612151480i",
+   "status": 200,
+   "finalHost": "www.hankyung.com",
+   "title": "보안株 놓쳤다면 통신株?…AI해킹사태 숨은 수혜주 보니 | 한국경제",
+   "flags": [],
+   "ms": 715,
+   "id": "inc-2026-1218-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://newspim.com/news/view/20261216000443",
+   "status": 200,
+   "finalHost": "newspim.com",
+   "title": "[통신사, AI 전환의 시험대]① AI에 수조원 쏟는 통신 3사…관련 매출은 5.4%",
+   "flags": [],
+   "ms": 1484,
+   "id": "inc-2026-1218-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://biz.heraldcorp.com/article/10973040",
+   "status": 200,
+   "finalHost": "biz.heraldcorp.com",
+   "title": "방미통위, 통신 3사·삼성·애플과 ‘협의체’ 구성…통신 소비자 보호 논의 - 헤럴드경제",
+   "flags": [],
+   "ms": 1577,
+   "id": "inc-2026-1218-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Justice Department Hacked via NemesIIS Vulnerability",
+   "flags": [],
+   "ms": 167,
+   "id": "inc-2026-1218-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "&#9889; Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+   "flags": [],
+   "ms": 78,
+   "id": "inc-2026-1218-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html",
+   "status": 200,
+   "finalHost": "securityaffairs.com",
+   "title": "U.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog",
+   "flags": [],
+   "ms": 243,
+   "id": "inc-2026-1218-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "status": 200,
+   "finalHost": "www.cisa.gov",
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog | CISA",
+   "flags": [],
+   "ms": 155,
+   "id": "inc-2026-1218-007",
+   "domainAgeDays": 2933
+  },
+  {
+   "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-056/",
+   "status": 200,
+   "finalHost": "www.csa.gov.sg",
+   "title": "Multiple Vulnerabilities in F5 NGINX, BIG-IP and BIG-IQ | Cyber Security Agency of Singapore",
+   "flags": [],
+   "ms": 1009,
+   "id": "inc-2026-1218-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People - SecurityWeek",
+   "flags": [],
+   "ms": 50,
+   "id": "inc-2026-1218-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://oag.ca.gov/system/files/Exact%20Sciences%20-%20Template%20Notification%20Letter.pdf",
+   "status": 200,
+   "finalHost": "oag.ca.gov",
+   "title": "",
+   "flags": [],
+   "ms": 610,
+   "id": "inc-2026-1218-006",
+   "domainAgeDays": 10668
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "flags": [],
+   "ms": 749,
+   "id": "inc-2026-1218-005",
+   "domainAgeDays": 8361
+  },
+  {
+   "url": "https://securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Deutz Supply Chain Attack Hits Hundreds of Organizations",
+   "flags": [],
+   "ms": 142,
+   "id": "inc-2026-1218-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+   "flags": [],
+   "ms": 44,
+   "id": "inc-2026-1218-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "flags": [],
+   "ms": 175,
+   "id": "inc-2026-1218-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://trust.barracuda.com/security/cve-2026-151754",
+   "status": 200,
+   "finalHost": "trust.barracuda.com",
+   "title": "",
+   "flags": [],
+   "ms": 215,
+   "id": "inc-2026-1218-003",
+   "domainAgeDays": 10480
+  },
+  {
+   "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability - SecurityWeek",
+   "flags": [],
+   "ms": 63,
+   "id": "inc-2026-1218-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://segye.com/newsView/20261217516119",
+   "status": 200,
+   "finalHost": "www.segye.com",
+   "title": "[이코노 브리핑] 우리·SC제일銀, 정보유출 해킹 피해 외 | 세계일보",
+   "flags": [],
+   "ms": 1659,
+   "id": "inc-2026-1218-001",
+   "domainAgeDays": 9865
+  },
+  {
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750215.html",
+   "status": 200,
+   "finalHost": "biz.newdaily.co.kr",
+   "title": "우리은행 직원 정보 털리고 SC제일은행 고객 계좌번호 유출 … 끊이지 않는 은행권 해킹 | 뉴데일리",
+   "flags": [],
+   "ms": 1121,
+   "id": "inc-2026-1218-001",
+   "domainAgeDays": null
+  }
+ ]
+}
