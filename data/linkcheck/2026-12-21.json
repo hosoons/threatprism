@@ -1,0 +1,399 @@
+{
+ "date": "2026-12-21",
+ "checkedAt": "2026-12-21T00:36:55+00:00",
+ "summary": {
+  "checked": 38,
+  "flagged": 3,
+  "blocked": 3,
+  "dead": 0,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://broadbandbreakfast.com/fcc-advances-7-ghz-auction-satellite-reciprocity-proposals/",
+   "status": 200,
+   "finalHost": "broadbandbreakfast.com",
+   "title": "FCC Advances 7 GHz Auction, Satellite Reciprocity Proposals",
+   "flags": [],
+   "ms": 262,
+   "id": "inc-2026-1221-017",
+   "domainAgeDays": 6317
+  },
+  {
+   "url": "https://public-inspection.federalregister.gov/2026-25605.pdf",
+   "status": 200,
+   "finalHost": "public-inspection.federalregister.gov",
+   "title": "",
+   "flags": [],
+   "ms": 124,
+   "id": "inc-2026-1221-017",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://news.bgov.com/ip-law/fcc-to-vote-on-new-rules-for-foreign-satellite-systems-in-us",
+   "status": 200,
+   "finalHost": "news.bgov.com",
+   "title": "FCC to Vote on New Rules for Foreign Satellite Systems in US",
+   "flags": [],
+   "ms": 1327,
+   "id": "inc-2026-1221-017",
+   "domainAgeDays": 8964
+  },
+  {
+   "url": "https://www.lightreading.com/6g/fcc-s-7ghz-auction-plan-takes-a-big-step-forward",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "FCC's 7GHz auction plan takes a big step forward",
+   "flags": [],
+   "ms": 128,
+   "id": "inc-2026-1221-016",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://telecomlead.com/news/telecom-news-spacex-starlink-ee-2g-network-switch-off-ptcl-flash-fiber-129176",
+   "status": 200,
+   "finalHost": "telecomlead.com",
+   "title": "Telecom news: SpaceX, Starlink, EE, 2G Network Switch-Off, PTCL Flash Fiber - TelecomLead",
+   "flags": [],
+   "ms": 110,
+   "id": "inc-2026-1221-015",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/3g-switch-off?language=en",
+   "status": 403,
+   "finalHost": "www.ofcom.org.uk",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1695,
+   "id": "inc-2026-1221-015",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.lightreading.com/operations/eurobites-nokia-facing-management-exodus-report",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Eurobites: Nokia facing management exodus – report",
+   "flags": [],
+   "ms": 129,
+   "id": "inc-2026-1221-014",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.lightreading.com/5g/deutsche-telekom-to-carry-on-with-huawei-in-5g-upgrade",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Deutsche Telekom to carry on with Huawei in 5G upgrade",
+   "flags": [],
+   "ms": 138,
+   "id": "inc-2026-1221-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://lightreading.com/finance/optimum-files-chapter-11-with-plan-to-slash-debt-by-18b",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "Optimum files Chapter 11 with plan to slash debt by $18B",
+   "flags": [],
+   "ms": 170,
+   "id": "inc-2026-1221-012",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2420184",
+   "status": 200,
+   "finalHost": "www.webeconomy.co.kr",
+   "title": "[통신] LG유플러스, 이동형 IPTV 'U+tv 스탠드' 출시…KT 스튜디오지니, 구글과 영화·드라마 생성형 AI 적용…KT, 책임감 있는 AI 리포트 발간 < 통신·IT·게임 ",
+   "flags": [],
+   "ms": 1406,
+   "id": "inc-2026-1221-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://biz.heraldcorp.com/article/10972919",
+   "status": 200,
+   "finalHost": "biz.heraldcorp.com",
+   "title": "KT Corp expands AI safety evaluation to agentic, physical AI with 55-category risk framework - The H",
+   "flags": [],
+   "ms": 886,
+   "id": "inc-2026-1221-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://zdnet.co.kr/view?no=20261217170750",
+   "status": 200,
+   "finalHost": "zdnet.co.kr",
+   "title": "KT, 에이전틱·피지컬AI 안정성 평가 확대 - ZDNet korea",
+   "flags": [],
+   "ms": 3165,
+   "id": "inc-2026-1221-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.gsma.com/solutions-and-impact/technologies/security/general/gsma-pqtn-statement-on-recent-cryptographic-developments/",
+   "status": 403,
+   "finalHost": "www.gsma.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1639,
+   "id": "inc-2026-1221-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://news.mtn.co.kr/article/2026121710090957129",
+   "status": 200,
+   "finalHost": "news.mtn.co.kr",
+   "title": "올해 해킹 사고 최대 원인은 &#x27;공급망 침해&#x27;...외부 업체 뚫리자 피해 도미노 | MTN 머니투데이방송",
+   "flags": [],
+   "ms": 1256,
+   "id": "inc-2026-1221-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.insight.co.kr/news/586507",
+   "status": 200,
+   "finalHost": "www.insight.co.kr",
+   "title": "공급망 한 번 뚫리자 기관 30곳 이상 피해...SK쉴더스가 짚은 보안의 ‘기본’",
+   "flags": [],
+   "ms": 1193,
+   "id": "inc-2026-1221-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "flags": [],
+   "ms": 123,
+   "id": "inc-2026-1221-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.sonicwall.com/support/notices/product-notice-sma-1000-series-12-4-3-firmware-affected-by-vulnerability/kA1VN000002vTyb0AE",
+   "status": 200,
+   "finalHost": "www.sonicwall.com",
+   "title": "Product Notice: SMA 1000 Series 12.4.3 Firmware affected by Vulnerability",
+   "flags": [],
+   "ms": 215,
+   "id": "inc-2026-1221-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "flags": [],
+   "ms": 1360,
+   "id": "inc-2026-1221-008",
+   "domainAgeDays": 8364
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "flags": [],
+   "ms": 77,
+   "id": "inc-2026-1221-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "1Password links November security breach to fake job interview",
+   "flags": [],
+   "ms": 1034,
+   "id": "inc-2026-1221-006",
+   "domainAgeDays": 8364
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "flags": [],
+   "ms": 77,
+   "id": "inc-2026-1221-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/amp/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Fake Job Interview Led to 1Password Data Breach - SecurityWeek",
+   "flags": [],
+   "ms": 404,
+   "id": "inc-2026-1221-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+   "status": 200,
+   "finalHost": "therecord.media",
+   "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say | The Rec",
+   "flags": [],
+   "ms": 309,
+   "id": "inc-2026-1221-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://securityaffairs.com/205878/uncategorized/commercial-spyware-vendor-candiru-used-zero-click-exploit-to-target-wechat-android-users.html",
+   "status": 200,
+   "finalHost": "securityaffairs.com",
+   "title": "Commercial spyware vendor Candiru Used Zero-Click Exploit to Target WeChat Android Users",
+   "flags": [],
+   "ms": 833,
+   "id": "inc-2026-1221-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+   "flags": [],
+   "ms": 70,
+   "id": "inc-2026-1221-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/amp/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack - SecurityWeek",
+   "flags": [],
+   "ms": 349,
+   "id": "inc-2026-1221-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://drupal.org/sa-core-2026-020",
+   "status": 200,
+   "finalHost": "classic.drupal.org",
+   "title": "Drupal core - Critical - Information disclosure - SA-CORE-2026-020 | Drupal.org",
+   "flags": [],
+   "ms": 187,
+   "id": "inc-2026-1221-004",
+   "domainAgeDays": 9369
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "flags": [],
+   "ms": 56,
+   "id": "inc-2026-1221-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilit",
+   "status": 200,
+   "finalHost": "securityaffairs.com",
+   "title": "U.S. CISA adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabiliti",
+   "flags": [],
+   "ms": 815,
+   "id": "inc-2026-1221-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/amp/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Critical Ping Identity Vulnerability Exploited in Attacks - SecurityWeek",
+   "flags": [],
+   "ms": 386,
+   "id": "inc-2026-1221-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+   "flags": [],
+   "ms": 74,
+   "id": "inc-2026-1221-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+   "status": 200,
+   "finalHost": "therecord.media",
+   "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft | The Rec",
+   "flags": [],
+   "ms": 174,
+   "id": "inc-2026-1221-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "flags": [],
+   "ms": 341,
+   "id": "inc-2026-1221-002",
+   "domainAgeDays": 8364
+  },
+  {
+   "url": "https://euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries",
+   "status": 200,
+   "finalHost": "www.euronews.com",
+   "title": "Cyberattack on Polish oil giant Orlen disrupts operations in three European countries | Euronews",
+   "flags": [],
+   "ms": 500,
+   "id": "inc-2026-1221-002",
+   "domainAgeDays": 10832
+  },
+  {
+   "url": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
+   "status": 200,
+   "finalHost": "www.lrt.lt",
+   "title": "Seven of Orlen’s 30 petrol stations in Lithuania resume operations after cyberattack - LRT",
+   "flags": [],
+   "ms": 295,
+   "id": "inc-2026-1221-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "flags": [],
+   "ms": 70,
+   "id": "inc-2026-1221-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.sophos.com/en-us/vulnerability-advisories/cve-2026-146888",
+   "status": 200,
+   "finalHost": "www.sophos.com",
+   "title": "Mitel MiCollab vulnerability (CVE-2026-146888) in active exploitation | SOPHOS",
+   "flags": [],
+   "ms": 187,
+   "id": "inc-2026-1221-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4925",
+   "status": 403,
+   "finalHost": "digital.nhs.uk",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1876,
+   "id": "inc-2026-1221-001",
+   "domainAgeDays": null
+  }
+ ]
+}
