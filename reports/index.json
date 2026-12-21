@@ -1,6 +1,10 @@
 {
  "daily": [
   {
+   "date": "2026-12-21",
+   "file": "reports/daily/Daily_2026-12-21.pdf"
+  },
+  {
    "date": "2026-12-18",
    "file": "reports/daily/Daily_2026-12-18.pdf"
   },
@@ -130,6 +134,11 @@
   }
  ],
  "weekly": [
+  {
+   "from": "2026-12-15",
+   "to": "2026-12-21",
+   "file": "reports/weekly/Weekly_2026-12-15_2026-12-21.pdf"
+  },
   {
    "from": "2026-12-08",
    "to": "2026-12-14",
