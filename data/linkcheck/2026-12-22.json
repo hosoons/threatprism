@@ -1,0 +1,325 @@
+{
+ "date": "2026-12-22",
+ "checkedAt": "2026-12-22T00:35:57+00:00",
+ "summary": {
+  "checked": 31,
+  "flagged": 1,
+  "blocked": 0,
+  "dead": 1,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://www.telecompaper.com/news/tourena-infrastructure-formed-from-merger-of-telenet-vodafoneziggo-towers--1592567",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "Tourena Infrastructure formed from merger of Telenet, VodafoneZiggo towers - Telecompaper",
+   "flags": [],
+   "ms": 1127,
+   "id": "inc-2026-1222-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.t-mobile.com/news/business/att-t-mobile-and-verizon-jv-selects-ast-spacemobile",
+   "status": 200,
+   "finalHost": "www.t-mobile.com",
+   "title": "AT&amp;T, T‑Mobile, and Verizon Joint Venture Selects AST SpaceMobile as First Strategic Direct-to-D",
+   "flags": [],
+   "ms": 678,
+   "id": "inc-2026-1222-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://satellitetoday.com/connectivity/2026/12/21/telco-jv-signs-first-satellite-d2d-partnership-with-ast-spacemoble",
+   "status": 200,
+   "finalHost": "www.satellitetoday.com",
+   "title": "Telco JV Signs First Satellite D2D Partnership With AST SpaceMoble - Via Satellite",
+   "flags": [],
+   "ms": 310,
+   "id": "inc-2026-1222-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.sdxcentral.com/news/att-verizon-and-t-mobile-us-tap-ast-spacemobile-as-first-satellite-jv-partner/",
+   "status": 200,
+   "finalHost": "www.sdxcentral.com",
+   "title": "AT&amp;T, Verizon, and T-Mobile US tap AST SpaceMobile as first satellite JV partner - SDxCentral",
+   "flags": [],
+   "ms": 184,
+   "id": "inc-2026-1222-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.lightreading.com/security/at-t-to-plow-75m-into-cybersecurity-following-2024-data-breach",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "AT&T to plow $75M into cybersecurity following 2024 data breach",
+   "flags": [],
+   "ms": 119,
+   "id": "inc-2026-1222-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.sdxcentral.com/news/att-slapped-by-fcc-for-largest-known-customer-data-security-attack/",
+   "status": 200,
+   "finalHost": "www.sdxcentral.com",
+   "title": "AT&amp;T slapped by FCC for ‘largest known’ customer data security attack - SDxCentral",
+   "flags": [],
+   "ms": 237,
+   "id": "inc-2026-1222-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://telecomlead.com/telecom-services/att-cybersecurity-investment-75-million-fcc-data-breach-settlement-129190",
+   "status": 200,
+   "finalHost": "telecomlead.com",
+   "title": "AT&amp;T to Invest $75 mn in Cybersecurity After 2024 Data Breach, Pay $15 mn in FCC Settlement - Te",
+   "flags": [],
+   "ms": 124,
+   "id": "inc-2026-1222-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://docs.fcc.gov/public/attachments/DA-24-892A1.pdf",
+   "status": 200,
+   "finalHost": "docs.fcc.gov",
+   "title": "",
+   "flags": [],
+   "ms": 686,
+   "id": "inc-2026-1222-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097299",
+   "status": 200,
+   "finalHost": "www.shinailbo.co.kr",
+   "title": "[2026결산-②통신] SKT·KT·LGU+, AI매출 27% UP…보안투자 22%↑ < 방송·통신 < ICT < 산업 < 기사본문 - 신아일보",
+   "flags": [],
+   "ms": 1292,
+   "id": "inc-2026-1222-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.ddaily.co.kr/page/view/2026070115080188317",
+   "status": 200,
+   "finalHost": "www.ddaily.co.kr",
+   "title": "통신3사 정보보호 투자 3676억원&hellip;SKT 투자&middot;인력 `최다` - 디지털데일리",
+   "flags": [],
+   "ms": 4148,
+   "id": "inc-2026-1222-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://biz.sbs.co.kr/amp/article/20000319854",
+   "status": 200,
+   "finalHost": "biz.sbs.co.kr",
+   "title": "지난해 이통3사 정보보호 투자 3천675억…22%↑",
+   "flags": [],
+   "ms": 668,
+   "id": "inc-2026-1222-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "flags": [],
+   "ms": 1730,
+   "id": "inc-2026-1222-007",
+   "domainAgeDays": 8365
+  },
+  {
+   "url": "https://automaton-media.com/en/news/konami-reports-security-breach-at-japan-online-store-with-2-24-million-accounts-potentially-affected-alongside-digital-game-codes",
+   "status": 200,
+   "finalHost": "automaton-media.com",
+   "title": "Konami reports security breach at Japan online store, with 2.24 million accounts potentially affecte",
+   "flags": [],
+   "ms": 300,
+   "id": "inc-2026-1222-007",
+   "domainAgeDays": 2967
+  },
+  {
+   "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Konami Data Breach May Affect 2.2 Million Records - SecurityWeek",
+   "flags": [],
+   "ms": 132,
+   "id": "inc-2026-1222-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "flags": [],
+   "ms": 939,
+   "id": "inc-2026-1222-006",
+   "domainAgeDays": 8365
+  },
+  {
+   "url": "https://therecord.media/quest-cyberattack-data-sec",
+   "status": 200,
+   "finalHost": "therecord.media",
+   "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people | The Record ",
+   "flags": [],
+   "ms": 245,
+   "id": "inc-2026-1222-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/quest-diagnostics-reports-cyber-breach-affecting-certain-patient-records/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Quest Diagnostics Data Breach Exposed &#039;Certain Patient Records&#039; - SecurityWeek",
+   "flags": [],
+   "ms": 353,
+   "id": "inc-2026-1222-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+   "flags": [],
+   "ms": 138,
+   "id": "inc-2026-1222-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-and-darkswordbroker-targets-ios",
+   "status": 404,
+   "finalHost": "www.eset.com",
+   "title": "",
+   "flags": [
+    "http-404"
+   ],
+   "ms": 3006,
+   "id": "inc-2026-1222-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "flags": [],
+   "ms": 1151,
+   "id": "inc-2026-1222-005",
+   "domainAgeDays": 8365
+  },
+  {
+   "url": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
+   "status": 200,
+   "finalHost": "therecord.media",
+   "title": "Scammers deploy new Android and iOS malware to target victims’ crypto savings | The Record from Reco",
+   "flags": [],
+   "ms": 174,
+   "id": "inc-2026-1222-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp=&bbsId=B0000133&amp=&searchWrd=&amp=&menuNo=205020&amp=&pageIndex=1&amp=&categoryCode=&amp=&nttId=73339",
+   "status": 200,
+   "finalHost": "www.boho.or.kr",
+   "title": "보안공지 > 알림마당 : KISA 보호나라&KrCERT/CC",
+   "flags": [],
+   "ms": 1181,
+   "id": "inc-2026-1222-004",
+   "domainAgeDays": 8686
+  },
+  {
+   "url": "https://rescana.com/post/onlyoffice-workspace-cve-2026-142119-flaw-exploited-to-run-commands-without-login-update-now",
+   "status": 200,
+   "finalHost": "www.rescana.com",
+   "title": "ONLYOFFICE Workspace Flaw Exploited to Run Commands Without a Login: Update Now | Rescana",
+   "flags": [],
+   "ms": 668,
+   "id": "inc-2026-1222-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/",
+   "status": 200,
+   "finalHost": "www.it-connect.fr",
+   "title": "ONLYOFFICE Workspace : une faille critique déjà exploitée (CVE-2026-142119)",
+   "flags": [],
+   "ms": 279,
+   "id": "inc-2026-1222-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://news.mtn.co.kr/article/2026122118533632423",
+   "status": 200,
+   "finalHost": "news.mtn.co.kr",
+   "title": "[단독] &#x27;국가대표 AI&#x27;도 뚫렸다…업스테이지, 고객 개인정보 유출 | MTN 머니투데이방송",
+   "flags": [],
+   "ms": 953,
+   "id": "inc-2026-1222-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://zdnet.co.kr/view/?no=20261221204251",
+   "status": 200,
+   "finalHost": "zdnet.co.kr",
+   "title": "업스테이지도 해킹 피해…고객 결제 내역·카드번호 일부 유출 - ZDNet korea",
+   "flags": [],
+   "ms": 1895,
+   "id": "inc-2026-1222-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+   "status": 200,
+   "finalHost": "securityaffairs.com",
+   "title": "U.S. CISA adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog",
+   "flags": [],
+   "ms": 516,
+   "id": "inc-2026-1222-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/434222d",
+   "status": 200,
+   "finalHost": "content.govdelivery.com",
+   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "flags": [],
+   "ms": 470,
+   "id": "inc-2026-1222-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack - SecurityWeek",
+   "flags": [],
+   "ms": 145,
+   "id": "inc-2026-1222-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "status": 200,
+   "finalHost": "www.cisa.gov",
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog | CISA",
+   "flags": [],
+   "ms": 52,
+   "id": "inc-2026-1222-001",
+   "domainAgeDays": 2937
+  },
+  {
+   "url": "https://cipherssecurity.com/fortiweb-cve-2026-142383/",
+   "status": 200,
+   "finalHost": "cipherssecurity.com",
+   "title": "FortiWeb CVE-2026-142383: Exploited Auth Bypass, Patch",
+   "flags": [],
+   "ms": 143,
+   "id": "inc-2026-1222-001",
+   "domainAgeDays": 2127
+  }
+ ]
+}
