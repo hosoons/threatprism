@@ -1,0 +1,544 @@
+[
+ {
+  "id": "inc-2026-1223-014",
+  "title": "폴란드 아텐데, 사이버보안사 Cryptomage 지분 100% 확보",
+  "category": "MKT",
+  "severity": "info",
+  "country": "PL",
+  "countryName": "폴란드",
+  "region": "Europe",
+  "lat": 52.23,
+  "lng": 21.01,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/atende-takes-full-control-of-cryptomage--1592680",
+  "date": "2026-12-22",
+  "summary": "폴란드 IT기업 아텐데가 사이버보안 업체 Cryptomage 지분을 56%에서 100%로 늘려 완전 자회사로 편입했다.",
+  "tags": [
+   "m-and-a",
+   "cybersecurity",
+   "poland"
+  ],
+  "score": 16,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1223-013",
+  "title": "브라질 Oi, 콜센터 자회사 Tahto 법원 매각 절차 개시",
+  "category": "MKT",
+  "severity": "low",
+  "country": "BR",
+  "countryName": "브라질",
+  "region": "South America",
+  "lat": -22.91,
+  "lng": -43.17,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/oi-launches-judicial-sale-process-for-tahto--1592636",
+  "date": "2026-12-22",
+  "summary": "브라질 통신사 Oi가 파산 절차의 일환으로 콜센터 부문 Tahto의 밀봉입찰 매각을 시작했다. 인수의향서 마감은 2027년 1월 15일이다.",
+  "tags": [
+   "telecom",
+   "m-and-a",
+   "bankruptcy",
+   "brazil"
+  ],
+  "score": 21,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1223-012",
+  "title": "ALE CTO, 미국 기술로는 유럽 디지털 주권 불가…CLOUD Act 쟁점",
+  "category": "TCH",
+  "severity": "low",
+  "country": "FR",
+  "countryName": "프랑스",
+  "region": "Europe",
+  "lat": 48.86,
+  "lng": 2.35,
+  "source": "Light Reading",
+  "sourceUrl": "https://www.lightreading.com/regulatory-politics/us-tech-won-t-give-europe-sovereignty-ale-cto",
+  "date": "2026-12-21",
+  "summary": "알카텔루슨트 엔터프라이즈 CTO는 데이터가 유럽에 있어도 미국 CLOUD Act 적용 대상 하이퍼스케일러는 진정한 주권을 줄 수 없다고 주장했다. GPU 의존과 국가별로 분절된 보안 인증 규칙도 위험으로 지적했다.",
+  "tags": [
+   "sovereignty",
+   "cloud",
+   "europe",
+   "regulation"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1223-011",
+  "title": "FCC, 버라이즌 구리망 유선전화 폐지 신청 자동승인 보류",
+  "category": "REG",
+  "severity": "low",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.04,
+  "source": "PhoneArena",
+  "sourceUrl": "https://phonearena.com/news/fcc-stops-verizon-from-ending-pots-in-nine-states_id185683",
+  "date": "2026-12-19",
+  "summary": "FCC가 12월 18일 명령으로 캘리포니아·뉴욕 등 9개 주와 워싱턴DC에서 12월 20일 자동 승인될 예정이던 버라이즌 구리망 레거시 음성서비스 폐지 신청을 자동승인 대상에서 제외했다. 추가 검토 시간이 필요하다는 이유이며 본안 판단은 아니다. 버라이즌은 2년 가격 고정과 고정무선 대체 서비스를 제시했다.",
+  "tags": [
+   "telecom",
+   "copper-retirement",
+   "fcc",
+   "regulation"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.cpuc.ca.gov/verizonfccapplication",
+   "https://benton.org/node/361018"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "E"
+ },
+ {
+  "id": "inc-2026-1223-010",
+  "title": "USPS 사이버 공격 확인, 'The Cabal'이 데이터 탈취 주장",
+  "category": "INC",
+  "severity": "low",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.88,
+  "lng": -77.02,
+  "source": "The Record",
+  "sourceUrl": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+  "date": "2026-12-22",
+  "summary": "미국 우정청(USPS)은 신규 갈취 조직 The Cabal이 12월 19일 유출 사이트에 자료 탈취를 주장한 뒤 사고를 인지해 봉쇄·복구했다고 밝혔다. 조직은 소량 샘플을 공개했고 USPS는 광범위한 공격 징후가 없으며 시스템은 정상이라고 했다. 탈취 여부와 시기는 확인되지 않았다.",
+  "tags": [
+   "data-breach",
+   "extortion",
+   "government",
+   "postal"
+  ],
+  "score": 31,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1223-009",
+  "title": "AT&T, 2024년 대규모 유출 2건으로 43개 주 검찰과 5,900만 달러 합의",
+  "category": "REG",
+  "severity": "medium",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.04,
+  "source": "California Attorney General",
+  "sourceUrl": "https://oag.ca.gov/node/634606",
+  "date": "2026-12-17",
+  "summary": "AT&T가 7,000만 명 이상 고객정보(SSN 약 4,000만 건)와 약 1억 1,000만 명의 통화·문자 메타데이터가 유출된 두 건의 침해와 관련해 43개 주 검찰과 5,900만 달러에 합의했다. 두 번째 침해는 다중인증이 적용되지 않은 클라우드 계정이 피싱으로 탈취되며 발생했다. 합의에는 벤더 감사, 서드파티 플랫폼 데이터 암호화, 다중인증 의무화 등 보안 조치가 포함된다.",
+  "tags": [
+   "telecom",
+   "data-breach",
+   "regulatory-action",
+   "settlement"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 10,
+   "scale": 15,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.thestar.com.my/tech/tech-news/2026/12/18/att-pays-59-million-to-settle-state-lawsuits-over-data-breaches",
+   "https://www.phonearena.com/news/at-t-data-breach-settlement-will-pay-59-million-to-43-states_id185655"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1223-008",
+  "title": "12월 1~15일 대기업 침해사고 신고 68건, 전년의 9.7배",
+  "category": "INC",
+  "severity": "high",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "SBS Biz",
+  "sourceUrl": "https://biz.sbs.co.kr/amp/article/20000353919",
+  "date": "2026-12-20",
+  "summary": "KISA가 국회에 제출한 자료에 따르면 12월 1~15일 대기업 침해사고 신고는 68건으로 지난해 같은 기간(7건)의 9.7배였고, 63건(92.6%)이 시스템 해킹이었다. 피해 기업은 최소 31곳으로 추정되며 LG에너지솔루션은 생산시설 15곳 가동을 중단했다가 87시간 만에 재개했다.",
+  "tags": [
+   "ransomware",
+   "statistics",
+   "critical-infrastructure",
+   "korea"
+  ],
+  "score": 60,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 0,
+   "technical": 10,
+   "scale": 15,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.koreancenter.or.kr/news/articleView.html?idxno=1456736",
+   "https://koreaherald.com/article/10975058",
+   "https://zdnet.co.kr/view/?no=20261220121818",
+   "https://segye.com/newsView/20261221514801"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "E"
+ },
+ {
+  "id": "inc-2026-1223-007",
+  "title": "Node.js 26 JSON.parse() 메모리 손상 CVE-2026-143945(CVSS 9.8)",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.78,
+  "lng": -122.41,
+  "source": "JPCERT/CC",
+  "sourceUrl": "https://www.jpcert.or.jp/at/2026/at260041.html",
+  "date": "2026-12-18",
+  "summary": "Node.js에 포함된 V8의 JSON.parse()에서 use-after-free 취약점 CVE-2026-143945(CVSS 9.8)가 공개됐다. 조작된 중첩 JSON으로 서비스 중단을 일으킬 수 있고 특정 조건에서 임의 코드 실행이 입증됐으며, 영향 범위는 26.15.1 이전 26.x다. 악용 사례는 확인되지 않았고 JPCERT/CC는 12월 18일 26.15.1 이상 업데이트와 프로세스 재시작을 권고했다.",
+  "tags": [
+   "nodejs",
+   "use-after-free",
+   "rce",
+   "patch"
+  ],
+  "score": 60,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 5,
+   "technical": 15,
+   "scale": 15,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.harness.io/blog/cve-2026-143945-nodejs-json-parse-rce",
+   "https://www.aikido.dev/blog/nodejs-json-parse-rce-cve-2026-143945"
+  ],
+  "cves": [
+   "CVE-2026-143945"
+  ],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1223-006",
+  "title": "Ivanti, AI 활용 공격에 ITSM 클라우드 전면 중단",
+  "category": "INC",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 40.71,
+  "lng": -74.0,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+  "date": "2026-12-22",
+  "summary": "Ivanti가 12월 17일 시작된 자동화·AI 활용 공격에 대응해 ITSM 클라우드 환경을 중단했다. 공격자는 고객이 저장한 자격증명을 탈취해 최소 1개 고객 환경에 침투했으며, Microsoft는 Storm-3429로 추적하고 제로데이는 쓰이지 않았다고 Ivanti는 밝혔다.",
+  "tags": [
+   "ivanti",
+   "supply-chain",
+   "ai-attack",
+   "credential-theft"
+  ],
+  "score": 61,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 8
+  },
+  "crossCheckUrls": [
+   "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+   "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1223-005",
+  "title": "Guitar Center, 블랙프라이데이 침해로 437만 명 카드정보 유출",
+  "category": "INC",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 34.15,
+  "lng": -118.82,
+  "source": "The Record",
+  "sourceUrl": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+  "date": "2026-12-22",
+  "summary": "Guitar Center가 11월 27일 전자상거래 시스템 침해로 4,372,397명의 카드번호·주소·연락처가 유출됐다고 밝혔다. 레거시 클라우드 앱의 API 키와 서버 취약점이 악용됐고 다수 카드는 이미 만료 상태였다.",
+  "tags": [
+   "data-breach",
+   "payment-card",
+   "retail"
+  ],
+  "score": 63,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 15,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+   "https://www.mass.gov/doc/2026-2261-guitar-center-inc/download"
+  ],
+  "cves": [],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1223-004",
+  "title": "Apple, 표적 공격에 악용된 iOS 제로데이 CVE-2026-145459 패치",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.33,
+  "lng": -122.03,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+  "date": "2026-12-22",
+  "summary": "Apple이 iOS/iPadOS 27.3.1로 MobileBackup 구성요소의 임의 코드 실행 결함을 패치했으며 극히 정교한 표적 공격에 악용됐을 수 있다고 밝혔다. 악성 SQLite DB 처리 시 발생하며 Maddie Stone과 Citizen Lab이 발견했다.",
+  "tags": [
+   "zero-day",
+   "ios",
+   "spyware",
+   "mobile"
+  ],
+  "score": 63,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://tech.yahoo.com/cybersecurity/articles/apple-warns-iphone-users-security-183159299.html"
+  ],
+  "cves": [
+   "CVE-2026-145459"
+  ],
+  "trust": 80,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1223-003",
+  "title": "Movable Type 4건 취약점, 인증 없는 Perl 코드 실행·CVE-2026-144980 공격 관측",
+  "category": "VUL",
+  "severity": "high",
+  "country": "JP",
+  "countryName": "일본",
+  "region": "Asia",
+  "lat": 35.68,
+  "lng": 139.69,
+  "source": "JVN / JPCERT/CC",
+  "sourceUrl": "https://jvn.jp/jp/JVN87281170/index.html",
+  "date": "2026-12-22",
+  "summary": "Six Apart가 12월 22일 Movable Type의 취약점 4건을 수정했고 JPCERT/CC가 같은 날 주의를 환기했다. CVE-2026-139968(CVSS 4.0 9.3)은 인증 없이 임의 Perl 코드를 실행할 수 있으며, CVE-2026-144980은 이미 공격이 관측됐다. 9.3.3·9.0.13·8.8.9로 업데이트하거나 Data API를 끄는 완화가 필요하다.",
+  "tags": [
+   "movable-type",
+   "cms",
+   "rce",
+   "patch"
+  ],
+  "score": 66,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 8
+  },
+  "crossCheckUrls": [
+   "https://forest.watch.impress.co.jp/docs/news/2166885.html",
+   "https://www.jpcert.or.jp/"
+  ],
+  "cves": [
+   "CVE-2026-139968",
+   "CVE-2026-144980",
+   "CVE-2026-150519",
+   "CVE-2026-154040"
+  ],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourceGrade": "A",
+  "cveUnverified": [
+   "CVE-2026-139968",
+   "CVE-2026-144980",
+   "CVE-2026-150519",
+   "CVE-2026-154040"
+  ]
+ },
+ {
+  "id": "inc-2026-1223-002",
+  "title": "KISA, 악용 확인된 F5 BIG-IP CVE-2026-41225 업데이트 권고",
+  "category": "VUL",
+  "severity": "critical",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "ZDNet Korea",
+  "sourceUrl": "https://zdnet.co.kr/view/?no=20261222132428",
+  "date": "2026-12-22",
+  "summary": "KISA는 12월 21일 F5 BIG-IP iControl REST의 권한 API 오용 취약점(CVE-2026-41225)에 대해 17.1.3.2, 17.5.1.6, 21.0.0.2 이상으로 업데이트하라고 권고했다. 이 취약점은 CISA KEV에 12월 16일(미국 시간) 등재돼 실제 공격 악용이 확인됐다. 16.1 계열은 해결 버전이 없어 상위 버전 업그레이드가 필요하다.",
+  "tags": [
+   "kev",
+   "f5",
+   "big-ip",
+   "kisa",
+   "zero-day"
+  ],
+  "score": 78,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://zdnet.co.kr/view/?no=20261222132428"
+  ],
+  "cves": [
+   "CVE-2026-41225"
+  ],
+  "trust": 80,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourcePending": true,
+  "sourceGrade": "D",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1223-001",
+  "title": "Cisco ASA·FTD VPN 웹서버 CVE-2026-131524(CVSS 10.0) 악용, 우회책 없음",
+  "category": "VUL",
+  "severity": "critical",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.41,
+  "lng": -121.95,
+  "source": "Cisco PSIRT",
+  "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+  "date": "2026-12-16",
+  "summary": "Cisco가 12월 16일 Secure Firewall ASA·FTD VPN 웹서버의 힙 버퍼 오버플로 CVE-2026-131524(CVSS 10.0)를 공개했다. 인증 없이 root 권한 코드 실행이 가능하고 Cisco PSIRT는 11월부터 실제 악용을 인지했으며 우회책은 없다. CISA KEV에 등재됐고 JPCERT/CC도 12월 17일 주의를 환기했다.",
+  "tags": [
+   "cisco",
+   "firewall",
+   "vpn",
+   "zero-day",
+   "kev"
+  ],
+  "score": 90,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 15,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd/",
+   "https://www.fortiguard.com/threat-signal-report/6717/cisco-asa-and-ftd-vpn-web-server-remote-code-execution",
+   "https://it-trend.jp/news/01-401"
+  ],
+  "cves": [
+   "CVE-2026-131524"
+  ],
+  "trust": 120,
+  "sourceTier": "T1",
+  "kev": true,
+  "sourceGrade": "B",
+  "cveVerified": true
+ }
+]
