@@ -1,0 +1,347 @@
+{
+ "date": "2026-12-23",
+ "checkedAt": "2026-12-23T00:36:27+00:00",
+ "summary": {
+  "checked": 33,
+  "flagged": 2,
+  "blocked": 2,
+  "dead": 0,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://www.telecompaper.com/news/atende-takes-full-control-of-cryptomage--1592680",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "Atende takes full control of Cryptomage - Telecompaper",
+   "flags": [],
+   "ms": 531,
+   "id": "inc-2026-1223-014",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecompaper.com/news/oi-launches-judicial-sale-process-for-tahto--1592636",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "Oi launches judicial sale process for Tahto - Telecompaper",
+   "flags": [],
+   "ms": 559,
+   "id": "inc-2026-1223-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.lightreading.com/regulatory-politics/us-tech-won-t-give-europe-sovereignty-ale-cto",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "US tech won't give Europe sovereignty – ALE CTO",
+   "flags": [],
+   "ms": 141,
+   "id": "inc-2026-1223-012",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://phonearena.com/news/fcc-stops-verizon-from-ending-pots-in-nine-states_id185683",
+   "status": 403,
+   "finalHost": "phonearena.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1677,
+   "id": "inc-2026-1223-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.cpuc.ca.gov/verizonfccapplication",
+   "status": 200,
+   "finalHost": "www.cpuc.ca.gov",
+   "title": "Information on Verizon Federal Applications to Discontinue Landline Voice Service",
+   "flags": [],
+   "ms": 500,
+   "id": "inc-2026-1223-011",
+   "domainAgeDays": 10673
+  },
+  {
+   "url": "https://benton.org/node/361018",
+   "status": 200,
+   "finalHost": "www.benton.org",
+   "title": "",
+   "flags": [],
+   "ms": 1234,
+   "id": "inc-2026-1223-011",
+   "domainAgeDays": 11971
+  },
+  {
+   "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+   "status": 200,
+   "finalHost": "therecord.media",
+   "title": "USPS says it contained cyberattack after finding suspicious activity on servers | The Record from Re",
+   "flags": [],
+   "ms": 286,
+   "id": "inc-2026-1223-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "USPS confirms cyberattack after &#039;The Cabal&#039; claims data theft",
+   "flags": [],
+   "ms": 366,
+   "id": "inc-2026-1223-010",
+   "domainAgeDays": 8366
+  },
+  {
+   "url": "https://oag.ca.gov/node/634606",
+   "status": 200,
+   "finalHost": "oag.ca.gov",
+   "title": "Attorney General Bonta Secures $59 Million in Settlement from AT&T Over Data Breaches Involving Cust",
+   "flags": [],
+   "ms": 746,
+   "id": "inc-2026-1223-009",
+   "domainAgeDays": 10673
+  },
+  {
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/18/att-pays-59-million-to-settle-state-lawsuits-over-data-breaches",
+   "status": 200,
+   "finalHost": "www.thestar.com.my",
+   "title": "AT&T pays $59 million to settle state lawsuits over data breaches | The Star",
+   "flags": [],
+   "ms": 1110,
+   "id": "inc-2026-1223-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.phonearena.com/news/at-t-data-breach-settlement-will-pay-59-million-to-43-states_id185655",
+   "status": 403,
+   "finalHost": "www.phonearena.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1630,
+   "id": "inc-2026-1223-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://biz.sbs.co.kr/amp/article/20000353919",
+   "status": 200,
+   "finalHost": "biz.sbs.co.kr",
+   "title": "대기업도 해킹에 뚫렸다…보름간 68건, 1년 새 10배 급증",
+   "flags": [],
+   "ms": 891,
+   "id": "inc-2026-1223-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1456736",
+   "status": 200,
+   "finalHost": "www.koreancenter.or.kr",
+   "title": "연합뉴스 한민족센터",
+   "flags": [],
+   "ms": 2239,
+   "id": "inc-2026-1223-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://koreaherald.com/article/10975058",
+   "status": 200,
+   "finalHost": "www.koreaherald.com",
+   "title": "Cyberattacks on large Korean firms surge nearly 10-fold in Dec. - The Korea Herald",
+   "flags": [],
+   "ms": 2435,
+   "id": "inc-2026-1223-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://zdnet.co.kr/view/?no=20261220121818",
+   "status": 200,
+   "finalHost": "zdnet.co.kr",
+   "title": "황정아 의원 &#34;화이트해커 취약점 점검시 접근권한 인정 추진&#34; - ZDNet korea",
+   "flags": [],
+   "ms": 2061,
+   "id": "inc-2026-1223-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://segye.com/newsView/20261221514801",
+   "status": 200,
+   "finalHost": "www.segye.com",
+   "title": "AI가 흔든 보안체계… 양자암호망도 무력화되나 [심층기획-산업계 덮친 AI 해킹 공포] | 세계일보",
+   "flags": [],
+   "ms": 1684,
+   "id": "inc-2026-1223-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.jpcert.or.jp/at/2026/at260041.html",
+   "status": 200,
+   "finalHost": "www.jpcert.or.jp",
+   "title": "Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起",
+   "flags": [],
+   "ms": 739,
+   "id": "inc-2026-1223-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.harness.io/blog/cve-2026-143945-nodejs-json-parse-rce",
+   "status": 200,
+   "finalHost": "www.harness.io",
+   "title": "CVE-2026-143945: Node.js JSON.parse() RCE Vulnerability",
+   "flags": [],
+   "ms": 363,
+   "id": "inc-2026-1223-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.aikido.dev/blog/nodejs-json-parse-rce-cve-2026-143945",
+   "status": 200,
+   "finalHost": "www.aikido.dev",
+   "title": "Critical Node.js JSON.parse() RCE, affected versions and how to fix it (CVE-2026-143945)",
+   "flags": [],
+   "ms": 135,
+   "id": "inc-2026-1223-007",
+   "domainAgeDays": 1687
+  },
+  {
+   "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack - SecurityWeek",
+   "flags": [],
+   "ms": 206,
+   "id": "inc-2026-1223-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "flags": [],
+   "ms": 88,
+   "id": "inc-2026-1223-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+   "status": 200,
+   "finalHost": "therecord.media",
+   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach | The Record ",
+   "flags": [],
+   "ms": 138,
+   "id": "inc-2026-1223-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.mass.gov/doc/2026-2261-guitar-center-inc/download",
+   "status": 200,
+   "finalHost": "www.mass.gov",
+   "title": "",
+   "flags": [],
+   "ms": 153,
+   "id": "inc-2026-1223-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack - SecurityWeek",
+   "flags": [],
+   "ms": 116,
+   "id": "inc-2026-1223-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://tech.yahoo.com/cybersecurity/articles/apple-warns-iphone-users-security-183159299.html",
+   "status": 200,
+   "finalHost": "tech.yahoo.com",
+   "title": "Apple warns iPhone users of security flaw linked to ‘extremely sophisticated attack’",
+   "flags": [],
+   "ms": 179,
+   "id": "inc-2026-1223-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://jvn.jp/jp/JVN87281170/index.html",
+   "status": 200,
+   "finalHost": "jvn.jp",
+   "title": "JVN#87281170: Movable Typeにおける複数の脆弱性",
+   "flags": [],
+   "ms": 445,
+   "id": "inc-2026-1223-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://forest.watch.impress.co.jp/docs/news/2166885.html",
+   "status": 200,
+   "finalHost": "forest.watch.impress.co.jp",
+   "title": "「Movable Type」に“緊急”を含む4件の脆弱性、一部はすでに攻撃を観測 - 窓の杜",
+   "flags": [],
+   "ms": 835,
+   "id": "inc-2026-1223-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.jpcert.or.jp/",
+   "status": 200,
+   "finalHost": "www.jpcert.or.jp",
+   "title": "JPCERT コーディネーションセンター",
+   "flags": [],
+   "ms": 311,
+   "id": "inc-2026-1223-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://zdnet.co.kr/view/?no=20261222132428",
+   "status": 200,
+   "finalHost": "zdnet.co.kr",
+   "title": "KISA, F5 BIG-IP 취약점 업데이트 권고 - ZDNet korea",
+   "flags": [],
+   "ms": 2018,
+   "id": "inc-2026-1223-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+   "status": 200,
+   "finalHost": "sec.cloudapps.cisco.com",
+   "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN We",
+   "flags": [],
+   "ms": 287,
+   "id": "inc-2026-1223-001",
+   "domainAgeDays": 14467
+  },
+  {
+   "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd/",
+   "status": 200,
+   "finalHost": "www.rapid7.com",
+   "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
+   "flags": [],
+   "ms": 333,
+   "id": "inc-2026-1223-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.fortiguard.com/threat-signal-report/6717/cisco-asa-and-ftd-vpn-web-server-remote-code-execution",
+   "status": 200,
+   "finalHost": "www.fortiguard.com",
+   "title": "Threat Signal Report | FortiGuard Labs",
+   "flags": [],
+   "ms": 1206,
+   "id": "inc-2026-1223-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://it-trend.jp/news/01-401",
+   "status": 200,
+   "finalHost": "it-trend.jp",
+   "title": "CiscoのASA・FTDにVPN経由でコードを実行される脆弱性——CVSS 10.0、11月に悪用を確認、JPCERT/CCが注意喚起 | ITトレンド",
+   "flags": [],
+   "ms": 530,
+   "id": "inc-2026-1223-001",
+   "domainAgeDays": null
+  }
+ ]
+}
