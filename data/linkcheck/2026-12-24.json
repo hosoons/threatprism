@@ -1,0 +1,529 @@
+{
+ "date": "2026-12-24",
+ "checkedAt": "2026-12-24T00:35:59+00:00",
+ "summary": {
+  "checked": 51,
+  "flagged": 3,
+  "blocked": 3,
+  "dead": 0,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://whtc.com/2026/12/23/us-fcc-clears-sale-of-telecom-italias-subsea-unit/",
+   "status": 200,
+   "finalHost": "whtc.com",
+   "title": "US regulator approves TIM&#8217;s Sparkle sale to Italian state-led consortium | 92.7 FM WHTC | Holl",
+   "flags": [],
+   "ms": 445,
+   "id": "inc-2026-1224-016",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://docs.fcc.gov/public/attachments/DA-26-346A1.pdf",
+   "status": 200,
+   "finalHost": "docs.fcc.gov",
+   "title": "",
+   "flags": [],
+   "ms": 564,
+   "id": "inc-2026-1224-016",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.mlex.com/mlex/articles/2570729/tim-s-sparkle-sale-authorized-by-us-federal-communications-commission",
+   "status": 200,
+   "finalHost": "www.mlex.com",
+   "title": "",
+   "flags": [],
+   "ms": 531,
+   "id": "inc-2026-1224-016",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://news.bloomberglaw.com/mergers-and-acquisitions/us-clears-sale-of-telecom-italias-subsea-cable-unit-sparkle",
+   "status": 200,
+   "finalHost": "news.bloomberglaw.com",
+   "title": "US Clears Sale of Telecom Italia’s Subsea Cable Unit Sparkle",
+   "flags": [],
+   "ms": 1200,
+   "id": "inc-2026-1224-016",
+   "domainAgeDays": 9689
+  },
+  {
+   "url": "https://finance.yahoo.com/technology/articles/us-fcc-clears-sale-telecom-081935859.html",
+   "status": 200,
+   "finalHost": "finance.yahoo.com",
+   "title": "US FCC clears sale of Telecom Italia&#x27;s subsea unit",
+   "flags": [],
+   "ms": 552,
+   "id": "inc-2026-1224-016",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/gli-usa-sbloccano-il-dossier-sparkle-via-libera-alla-cessione_e5d72fde-586a-41e0-bf9b-a78abda4e871.html",
+   "status": 200,
+   "finalHost": "www.ansa.it",
+   "title": "Gli Usa sbloccano il dossier Sparkle, via libera alla cessione - Notizie - Ansa.it",
+   "flags": [],
+   "ms": 1393,
+   "id": "inc-2026-1224-016",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.lightreading.com/regulatory-politics/fcc-opens-early-payout-path-for-835m-in-dish-wireless-settlements",
+   "status": 200,
+   "finalHost": "www.lightreading.com",
+   "title": "FCC opens early payouts for $835M in Dish settlements",
+   "flags": [],
+   "ms": 148,
+   "id": "inc-2026-1224-015",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.fcc.gov/wireless-telecommunications",
+   "status": 403,
+   "finalHost": "www.fcc.gov",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1651,
+   "id": "inc-2026-1224-015",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://docs.fcc.gov/public/attachments/DA-26-797A1.pdf",
+   "status": 200,
+   "finalHost": "docs.fcc.gov",
+   "title": "",
+   "flags": [],
+   "ms": 566,
+   "id": "inc-2026-1224-015",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://insidetowers.com/fcc-clears-dish-wireless-to-pay-835m-in-settlements-by-year-end/",
+   "status": 200,
+   "finalHost": "insidetowers.com",
+   "title": "FCC Clears DISH Wireless to Pay $835M in Settlements by Year-End - Inside Towers",
+   "flags": [],
+   "ms": 394,
+   "id": "inc-2026-1224-015",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://wirelessestimator.com/articles/2026/fcc-clears-way-for-835-million-in-year-end-dish-payouts-as-crown-castle-waits-on-its-3-5-billion-claim/",
+   "status": 200,
+   "finalHost": "wirelessestimator.com",
+   "title": "FCC clears way for $835 million in year-end DISH payouts as Crown Castle waits on its $3.5 billion c",
+   "flags": [],
+   "ms": 1582,
+   "id": "inc-2026-1224-015",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming",
+   "status": 403,
+   "finalHost": "www.ericsson.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1654,
+   "id": "inc-2026-1224-014",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecomrevieweurope.com/articles/telecom-vendors/ericsson-and-telefonica-germany-demonstrate-quantum-safe-5g-roaming/",
+   "status": 200,
+   "finalHost": "www.telecomrevieweurope.com",
+   "title": "Ericsson and Telefónica Germany Demonstrate Quantum-Safe 5G Roaming - Telecom Review Europe",
+   "flags": [],
+   "ms": 728,
+   "id": "inc-2026-1224-014",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.health.qld.gov.au/newsroom/doh-media-releases/queensland-health-media-statement",
+   "status": 200,
+   "finalHost": "www.health.qld.gov.au",
+   "title": "Queensland Health media statement | Queensland Health",
+   "flags": [],
+   "ms": 608,
+   "id": "inc-2026-1224-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.intelligentcio.com/apac/2026/12/22/queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/",
+   "status": 200,
+   "finalHost": "www.intelligentcio.com",
+   "title": "Queensland Health confirms data breach affecting nearly 29,000 individuals &#8211; Intelligent CIO A",
+   "flags": [],
+   "ms": 529,
+   "id": "inc-2026-1224-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.ipcrime.com/2026/12/22/australia-queensland-health-maple-licensing-provider-data-incident-december-2026",
+   "status": 200,
+   "finalHost": "www.ipcrime.com",
+   "title": "Queensland Health reports breach affecting nearly 29,000",
+   "flags": [],
+   "ms": 1049,
+   "id": "inc-2026-1224-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.pdpc.gov.sg/media-events/statement-on-stronger-enforcement-against-organisations-for-non-compliance-with-the-pdpa",
+   "status": 202,
+   "finalHost": "www.pdpc.gov.sg",
+   "title": "",
+   "flags": [],
+   "ms": 284,
+   "id": "inc-2026-1224-012",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.asiaone.com/singapore/personal-data-protection-enforcement-pdpc",
+   "status": 200,
+   "finalHost": "www.asiaone.com",
+   "title": "PDPC to step up enforcement, take action against data protection breaches, Singapore News - AsiaOne",
+   "flags": [],
+   "ms": 426,
+   "id": "inc-2026-1224-012",
+   "domainAgeDays": 11352
+  },
+  {
+   "url": "https://opengovasia.com/singapore-pdpc-signals-stronger-enforcement-on-data-protection-failures/?c=us",
+   "status": 403,
+   "finalHost": "opengovasia.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1766,
+   "id": "inc-2026-1224-012",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.csa.gov.sg/news-events/press-releases/open-letter-from-the-commissioner-of-cybersecurity-to-leaders-of-organisations-in-singapore-on-the-cyber-threat/",
+   "status": 200,
+   "finalHost": "www.csa.gov.sg",
+   "title": "Open Letter from the Commissioner of Cybersecurity to Leaders of Organisations in Singapore on the C",
+   "flags": [],
+   "ms": 734,
+   "id": "inc-2026-1224-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.asiaone.com/singapore/singapore-cyber-threat-heightened-alert-cyber-defence",
+   "status": 200,
+   "finalHost": "www.asiaone.com",
+   "title": "CSA puts Singapore on heightened cyber alert, calls on firms to strengthen defences, Singapore News ",
+   "flags": [],
+   "ms": 542,
+   "id": "inc-2026-1224-011",
+   "domainAgeDays": 11352
+  },
+  {
+   "url": "https://mothership.sg/2026/12/cybersecurity-raise-level-heightened/",
+   "status": 200,
+   "finalHost": "mothership.sg",
+   "title": "S'pore's cyber threat alert level raised to heightened state after recent breaches - Mothership.SG -",
+   "flags": [],
+   "ms": 121,
+   "id": "inc-2026-1224-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.news1.kr/it-science/cc-newmedia/6396135",
+   "status": 200,
+   "finalHost": "www.news1.kr",
+   "title": "국내 정보보호산업 매출 첫 20조 돌파…수출은 7% 감소 - 뉴스1",
+   "flags": [],
+   "ms": 1631,
+   "id": "inc-2026-1224-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://zdnet.co.kr/view/?no=20261223194731",
+   "status": 200,
+   "finalHost": "zdnet.co.kr",
+   "title": "국내 정보보안 연간 총매출 7조7755억...기업수 872곳 - ZDNet korea",
+   "flags": [],
+   "ms": 1823,
+   "id": "inc-2026-1224-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.etoday.co.kr/news/view/2664504",
+   "status": 200,
+   "finalHost": "www.etoday.co.kr",
+   "title": "정보보호산업 매출 첫 20조 돌파…보안컨설팅 매출 40% 급증 - 이투데이",
+   "flags": [],
+   "ms": 874,
+   "id": "inc-2026-1224-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.ddaily.co.kr/page/view/2026122316145162103",
+   "status": 200,
+   "finalHost": "www.ddaily.co.kr",
+   "title": "韓 정보보호산업, 연매출 20조원 첫 돌파&hellip;정보보안 매출 7.8조원 - 디지털데일리",
+   "flags": [],
+   "ms": 1419,
+   "id": "inc-2026-1224-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.itdaily.kr/news/articleView.html?idxno=243900",
+   "status": 200,
+   "finalHost": "www.itdaily.kr",
+   "title": "정보보호산업 ‘20조 시대’ 열렸지만…웃지 못하는 업계 < 보안 < AI/ICT < 기사본문 - 아이티데일리",
+   "flags": [],
+   "ms": 1392,
+   "id": "inc-2026-1224-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.ddaily.co.kr/page/view/2026122318082503680",
+   "status": 200,
+   "finalHost": "www.ddaily.co.kr",
+   "title": "여권 사본으로 선불폰 개통&hellip;방미통위, 알뜰폰 8곳에 과징금 5.6억원 - 디지털데일리",
+   "flags": [],
+   "ms": 1491,
+   "id": "inc-2026-1224-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725097",
+   "status": 200,
+   "finalHost": "www.digitaltoday.co.kr",
+   "title": "본인확인 소홀에 명의도용 방치까지…알뜰폰 8개사 과징금 5억6600만원 - 디지털투데이 (DigitalToday)",
+   "flags": [],
+   "ms": 1566,
+   "id": "inc-2026-1224-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.news1.kr/it-science/cc-newmedia/6397068",
+   "status": 200,
+   "finalHost": "www.news1.kr",
+   "title": "외국인 여권 사본만 보고 선불폰 개통…알뜰폰 8개사 과징금 5.7억 - 뉴스1",
+   "flags": [],
+   "ms": 564,
+   "id": "inc-2026-1224-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecompaper.com/news/kt-and-lg-uplus-sign-ai-infrastructure-agreements-with-pickle--1592743",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "KT and LG Uplus sign AI infrastructure agreements with Pickle - Telecompaper",
+   "flags": [],
+   "ms": 1036,
+   "id": "inc-2026-1224-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://en.sedaily.com/business/2026/12/22/telecom-carriers-join-hands-with-rival-ai-agent-pickle",
+   "status": 200,
+   "finalHost": "en.sedaily.com",
+   "title": "Telecom Trio Courts Pickle, Seeking AI and Network Synergies - Seoul Economic Daily",
+   "flags": [],
+   "ms": 548,
+   "id": "inc-2026-1224-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261223000247",
+   "status": 200,
+   "finalHost": "www.newspim.com",
+   "title": "피클 막았던 KT·LG유플러스, AI 경쟁자도 고객으로 동맹 전환",
+   "flags": [],
+   "ms": 1334,
+   "id": "inc-2026-1224-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://news.sktelecom.com/234130",
+   "status": 200,
+   "finalHost": "news.sktelecom.com",
+   "title": "SKT-싱텔, 6G 공동 백서 발간 미래 통신 기술 협력 강화 &#8211; SK텔레콤 뉴스룸",
+   "flags": [],
+   "ms": 1070,
+   "id": "inc-2026-1224-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261223000192",
+   "status": 200,
+   "finalHost": "www.newspim.com",
+   "title": "SKT, 싱가포르 싱텔과 6G 협력 3년 연장…자율 통신망 공동 실증",
+   "flags": [],
+   "ms": 1296,
+   "id": "inc-2026-1224-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.koreajoongangdaily.com/business/skt-singtel-extend-ai-network-partnership/13037059",
+   "status": 200,
+   "finalHost": "www.koreajoongangdaily.com",
+   "title": "SK Telecom and Singtel extend AI, 6G network partnership to 2029",
+   "flags": [],
+   "ms": 411,
+   "id": "inc-2026-1224-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "flags": [],
+   "ms": 591,
+   "id": "inc-2026-1224-006",
+   "domainAgeDays": 8367
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "flags": [],
+   "ms": 158,
+   "id": "inc-2026-1224-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.csoonline.com/article/4264889/w3cs-html-checker-checked-hackers-into-its-internal-network.html",
+   "status": 200,
+   "finalHost": "www.csoonline.com",
+   "title": "W3C’s HTML checker checked hackers into its internal network | CSO Online",
+   "flags": [],
+   "ms": 111,
+   "id": "inc-2026-1224-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "flags": [],
+   "ms": 1193,
+   "id": "inc-2026-1224-005",
+   "domainAgeDays": 8367
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "flags": [],
+   "ms": 65,
+   "id": "inc-2026-1224-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.graphic.com.gh/news/general-news/csa-warns-of-critical-microsoft-flaw-as-hackers-exploit-vulnerability.html",
+   "status": 200,
+   "finalHost": "www.graphic.com.gh",
+   "title": "CSA warns of critical Microsoft flaw as hackers exploit vulnerability - Graphic Online",
+   "flags": [],
+   "ms": 500,
+   "id": "inc-2026-1224-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html",
+   "status": 200,
+   "finalHost": "securityaffairs.com",
+   "title": "U.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog",
+   "flags": [],
+   "ms": 464,
+   "id": "inc-2026-1224-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210470",
+   "status": 200,
+   "finalHost": "www.dailysecu.com",
+   "title": "효성에프엠에스 해킹 여파…국가아동권리보장원 후원금 결제 시스템도 영향 여부 확인해야 < 긴급속보 < 이슈 < 기사본문 - 데일리시큐",
+   "flags": [],
+   "ms": 1309,
+   "id": "inc-2026-1224-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210284",
+   "status": 200,
+   "finalHost": "www.dailysecu.com",
+   "title": "효성에프엠에스 해킹 여파 확산…테이블오더 업체 메뉴잇 고객정보 유출 < 긴급속보 < 이슈 < 기사본문 - 데일리시큐",
+   "flags": [],
+   "ms": 1097,
+   "id": "inc-2026-1224-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=209967",
+   "status": 200,
+   "finalHost": "www.dailysecu.com",
+   "title": "[단독] 자동이체 서비스 효성에프엠에스 해킹…개인정보·계좌번호·신용카드 번호 일부 유출 < 긴급속보 < 이슈 < 기사본문 - 데일리시큐",
+   "flags": [],
+   "ms": 1291,
+   "id": "inc-2026-1224-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/en/view/135381/hyosung-fms-data-leak-exposes-customer-names-contact-details-and-partially-masked-card-numbers",
+   "status": 200,
+   "finalHost": "www.digitaltoday.co.kr",
+   "title": "Hyosung FMS data leak exposes customer names, contact details and partially masked card numbers",
+   "flags": [],
+   "ms": 1130,
+   "id": "inc-2026-1224-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://news.mtn.co.kr/article/2026122114231313023",
+   "status": 200,
+   "finalHost": "news.mtn.co.kr",
+   "title": "현대차증권도 해킹 사고 발생…고객 1만9225명 개인정보 유출 | MTN 머니투데이방송",
+   "flags": [],
+   "ms": 984,
+   "id": "inc-2026-1224-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://news.bizwatch.co.kr/article/market/2026/12/21/0021",
+   "status": 200,
+   "finalHost": "news.bizwatch.co.kr",
+   "title": "현대차증권도 해킹…1만9225명 개인정보 유출",
+   "flags": [],
+   "ms": 408,
+   "id": "inc-2026-1224-002",
+   "domainAgeDays": 5056
+  },
+  {
+   "url": "https://www.etnews.com/20261221000277",
+   "status": 200,
+   "finalHost": "www.etnews.com",
+   "title": "현대차증권도 해킹 피해…고객 1만9225명 정보 유출 - 전자신문",
+   "flags": [],
+   "ms": 847,
+   "id": "inc-2026-1224-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "flags": [],
+   "ms": 355,
+   "id": "inc-2026-1224-001",
+   "domainAgeDays": 8367
+  }
+ ]
+}
