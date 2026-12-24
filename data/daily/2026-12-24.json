@@ -1,0 +1,628 @@
+[
+ {
+  "id": "inc-2026-1224-016",
+  "title": "FCC, 텔레콤 이탈리아 해저케이블 자회사 스파클 매각 승인",
+  "category": "REG",
+  "severity": "low",
+  "country": "IT",
+  "countryName": "이탈리아",
+  "region": "Europe",
+  "lat": 41.9,
+  "lng": 12.5,
+  "source": "FCC (Reuters 보도)",
+  "sourceUrl": "https://whtc.com/2026/12/23/us-fcc-clears-sale-of-telecom-italias-subsea-unit/",
+  "date": "2026-12-23",
+  "summary": "FCC가 12월 22일 공고(TEL-02708)로 텔레콤 이탈리아의 스파클 지배권을 이탈리아 재무부·레텔릿 합작 Boost BidCo로 이전하는 건을 승인했다. 11월 25일자 합의서(LOA)에 따라 신규 채용 심사, 미국 내 법집행 연락 담당과 보안 책임자 지정 등 국가안보 조건이 붙었다. 매각 완료는 2027년 1분기 예상이다.",
+  "tags": [
+   "submarine-cable",
+   "m&a",
+   "fcc",
+   "telecom",
+   "national-security"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://docs.fcc.gov/public/attachments/DA-26-346A1.pdf",
+   "https://www.mlex.com/mlex/articles/2570729/tim-s-sparkle-sale-authorized-by-us-federal-communications-commission",
+   "https://news.bloomberglaw.com/mergers-and-acquisitions/us-clears-sale-of-telecom-italias-subsea-cable-unit-sparkle",
+   "https://finance.yahoo.com/technology/articles/us-fcc-clears-sale-telecom-081935859.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/23/gli-usa-sbloccano-il-dossier-sparkle-via-libera-alla-cessione_e5d72fde-586a-41e0-bf9b-a78abda4e871.html"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "E"
+ },
+ {
+  "id": "inc-2026-1224-015",
+  "title": "FCC, 디시 와이어리스 합의금 8.35억 달러 조기 지급 허용",
+  "category": "REG",
+  "severity": "low",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.04,
+  "source": "FCC (Light Reading 보도)",
+  "sourceUrl": "https://www.lightreading.com/regulatory-politics/fcc-opens-early-payout-path-for-835m-in-dish-wireless-settlements",
+  "date": "2026-12-18",
+  "summary": "FCC 무선통신국이 12월 18일 'EchoStar Fund Modification Order'로 24억 달러 규모 크레디터 신탁의 지급 규칙을 변경해, 907건 합의 채권자에게 약 8.35억 달러를 12월 31일까지 현금 지급하도록 허용했다. 10만 달러 초과 청구는 2027년 3월 일정을 유지하며 크라운 캐슬 등 미합의 채권자 청구는 남는다. 7월 30일 DA 26-797 명령의 후속 조치다.",
+  "tags": [
+   "fcc",
+   "spectrum",
+   "regulation",
+   "echostar",
+   "telecom"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.fcc.gov/wireless-telecommunications",
+   "https://docs.fcc.gov/public/attachments/DA-26-797A1.pdf",
+   "https://insidetowers.com/fcc-clears-dish-wireless-to-pay-835m-in-settlements-by-year-end/",
+   "https://wirelessestimator.com/articles/2026/fcc-clears-way-for-835-million-in-year-end-dish-payouts-as-crown-castle-waits-on-its-3-5-billion-claim/"
+  ],
+  "cves": [],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1224-014",
+  "title": "에릭슨·텔레포니카 독일, 양자내성 5G 로밍 PoC 성공",
+  "category": "TCH",
+  "severity": "low",
+  "country": "DE",
+  "countryName": "독일",
+  "region": "Europe",
+  "lat": 48.14,
+  "lng": 11.58,
+  "source": "Ericsson",
+  "sourceUrl": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming",
+  "date": "2026-12-21",
+  "summary": "에릭슨과 텔레포니카 독일이 11월 17일 실험실에서 5G 로밍 N32 인터페이스(SEPP)에 하이브리드 양자내성 TLS 키 교환을 적용해 기존 암호 시스템과의 상호운용성을 확인했다. '지금 수집·나중에 해독(HNDL)' 위협에 대비한 소프트웨어 방식으로, 단계적 상용화를 예고했다.",
+  "tags": [
+   "pqc",
+   "5g",
+   "roaming",
+   "telecom",
+   "quantum"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.telecomrevieweurope.com/articles/telecom-vendors/ericsson-and-telefonica-germany-demonstrate-quantum-safe-5g-roaming/"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "B"
+ },
+ {
+  "id": "inc-2026-1224-013",
+  "title": "호주 퀸즐랜드 보건부 MAPLE 플랫폼 침해, 개인 2만8,965명·사업자 6,841곳 정보 유출",
+  "category": "INC",
+  "severity": "low",
+  "country": "AU",
+  "countryName": "호주",
+  "region": "Oceania",
+  "lat": -27.47,
+  "lng": 153.03,
+  "source": "Queensland Health",
+  "sourceUrl": "https://www.health.qld.gov.au/newsroom/doh-media-releases/queensland-health-media-statement",
+  "date": "2026-12-22",
+  "summary": "퀸즐랜드 보건부는 인허가·규제 준수 업무를 위탁받은 제3자 플랫폼 MAPLE이 12월 7~10일 무단 접근을 받아 개인 28,965명과 사업자 6,841곳의 이름·생년월일·주소·연락처·면허 정보가 접근됐다고 12월 22일 밝혔다. 자체 네트워크와 환자·임상 기록은 침해되지 않았다고 설명했으며 초기 위협 평가는 낮음에서 상향 조정됐다.",
+  "tags": [
+   "data-breach",
+   "supply-chain",
+   "government",
+   "healthcare"
+  ],
+  "score": 31,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://www.intelligentcio.com/apac/2026/12/22/queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/",
+   "https://www.ipcrime.com/2026/12/22/australia-queensland-health-maple-licensing-provider-data-incident-december-2026"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1224-012",
+  "title": "싱가포르 PDPC, 개인정보 보호 의무 위반 기관 집행 강화 선언",
+  "category": "REG",
+  "severity": "low",
+  "country": "SG",
+  "countryName": "싱가포르",
+  "region": "Asia",
+  "lat": 1.29,
+  "lng": 103.85,
+  "source": "싱가포르 개인정보보호위원회(PDPC)",
+  "sourceUrl": "https://www.pdpc.gov.sg/media-events/statement-on-stronger-enforcement-against-organisations-for-non-compliance-with-the-pdpa",
+  "date": "2026-12-23",
+  "summary": "싱가포르 PDPC는 12월 23일 성명에서 CSA와 협력해 기관의 기본 보안 수준을 끌어올리고, 개인정보 보호 의무를 지키지 않는 기관에 대해 집행을 강화하겠다고 밝혔다. 보도에 따르면 적정 보호가 어려운 기관은 데이터베이스를 오프라인으로 전환하거나 보유 정보를 줄이도록 권고했다.",
+  "tags": [
+   "regulator",
+   "data-protection",
+   "enforcement",
+   "singapore"
+  ],
+  "score": 31,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 8
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.asiaone.com/singapore/personal-data-protection-enforcement-pdpc",
+   "https://opengovasia.com/singapore-pdpc-signals-stronger-enforcement-on-data-protection-failures/?c=us"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1224-011",
+  "title": "싱가포르 CSA, 국가 사이버 위협 경보 '고조' 상향…이사회·CEO에 즉각 대응 촉구",
+  "category": "REG",
+  "severity": "low",
+  "country": "SG",
+  "countryName": "싱가포르",
+  "region": "Asia",
+  "lat": 1.29,
+  "lng": 103.85,
+  "source": "싱가포르 사이버보안청(CSA)",
+  "sourceUrl": "https://www.csa.gov.sg/news-events/press-releases/open-letter-from-the-commissioner-of-cybersecurity-to-leaders-of-organisations-in-singapore-on-the-cyber-threat/",
+  "date": "2026-12-23",
+  "summary": "싱가포르 CSA는 12월 21일 국가 사이버 위협 경보 수준(NCTAL)을 '고조' 상태로 올렸다고 12월 23일 사이버보안 커미셔너 공개서한으로 밝혔다. 개인정보 유출을 포함한 사고가 최근 급증했다며 Lock Down·Find First·Fix Fast·Be Ready 4대 조치를 이사회와 CEO에게 요구했고, 핵심정보인프라(CII) 소유자와 협력을 강화한다고 했다.",
+  "tags": [
+   "regulator",
+   "critical-infrastructure",
+   "alert-level",
+   "singapore"
+  ],
+  "score": 31,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 8
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.asiaone.com/singapore/singapore-cyber-threat-heightened-alert-cyber-defence",
+   "https://mothership.sg/2026/12/cybersecurity-raise-level-heightened/"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1224-010",
+  "title": "국내 정보보호산업 매출 첫 20조 돌파, 수출은 7% 감소",
+  "category": "MKT",
+  "severity": "low",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "뉴스1",
+  "sourceUrl": "https://www.news1.kr/it-science/cc-newmedia/6396135",
+  "date": "2026-12-23",
+  "summary": "과기정통부와 한국정보보호산업협회는 12월 23일 2025년 정보보호산업 실태조사 결과를 발표했다. 전체 매출은 20조6655억원으로 전년 대비 11.1% 늘어 처음 20조원을 넘었고, 정보보안 7조7755억원·물리보안 12조8900억원이다. 수출은 1조7417억원으로 7.0% 줄었고, 보안컨설팅 매출은 39.8% 증가했다.",
+  "tags": [
+   "security-industry",
+   "market-statistics",
+   "msit",
+   "korea"
+  ],
+  "score": 33,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://zdnet.co.kr/view/?no=20261223194731",
+   "https://www.etoday.co.kr/news/view/2664504",
+   "https://www.ddaily.co.kr/page/view/2026122316145162103",
+   "https://www.itdaily.kr/news/articleView.html?idxno=243900"
+  ],
+  "cves": [],
+  "trust": 90,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1224-009",
+  "title": "알뜰폰 8개사, 외국인 선불폰 본인확인 위반 등 과징금 5억6600만원",
+  "category": "TEL",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "디지털데일리",
+  "sourceUrl": "https://www.ddaily.co.kr/page/view/2026122318082503680",
+  "date": "2026-12-23",
+  "summary": "방송미디어통신위원회는 12월 23일 전체회의에서 전기통신사업법을 위반한 알뜰폰 사업자 8곳에 총 5억6600만원의 과징금과 시정명령을 의결했다. 6개사는 2024년 오프라인 매장에서 외국인 선불폰을 개통하면서 여권 사본만으로 재확인 없이 처리했고, 조이텔은 유통점의 명의도용 대량 개통을 관리하지 않았으며, 더피엔엘은 동의 없는 부가서비스 일괄 가입과 기부요금제 미고지가 적발됐다.",
+  "tags": [
+   "telecom",
+   "mvno",
+   "regulation",
+   "identity-fraud"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725097",
+   "https://www.news1.kr/it-science/cc-newmedia/6397068"
+  ],
+  "cves": [],
+  "trust": 90,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1224-008",
+  "title": "KT·LG유플러스, AI 에이전트 피클과 AI 인프라 협력 MOU",
+  "category": "MKT",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/kt-and-lg-uplus-sign-ai-infrastructure-agreements-with-pickle--1592743",
+  "date": "2026-12-23",
+  "summary": "KT와 LG유플러스가 12월 22일 개인 AI 에이전트 스타트업 피클과 각각 AI 인프라·에이전트 서비스 협력을 위한 비구속 MOU를 체결했다. KT는 토큰 팩토리, LG유플러스는 소버린 클라우드·GPU를 연계하며, 피클 대리통화가 스팸으로 오인되는 문제로 010 번호 부여도 검토 중이다.",
+  "tags": [
+   "telecom",
+   "ai-agent",
+   "korea",
+   "partnership",
+   "mou"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://en.sedaily.com/business/2026/12/22/telecom-carriers-join-hands-with-rival-ai-agent-pickle",
+   "https://www.newspim.com/news/view/20261223000247"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1224-007",
+  "title": "SKT·싱텔, 6G 공동 백서 발간…보안 협력 2029년까지 연장",
+  "category": "TEL",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "SK텔레콤 뉴스룸",
+  "sourceUrl": "https://news.sktelecom.com/234130",
+  "date": "2026-12-23",
+  "summary": "SK텔레콤이 12월 23일 싱텔과 6G 공동 백서 'Recalibrating the Path to 6G'를 발간하고 2024년 MOU를 2029년까지 연장했다. 제로트러스트·양자내성암호 기반 다층 보안 체계를 설계 단계부터 반영하고, 전사 단위 사이버보안 협력과 자율 네트워크 공동 실증, 네트워크 슬라이싱 서비스 검토를 추진한다.",
+  "tags": [
+   "telecom",
+   "6g",
+   "zero-trust",
+   "pqc",
+   "partnership"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.newspim.com/news/view/20261223000192",
+   "https://www.koreajoongangdaily.com/business/skt-singtel-extend-ai-network-partnership/13037059"
+  ],
+  "cves": [],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourcePending": true,
+  "sourceGrade": "B"
+ },
+ {
+  "id": "inc-2026-1224-006",
+  "title": "W3C, Nu HTML Checker 결함 악용 침해…계정 비밀번호 해시·내부 문서 노출",
+  "category": "INC",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 42.36,
+  "lng": -71.09,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+  "date": "2026-12-23",
+  "summary": "W3C는 12월 19~20일 공격자가 공개 HTML 검증기의 치명적 원격 코드 실행 결함으로 내부망에 침투해 32시간 머물렀다고 밝혔다. 계정 비밀번호 해시, 회원 기록, 소스코드, 일부 임직원 메일이 노출됐으며 W3C는 전체 계정 비밀번호를 초기화하고 서버를 재구축 중이다. 공개 표준 문서는 변조되지 않았다.",
+  "tags": [
+   "data-breach",
+   "rce",
+   "credential-theft",
+   "web-standards"
+  ],
+  "score": 56,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "https://www.csoonline.com/article/4264889/w3cs-html-checker-checked-hackers-into-its-internal-network.html"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1224-005",
+  "title": "ServiceNow AI 플랫폼 샌드박스 탈출 CVE-2026-138442(CVSS 9.3) 악용",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.39,
+  "lng": -122.03,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks",
+  "date": "2026-12-23",
+  "summary": "ServiceNow AI 플랫폼의 샌드박스 탈출 결함(CVSS 9.3)으로 인증 없이 임의 코드 실행이 가능하며, 벤더가 패치 전 제한적 악용을 확인했다. BleepingComputer는 CISA가 KEV에 등재했다고 전한다. 호스팅 인스턴스는 패치됐고 자체 호스팅 고객은 업데이트가 필요하다.",
+  "tags": [
+   "zero-day",
+   "servicenow",
+   "cisa-kev",
+   "rce"
+  ],
+  "score": 61,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+  ],
+  "cves": [
+   "CVE-2026-138442"
+  ],
+  "trust": 95,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1224-004",
+  "title": "가나 사이버보안청, 악용 중인 NemesIIS(CVE-2026-142748) ASP.NET RCE 경보",
+  "category": "VUL",
+  "severity": "high",
+  "country": "GH",
+  "countryName": "가나",
+  "region": "Africa",
+  "lat": 5.6,
+  "lng": -0.19,
+  "source": "Graphic Online",
+  "sourceUrl": "https://www.graphic.com.gh/news/general-news/csa-warns-of-critical-microsoft-flaw-as-hackers-exploit-vulnerability.html",
+  "date": "2026-12-21",
+  "summary": "가나 사이버보안청이 12월 21일 IIS의 클래식 ASP.NET RCE 결함 CVE-2026-142748 경보를 냈다. 12월 9일부터 웹셸, 원격접속 도구, 암호화폐 채굴기 설치 악용이 확인됐으며 12월 .NET 업데이트 적용이 권고됐다. 2012/R2는 수정판이 없다.",
+  "tags": [
+   "nemesiis",
+   "iis",
+   "exploited",
+   "africa"
+  ],
+  "score": 68,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 15,
+   "domestic": 3
+  },
+  "followUpOf": "inc-2026-1217-004",
+  "crossCheckUrls": [
+   "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html"
+  ],
+  "cves": [
+   "CVE-2026-142748",
+   "CVE-2026-145705"
+  ],
+  "trust": 80,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "E",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1224-003",
+  "title": "효성에프엠에스 해킹 여파, 국가아동권리보장원 후원 결제도 영향 점검",
+  "category": "INC",
+  "severity": "critical",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "데일리시큐",
+  "sourceUrl": "https://www.dailysecu.com/news/articleView.html?idxno=210470",
+  "date": "2026-12-23",
+  "summary": "자동이체 대행사 효성FMS는 11월 28일 연동 프로그램 접근정보 노출로 침해돼 성명·연락처·일부 마스킹 계좌·카드번호가 유출됐다. 메뉴잇·아몬드영 등 고객사로 피해가 확산 중이며 국가아동권리보장원 후원사업도 영향 여부 확인 대상이다. 전체 피해 규모는 비공개다.",
+  "tags": [
+   "data-breach",
+   "supply-chain",
+   "payment"
+  ],
+  "score": 78,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.dailysecu.com/news/articleView.html?idxno=210284",
+   "https://www.dailysecu.com/news/articleView.html?idxno=209967",
+   "https://www.digitaltoday.co.kr/en/view/135381/hyosung-fms-data-leak-exposes-customer-names-contact-details-and-partially-masked-card-numbers"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1224-002",
+  "title": "현대차증권 모바일 홈페이지 해킹, 고객 1만9225명 정보 유출",
+  "category": "INC",
+  "severity": "critical",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "머니투데이방송",
+  "sourceUrl": "https://news.mtn.co.kr/article/2026122114231313023",
+  "date": "2026-12-21",
+  "summary": "현대차증권은 12월 18일 오후 모바일 홈페이지 일반고객 서비스에서 침해사고가 발생해 고객 1만9225명의 ID·계좌번호·성명·생년월일·연락처 등 11개 항목이 유출됐다고 밝혔다. 실명확인번호와 계좌 비밀번호는 암호화됐고 금감원 등에 신고했다. 증권업계 해킹 피해는 두 달여간 6곳으로 늘었다.",
+  "tags": [
+   "data-breach",
+   "finance"
+  ],
+  "score": 78,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://news.bizwatch.co.kr/article/market/2026/12/21/0021",
+   "https://www.etnews.com/20261221000277"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1224-001",
+  "title": "Eclypsium 12월 보고서, FortiManager·F5 BIG-IP·Cisco 메일게이트웨이 악용 경고",
+  "category": "VUL",
+  "severity": "critical",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 45.52,
+  "lng": -122.68,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+  "date": "2026-12-23",
+  "summary": "Eclypsium InfraTrust 12월 보고서는 포티넷 FortiManager·FortiAnalyzer 인증 우회(CVE-2026-147577), F5 BIG-IP APM 코드 인젝션(CVE-2026-145717), 시스코 보안 이메일 게이트웨이(CVE-2026-131530)가 실제 공격에 악용되고 있으며 공격자가 AI 에이전트를 활용한다고 경고했다. 세 건 모두 CISA KEV에 등재돼 있다.",
+  "tags": [
+   "kev",
+   "network-appliance",
+   "ai-assisted-attack"
+  ],
+  "score": 83,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 15,
+   "domestic": 8
+  },
+  "crossCheckUrls": [],
+  "cves": [
+   "CVE-2026-147577",
+   "CVE-2026-145717",
+   "CVE-2026-131530"
+  ],
+  "trust": 80,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ }
+]
