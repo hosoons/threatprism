@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-25",
+ "checkedAt": "2026-12-25T00:35:40+00:00",
+ "summary": {
+  "checked": 30,
+  "flagged": 3,
+  "blocked": 3,
+  "dead": 0,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://www.nokia.com/newsroom/nokia-and-airtel-africa-pioneer-new-technology-to-boost-mobile-network-capacity-in-zambia/",
+   "status": 200,
+   "finalHost": "www.nokia.com",
+   "title": "Nokia and Airtel Africa pioneer new technology to boost mobile network capacity in Zambia",
+   "flags": [],
+   "ms": 2522,
+   "id": "inc-2026-1225-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecomtv.com/content/nokia/nokia-and-airtel-africa-pioneer-new-technology-to-boost-mobile-network-capacity-in-zambia-56915/",
+   "status": 200,
+   "finalHost": "www.telecomtv.com",
+   "title": "Nokia and Airtel Africa pioneer new technology to boost mobile network capacity in Zambia, Nokia | T",
+   "flags": [],
+   "ms": 323,
+   "id": "inc-2026-1225-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.ericsson.com/en/press-releases/2026/12/ericsson-expands-cloud-and-ai-infrastructure-solutions-business-with-new-agreements-as-datacenter-demand-grows",
+   "status": 403,
+   "finalHost": "www.ericsson.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1645,
+   "id": "inc-2026-1225-012",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.morningstar.com/news/pr-newswire/20261221hs24844/ericsson-expands-cloud-and-ai-infrastructure-solutions-business-with-new-agreements-as-datacenter-demand-grows",
+   "status": 200,
+   "finalHost": "www.morningstar.com",
+   "title": "Ericsson expands Cloud and AI Infrastructure Solutions business with new agreements as datacenter de",
+   "flags": [],
+   "ms": 794,
+   "id": "inc-2026-1225-012",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://docs.fcc.gov/public/attachments/DA-26-1374A1.pdf",
+   "status": 200,
+   "finalHost": "docs.fcc.gov",
+   "title": "",
+   "flags": [],
+   "ms": 568,
+   "id": "inc-2026-1225-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.fcc.gov/supplychain/coveredlist",
+   "status": 403,
+   "finalHost": "www.fcc.gov",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1722,
+   "id": "inc-2026-1225-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecompaper.com/news/italian-watchdog-approves-fibercop-wholesale-prices-to-2029--1592801",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "Italian watchdog approves FiberCop wholesale prices to 2029 - Telecompaper",
+   "flags": [],
+   "ms": 775,
+   "id": "inc-2026-1225-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.corrierecomunicazioni.it/telco/agcom-da-il-via-libera-ai-listini-fibercop-fino-al-2029-aumenti-vincolati-alla-qualita/",
+   "status": 200,
+   "finalHost": "www.corrierecomunicazioni.it",
+   "title": "FiberCop, Agcom approva i listini wholesale fino al 2029",
+   "flags": [],
+   "ms": 244,
+   "id": "inc-2026-1225-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.milanofinanza.it/news/agcom-approva-il-nuovo-listino-prezzi-di-fibercop-ok-ad-aumenti-graduali-in-vigore-fino-al-2029-202612231245545430",
+   "status": 403,
+   "finalHost": "www.milanofinanza.it",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1928,
+   "id": "inc-2026-1225-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724945",
+   "status": 200,
+   "finalHost": "www.digitaltoday.co.kr",
+   "title": "직원이 직접 AI 에이전트 개발…통신 3사, 인재 육성 패러다임 전환 - 디지털투데이 (DigitalToday)",
+   "flags": [],
+   "ms": 2098,
+   "id": "inc-2026-1225-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261223000247",
+   "status": 200,
+   "finalHost": "www.newspim.com",
+   "title": "피클 막았던 KT·LG유플러스, AI 경쟁자도 고객으로 동맹 전환",
+   "flags": [],
+   "ms": 1409,
+   "id": "inc-2026-1225-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://mobile.newsis.com/view/NISX20261221_0003917144",
+   "status": 200,
+   "finalHost": "mobile.newsis.com",
+   "title": "올해 개인정보 유출 신고 3.4배 폭증…정부, 공공부문 긴급대응 돌입",
+   "flags": [],
+   "ms": 1386,
+   "id": "inc-2026-1225-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://zdnet.co.kr/view/?no=20261222153226",
+   "status": 200,
+   "finalHost": "zdnet.co.kr",
+   "title": "&#34;올 개인정보 유출 신고 1508건&#34;...개보위, 기업·공공기관 CPO 40명과 간담회 - ZDNet korea",
+   "flags": [],
+   "ms": 1930,
+   "id": "inc-2026-1225-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976669",
+   "status": 200,
+   "finalHost": "www.korea.kr",
+   "title": "개인정보 유출신고 10월까지 1019건…긴급 대응체계 가동 - 정책뉴스 | 뉴스 | 대한민국 정책브리핑",
+   "flags": [],
+   "ms": 1831,
+   "id": "inc-2026-1225-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261222_0003919813",
+   "status": 200,
+   "finalHost": "www.newsis.com",
+   "title": "송경희 개인정보위원장 &quot;사고 나기 전 경영진에 보고…보안은 투자&quot; :: 공감언론 뉴시스 ::",
+   "flags": [],
+   "ms": 448,
+   "id": "inc-2026-1225-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.mt.co.kr/tech/2026/12/22/2026122212362393849",
+   "status": 200,
+   "finalHost": "www.mt.co.kr",
+   "title": "올해 개인정보 유출 신고 11개월간 1508건…지난해 연간의 3.4배 - 머니투데이",
+   "flags": [],
+   "ms": 441,
+   "id": "inc-2026-1225-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+   "status": 200,
+   "finalHost": "therecord.media",
+   "title": "AI agents used in hacking campaign targeting US, European defense industries | The Record from Recor",
+   "flags": [],
+   "ms": 193,
+   "id": "inc-2026-1225-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://securityaffairs.com/206169/hacking/ai-agents-target-over-130-defense-and-aerospace-organizations-in-hacking-campaign.html",
+   "status": 200,
+   "finalHost": "securityaffairs.com",
+   "title": "AI Agents Target Over 130 Defense and Aerospace Organizations in Hacking Campaign",
+   "flags": [],
+   "ms": 607,
+   "id": "inc-2026-1225-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://cloudnews.tech/ai-agents-artifactory-sweep-hunt-io-attacker-workspaces-evidence/",
+   "status": 200,
+   "finalHost": "cloudnews.tech",
+   "title": "AI agents swept 320 Artifactory servers: the evidence",
+   "flags": [],
+   "ms": 729,
+   "id": "inc-2026-1225-006",
+   "domainAgeDays": 1138
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "flags": [],
+   "ms": 72,
+   "id": "inc-2026-1225-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://ceoeconomy.com/article/cisa-orders-emergency-patching-after-hackers-exploit-quantum-catdv-zer",
+   "status": 200,
+   "finalHost": "ceoeconomy.com",
+   "title": "CISA orders emergency patching after hackers exploit Quantum CatDV zero-days",
+   "flags": [],
+   "ms": 156,
+   "id": "inc-2026-1225-005",
+   "domainAgeDays": 926
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "flags": [],
+   "ms": 58,
+   "id": "inc-2026-1225-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://securityweek.com/redis-development-systems-hacked-customer-data-exposed",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Redis Development Systems Hacked, Customer Data Exposed - SecurityWeek",
+   "flags": [],
+   "ms": 433,
+   "id": "inc-2026-1225-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "status": 200,
+   "finalHost": "www.cisa.gov",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog | CISA",
+   "flags": [],
+   "ms": 175,
+   "id": "inc-2026-1225-003",
+   "domainAgeDays": 2940
+  },
+  {
+   "url": "https://particle.news/story/cisa-orders-federal-fixes-for-servicenow-ai-and-apple-ios-flaws",
+   "status": 200,
+   "finalHost": "particle.news",
+   "title": "Particle: CISA Orders Federal Fixes for ServiceNow AI and Apple iOS Flaws",
+   "flags": [],
+   "ms": 413,
+   "id": "inc-2026-1225-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day - SecurityWeek",
+   "flags": [],
+   "ms": 184,
+   "id": "inc-2026-1225-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "flags": [],
+   "ms": 49,
+   "id": "inc-2026-1225-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://breachnews.com/cyber-attacks/microsoft-shares-mitigations-for-unpatched-windows-smb-signing-bypass-flaw/",
+   "status": 200,
+   "finalHost": "breachnews.com",
+   "title": "Microsoft Shares Mitigations for Unpatched Windows SMB Flaw",
+   "flags": [],
+   "ms": 149,
+   "id": "inc-2026-1225-002",
+   "domainAgeDays": 2950
+  },
+  {
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
+   "status": 200,
+   "finalHost": "msrc.microsoft.com",
+   "title": "Security Update Guide - Microsoft Security Response Center",
+   "flags": [],
+   "ms": 203,
+   "id": "inc-2026-1225-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Three Movable Type Vulnerabilities Exploited in Attacks - SecurityWeek",
+   "flags": [],
+   "ms": 81,
+   "id": "inc-2026-1225-001",
+   "domainAgeDays": null
+  }
+ ]
+}
