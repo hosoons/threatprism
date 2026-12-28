@@ -1,0 +1,564 @@
+[
+ {
+  "id": "inc-2026-1228-015",
+  "title": "차이나유니콤(홍콩), 탕융보 사장 선임…12월 24일 발효",
+  "category": "MKT",
+  "severity": "low",
+  "country": "CN",
+  "countryName": "중국",
+  "region": "Asia",
+  "lat": 22.28,
+  "lng": 114.16,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/china-unicom-appoints-tang-as-president--1592904",
+  "date": "2026-12-26",
+  "summary": "차이나유니콤(홍콩)이 이사 탕융보를 사장으로 선임했으며 12월 24일부로 효력이 발생했다. 탕 사장은 11월 모회사 총경리로 임명된 바 있다.",
+  "tags": [
+   "telecom",
+   "china",
+   "leadership",
+   "china-unicom"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 8
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://m.c114.com.cn/w576-1321121.html"
+  ],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1228-014",
+  "title": "VNPT·KDDI, 베트남 앱 기반 디지털 모바일 브랜드 'dayup' 출시",
+  "category": "MKT",
+  "severity": "low",
+  "country": "VN",
+  "countryName": "베트남",
+  "region": "Asia",
+  "lat": 21.03,
+  "lng": 105.85,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/vnpt-launches-dayup-digital-mobile-brand-in-vietnam-with-kddi--1592907",
+  "date": "2026-12-26",
+  "summary": "VNPT가 KDDI와 함께 젊은 층을 겨냥한 앱 중심 디지털 모바일 브랜드 dayup을 출시했다. 가입·거래·서비스 설정과 요금제 자동갱신 on/off를 앱에서 실시간 관리하며, VNPT의 두 번째 모바일 브랜드다.",
+  "tags": [
+   "telecom",
+   "mvno",
+   "vietnam",
+   "digital-brand"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 8
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1228-013",
+  "title": "가나 NCA, 통신탑 사업자에 예방정비·이중화 등 품질관리 강화 촉구",
+  "category": "TEL",
+  "severity": "low",
+  "country": "GH",
+  "countryName": "가나",
+  "region": "Africa",
+  "lat": 5.6,
+  "lng": -0.19,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/ghanas-nca-calls-on-tower-companies-to-step-up-quality-controls--1592822",
+  "date": "2026-12-24",
+  "summary": "가나 통신규제청(NCA) 국장이 ATC 가나 기지국과 MTN 가나 데이터센터 점검 중 통신탑 사업자에게 예방정비·이중화·인프라 가용성 강화를 촉구했다. 규제청은 대규모 장애 이후 탑 사업자 면허 조건을 강화하는 방안을 추진 중이다.",
+  "tags": [
+   "telecom",
+   "regulation",
+   "network-resilience",
+   "ghana"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://developingtelecoms.com/telecom-business/telecom-regulation/21307-ghanas-regulator-may-toughen-oversight-of-tower-companies.html"
+  ],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1228-012",
+  "title": "도이치텔레콤·바이에른주, 슈바인푸르트 AI 기가팩토리 MoU 체결",
+  "category": "MKT",
+  "severity": "low",
+  "country": "DE",
+  "countryName": "독일",
+  "region": "Europe",
+  "lat": 50.05,
+  "lng": 10.23,
+  "source": "Deutsche Telekom",
+  "sourceUrl": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/deutsche-telekom-und-freistaat-bayern-beschliessen-naechsten-schritt-fuer-souveraene-ki-infrastruktur",
+  "date": "2026-12-21",
+  "summary": "도이치텔레콤과 바이에른주가 12월 21일 슈바인푸르트 인근 옛 콘 병영 부지에 AI 기가팩토리를 짓기 위한 양해각서를 맺었다. 소규모 1단계는 2027년 가동을 목표로 하며, EU AI 기가팩토리 공모에 12월 30일까지 신청할 계획이다. 투자액과 연산 용량은 공개되지 않았다.",
+  "tags": [
+   "telecom",
+   "ai-infrastructure",
+   "data-center",
+   "sovereignty"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.deutschland.de/en/news/deutsche-telekom-planning-ai-gigafactory-in-bavaria",
+   "https://www.telecompaper.com/background/german-weekly-week-52--1592920"
+  ],
+  "cves": [],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourceGrade": "B"
+ },
+ {
+  "id": "inc-2026-1228-011",
+  "title": "Dialog Axiata, 5G 기반 커넥티드 앰뷸런스 시범 서비스 개시",
+  "category": "TCH",
+  "severity": "low",
+  "country": "LK",
+  "countryName": "스리랑카",
+  "region": "Asia",
+  "lat": 6.93,
+  "lng": 79.86,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/dialog-axiata-sri-lanka-national-hospital-pilot-5g-based-connected-ambulance-service--1592903",
+  "date": "2026-12-26",
+  "summary": "스리랑카 Dialog Axiata가 국립병원과 Dialog 5G Ultra로 구급차와 병원을 실시간 데이터·영상으로 연결하는 커넥티드 앰뷸런스를 시범 운영한다. 의료진이 이송 중 환자를 모니터링하고 도착 전 정보를 확인할 수 있다.",
+  "tags": [
+   "5g",
+   "telecom",
+   "healthcare",
+   "sri-lanka"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 8
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1228-010",
+  "title": "차이나모바일, 자본금 530억 위안 AI 컴퓨팅 자회사 설립",
+  "category": "MKT",
+  "severity": "low",
+  "country": "CN",
+  "countryName": "중국",
+  "region": "Asia",
+  "lat": 39.9,
+  "lng": 116.4,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/china-mobile-launches-ai-computing-subsidiary-with-cny-53-billion-capital--1592905",
+  "date": "2026-12-26",
+  "summary": "차이나모바일이 등록자본 530억 위안의 전액 출자 자회사 Zhongyi Computing Power Technology를 설립했다. AI 인프라 자원 관리, 산업 응용 시스템 통합, 공공 데이터 플랫폼 운영과 관련 기술 서비스를 맡는다. 11월 발표한 2027년 컴퓨팅 투자 1000억 위안 이상 계획과 맞물린다.",
+  "tags": [
+   "telecom",
+   "ai-infrastructure",
+   "china",
+   "computing"
+  ],
+  "score": 31,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 8
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.chinadailyhk.com/article/642490"
+  ],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1228-009",
+  "title": "구글, 데비안 anacron 1년 잠복 루트 백도어 발견(CVE-2026-159651)",
+  "category": "VUL",
+  "severity": "medium",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.4,
+  "lng": -122.1,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
+  "date": "2026-12-25",
+  "summary": "구글 보안팀이 데비안 anacron 2.3-46~2.3-53에 2025년 12월부터 심어진 백도어를 발견했다. 제한된 권한의 공격자가 루트 권한을 얻을 수 있으며 Ubuntu 26.10과 Kali에도 포함됐다. 데비안은 2.3-53.1로 되돌렸고 악용은 보고되지 않았다.",
+  "tags": [
+   "supply-chain",
+   "backdoor",
+   "linux",
+   "debian"
+  ],
+  "score": 36,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 5,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://securityboulevard.com/2026/12/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor/",
+   "https://bugzilla.redhat.com/show_bug.cgi?id=2606290"
+  ],
+  "cves": [
+   "CVE-2026-159651"
+  ],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1228-008",
+  "title": "통신3사 2026 영업이익 5.16조 전망, 사상 첫 5조원 돌파",
+  "category": "MKT",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "전자신문",
+  "sourceUrl": "https://www.etnews.com/20261227000074",
+  "date": "2026-12-27",
+  "summary": "에프앤가이드 전망 기준 SKT·KT·LGU+의 2026년 합산 매출은 60.5조원, 영업이익은 5조1600억원으로 2006년 기록(4조7571억원)을 넘어설 전망이다. SKT는 영업이익이 약 84% 늘고 KT는 약 17% 줄 것으로 보이며, SKT 희망퇴직 비용이 4분기에 반영되면 합산 4조5000억원대에 머물 수 있다. AI 인프라·AX 매출이 성장을 이끌고 있다.",
+  "tags": [
+   "telecom",
+   "earnings",
+   "ai",
+   "korea"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1228-007",
+  "title": "ScyllaDB 클라우드 제로데이 침해, 고객 11곳 데이터 열람",
+  "category": "INC",
+  "severity": "high",
+  "country": "IL",
+  "countryName": "이스라엘",
+  "region": "Middle East",
+  "lat": 32.1,
+  "lng": 34.8,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code",
+  "date": "2026-12-24",
+  "summary": "공격자가 ScyllaDB 내부 빌드 모니터링 서비스의 SSRF 제로데이로 Jenkins 관리자 토큰을 탈취해 개발·CI/CD·운영 환경에 침투했다. 고객 11곳의 클러스터 데이터가 열람됐고 삭제된 자격증명으로 재침입도 있었다. 회사는 FBI와 이스라엘 국가사이버국에 신고했다.",
+  "tags": [
+   "data-breach",
+   "zero-day",
+   "cloud",
+   "supply-chain"
+  ],
+  "score": 56,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1228-006",
+  "title": "캐나다 로저스, 내부 고객지원 시스템 침해로 인터넷·TV 고객정보 노출",
+  "category": "TEL",
+  "severity": "high",
+  "country": "CA",
+  "countryName": "캐나다",
+  "region": "North America",
+  "lat": 43.65,
+  "lng": -79.38,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+  "date": "2026-12-27",
+  "summary": "캐나다 통신사 로저스는 12월 20일 인지한 사고에서 제3자가 온타리오·뉴브런즈윅·뉴펀들랜드 인터넷·TV 고객 지원용 내부 시스템에 무단 접근했다고 밝혔다. 이름·주소·이메일·전화번호·계정번호가 노출됐을 수 있으나 카드번호·생년월일·비밀번호는 안전하다고 했다. 피해 규모와 침투 경로, 공격자는 공개되지 않았고 수사기관에 통보했다.",
+  "tags": [
+   "telecom",
+   "data-breach",
+   "canada",
+   "customer-data"
+  ],
+  "score": 56,
+  "scoreFactors": {
+   "target": 30,
+   "exploit": 5,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://www.cp24.com/news/canada/2026/12/26/rogers-reports-cybersecurity-incident-warns-customer-data-may-have-been-accessed/",
+   "https://scworld.com/brief/rogers-communications-reports-data-breach-affecting-customer-information"
+  ],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1228-005",
+  "title": "Apple BoringSSL 인증서 검증 결함 CVE-2026-114015, AirDrop 제로클릭 체인 시연",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.33,
+  "lng": -122.03,
+  "source": "Apple Support",
+  "sourceUrl": "https://support.apple.com/en-ae/150281",
+  "date": "2026-12-24",
+  "summary": "Apple은 12월 21일 iOS 27.3.1 등에서 BoringSSL 인증서 검증 결함(CVE-2026-114015, CVSS 8.1)을 수정했다. 12월 24일 Calif는 이를 연계해 연락처 전용 설정에서도 AirDrop으로 파일을 자동 실행시키는 제로클릭 체인을 시연했으며, 탈취된 기기 자격증명을 쓰는 우회 경로는 패치 후에도 가능하다고 밝혔다. 실제 악용은 확인되지 않았다.",
+  "tags": [
+   "apple",
+   "ios",
+   "zero-click",
+   "mobile",
+   "airdrop"
+  ],
+  "score": 60,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 15,
+   "technical": 10,
+   "scale": 15,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "https://cyberinsider.com/apple-airdrop-zero-click-attacks-iphone/"
+  ],
+  "cves": [
+   "CVE-2026-114015"
+  ],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourceGrade": "B",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1228-004",
+  "title": "일본 디지털청, 마이나포털 부정접근으로 약 30만 명 정보 유출 가능성",
+  "category": "INC",
+  "severity": "high",
+  "country": "JP",
+  "countryName": "일본",
+  "region": "Asia",
+  "lat": 35.68,
+  "lng": 139.76,
+  "source": "Digital Agency (Japan)",
+  "sourceUrl": "https://www.digital.go.jp/en/press/20261225_01",
+  "date": "2026-12-25",
+  "summary": "일본 디지털청은 12월 19일 마이나포털 연계 온라인 신청 시스템과 법인설립 원스톱 서비스에서 외부 부정접근을 확인했다고 25일 발표했다. 미완료 신청 데이터 기준 성명·주소 약 30만 명, 마이넘버 약 9천 명, 계좌번호 약 1만 1천 건이 유출됐을 수 있으며 서비스는 중단돼 1월 재개를 목표로 한다. 현재까지 악용은 확인되지 않았다.",
+  "tags": [
+   "data-breach",
+   "government",
+   "japan",
+   "personal-data"
+  ],
+  "score": 61,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 8
+  },
+  "crossCheckUrls": [
+   "https://nippon.com/en/articles/-/59548"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1228-003",
+  "title": "서울대병원, 카드결제 위탁업체 SmartRPA 해킹으로 환자정보 유출",
+  "category": "INC",
+  "severity": "critical",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "머니투데이",
+  "sourceUrl": "https://www.mt.co.kr/thebio/2026/12/24/2026122421173813975",
+  "date": "2026-12-24",
+  "summary": "서울대병원은 카드결제 위탁업체의 SmartRPA 시스템이 12월 12일 외부 비인가 접근을 당해 일부 환자번호와 가려진 카드번호가 유출됐다고 공지했다. 2014년 결제분은 카드번호와 유효기간이 유출됐고 CVC와 진료정보는 포함되지 않았다.",
+  "tags": [
+   "data-breach",
+   "healthcare",
+   "supply-chain",
+   "korea"
+  ],
+  "score": 78,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://biz.heraldcorp.com/article/10980146",
+   "https://newspim.com/news/view/20261224001089"
+  ],
+  "cves": [],
+  "trust": 90,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1228-002",
+  "title": "한국신용카드결제 SmartRPA 관리자 계정 탈취, 카드번호 유출",
+  "category": "INC",
+  "severity": "critical",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "전자신문",
+  "sourceUrl": "https://etnews.com/20261223000453",
+  "date": "2026-12-23",
+  "summary": "한국신용카드결제는 12월 12일 가맹점 정산 시스템 SmartRPA가 외부 공격을 받아 고객번호, 이름, 카드번호, 휴대전화번호가 유출됐다고 공지했다. 암호화 카드번호와 복호화 함수가 함께 유출돼 실제 번호 노출 가능성이 있으며 일부 병원 환자 정보도 영향을 받았다.",
+  "tags": [
+   "data-breach",
+   "payment",
+   "supply-chain",
+   "korea"
+  ],
+  "score": 78,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://newspim.com/news/view/20261223001286"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1228-001",
+  "title": "네이버클라우드 공공기관용 NKS 침해, 고객사 관리자 이메일·전화번호 유출",
+  "category": "INC",
+  "severity": "critical",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.3595,
+  "lng": 127.1052,
+  "source": "연합뉴스(한민족센터 전재)",
+  "sourceUrl": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1459247",
+  "date": "2026-12-25",
+  "summary": "네이버클라우드는 12월 22~23일 공공기관용 클라우드의 관리형 쿠버네티스 서비스(NKS)에서 외부 공격자의 비정상 접근을 인지해 개인정보위와 KISA에 신고했다. 일부 고객사 관리자 계정의 이메일 주소와 전화번호 일부가 유출됐으며, 회사는 해당 기관 서비스 이용자 피해는 없다고 밝혔다. 이후 임시 인증키 일괄 비활성화 등 전체 고객 대상 추가 보안조치를 시행했고, 침해 경로와 규모는 조사 중이다.",
+  "tags": [
+   "data-breach",
+   "cloud",
+   "kubernetes",
+   "public-sector",
+   "south-korea"
+  ],
+  "score": 78,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://zdnet.co.kr/view?no=20261225210458",
+   "https://www.newsis.com/view/NISX20261225_0003924130",
+   "https://www.mt.co.kr/tech/2026/12/25/2026122521055571398",
+   "https://news.mtn.co.kr/article/2026122520560897517",
+   "https://biz.sbs.co.kr/amp/article/20000355050"
+  ],
+  "cves": [],
+  "trust": 90,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "E"
+ }
+]
