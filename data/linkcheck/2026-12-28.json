@@ -1,0 +1,375 @@
+{
+ "date": "2026-12-28",
+ "checkedAt": "2026-12-28T00:36:12+00:00",
+ "summary": {
+  "checked": 36,
+  "flagged": 1,
+  "blocked": 1,
+  "dead": 0,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://www.telecompaper.com/news/china-unicom-appoints-tang-as-president--1592904",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "China Unicom appoints Tang as president - Telecompaper",
+   "flags": [],
+   "ms": 1487,
+   "id": "inc-2026-1228-015",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://m.c114.com.cn/w576-1321121.html",
+   "status": 200,
+   "finalHost": "m.c114.com.cn",
+   "title": "Tang Yongbo Appointed General Manager of China Unicom - C114ͨ",
+   "flags": [],
+   "ms": 1582,
+   "id": "inc-2026-1228-015",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecompaper.com/news/vnpt-launches-dayup-digital-mobile-brand-in-vietnam-with-kddi--1592907",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "VNPT launches dayup digital mobile brand in Vietnam with KDDI - Telecompaper",
+   "flags": [],
+   "ms": 532,
+   "id": "inc-2026-1228-014",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecompaper.com/news/ghanas-nca-calls-on-tower-companies-to-step-up-quality-controls--1592822",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "Ghana&#x27;s NCA calls on tower companies to step up quality controls - Telecompaper",
+   "flags": [],
+   "ms": 559,
+   "id": "inc-2026-1228-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://developingtelecoms.com/telecom-business/telecom-regulation/21307-ghanas-regulator-may-toughen-oversight-of-tower-companies.html",
+   "status": 200,
+   "finalHost": "developingtelecoms.com",
+   "title": "Ghana’s regulator may toughen oversight of tower companies - Developing Telecoms",
+   "flags": [],
+   "ms": 1481,
+   "id": "inc-2026-1228-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/deutsche-telekom-und-freistaat-bayern-beschliessen-naechsten-schritt-fuer-souveraene-ki-infrastruktur",
+   "status": 200,
+   "finalHost": "www.telekom.com",
+   "title": "Deutsche Telekom und Freistaat Bayern beschließen nächsten Schritt für souveräne KI-Infrastruktur",
+   "flags": [],
+   "ms": 1882,
+   "id": "inc-2026-1228-012",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.deutschland.de/en/news/deutsche-telekom-planning-ai-gigafactory-in-bavaria",
+   "status": 200,
+   "finalHost": "www.deutschland.de",
+   "title": "Deutsche Telekom planning AI gigafactory in Bavaria",
+   "flags": [],
+   "ms": 1492,
+   "id": "inc-2026-1228-012",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecompaper.com/background/german-weekly-week-52--1592920",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "German Weekly - Week 52 - Telecompaper",
+   "flags": [],
+   "ms": 541,
+   "id": "inc-2026-1228-012",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecompaper.com/news/dialog-axiata-sri-lanka-national-hospital-pilot-5g-based-connected-ambulance-service--1592903",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "Dialog Axiata, Sri Lanka National Hospital pilot 5G-based Connected Ambulance service - Telecompaper",
+   "flags": [],
+   "ms": 465,
+   "id": "inc-2026-1228-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecompaper.com/news/china-mobile-launches-ai-computing-subsidiary-with-cny-53-billion-capital--1592905",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "China Mobile launches AI computing subsidiary with CNY 53 billion capital - Telecompaper",
+   "flags": [],
+   "ms": 472,
+   "id": "inc-2026-1228-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.chinadailyhk.com/article/642490",
+   "status": 200,
+   "finalHost": "www.chinadailyhk.com",
+   "title": "China Mobile to invest big in computing power",
+   "flags": [],
+   "ms": 1487,
+   "id": "inc-2026-1228-010",
+   "domainAgeDays": 7199
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "flags": [],
+   "ms": 1429,
+   "id": "inc-2026-1228-009",
+   "domainAgeDays": 8371
+  },
+  {
+   "url": "https://securityboulevard.com/2026/12/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor/",
+   "status": 403,
+   "finalHost": "securityboulevard.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1679,
+   "id": "inc-2026-1228-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2606290",
+   "status": 200,
+   "finalHost": "bugzilla.redhat.com",
+   "title": "2606290 &ndash; (CVE-2026-159651) CVE-2026-159651 anacron: anacron: Local root code-execution backdo",
+   "flags": [],
+   "ms": 986,
+   "id": "inc-2026-1228-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.etnews.com/20261227000074",
+   "status": 200,
+   "finalHost": "www.etnews.com",
+   "title": "통신3사 영업이익, 사상 첫 5조원 시대 - 전자신문",
+   "flags": [],
+   "ms": 789,
+   "id": "inc-2026-1228-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code - SecurityWeek",
+   "flags": [],
+   "ms": 11657,
+   "id": "inc-2026-1228-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "flags": [],
+   "ms": 135,
+   "id": "inc-2026-1228-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "flags": [],
+   "ms": 600,
+   "id": "inc-2026-1228-006",
+   "domainAgeDays": 8371
+  },
+  {
+   "url": "https://www.cp24.com/news/canada/2026/12/26/rogers-reports-cybersecurity-incident-warns-customer-data-may-have-been-accessed/",
+   "status": 200,
+   "finalHost": "www.cp24.com",
+   "title": "Rogers cybersecurity: Customer data may be accessed",
+   "flags": [],
+   "ms": 666,
+   "id": "inc-2026-1228-006",
+   "domainAgeDays": 10634
+  },
+  {
+   "url": "https://scworld.com/brief/rogers-communications-reports-data-breach-affecting-customer-information",
+   "status": 200,
+   "finalHost": "www.scworld.com",
+   "title": "Rogers Communications reports data breach affecting customer information | SC Media",
+   "flags": [],
+   "ms": 5283,
+   "id": "inc-2026-1228-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://support.apple.com/en-ae/150281",
+   "status": 200,
+   "finalHost": "support.apple.com",
+   "title": "About the security content of iOS 27.3.1 and iPadOS 27.3.1 - Apple Support (AE)",
+   "flags": [],
+   "ms": 128,
+   "id": "inc-2026-1228-005",
+   "domainAgeDays": 14556
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "flags": [],
+   "ms": 196,
+   "id": "inc-2026-1228-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://cyberinsider.com/apple-airdrop-zero-click-attacks-iphone/",
+   "status": 200,
+   "finalHost": "cyberinsider.com",
+   "title": "Apple AirDrop zero-click attacks can compromise fully patched iPhones",
+   "flags": [],
+   "ms": 91,
+   "id": "inc-2026-1228-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.digital.go.jp/en/press/20261225_01",
+   "status": 200,
+   "finalHost": "www.digital.go.jp",
+   "title": "Online application Systems Using Mynaportal and the Possibility of Personal Data Leakage Due to Unau",
+   "flags": [],
+   "ms": 179,
+   "id": "inc-2026-1228-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://nippon.com/en/articles/-/59548",
+   "status": 200,
+   "finalHost": "www.nippon.com",
+   "title": "Personal Data May Have Leaked from Japan&#39;s Mynaportal Website | Nippon.com",
+   "flags": [],
+   "ms": 1723,
+   "id": "inc-2026-1228-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.mt.co.kr/thebio/2026/12/24/2026122421173813975",
+   "status": 200,
+   "finalHost": "www.mt.co.kr",
+   "title": "서울대병원, 환자 카드정보 유출 사과…결제 위탁업체 해킹 피해 - 머니투데이",
+   "flags": [],
+   "ms": 406,
+   "id": "inc-2026-1228-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://biz.heraldcorp.com/article/10980146",
+   "status": 200,
+   "finalHost": "biz.heraldcorp.com",
+   "title": "서울대병원도 털렸다…카드결제 위탁업체서 환자 개인정보 유출 - 헤럴드경제",
+   "flags": [],
+   "ms": 1331,
+   "id": "inc-2026-1228-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://newspim.com/news/view/20261224001089",
+   "status": 200,
+   "finalHost": "newspim.com",
+   "title": "&quot;서울대병원서 결제했다면 확인하세요&quot;…1~3월·8월 환자정보 유출",
+   "flags": [],
+   "ms": 1225,
+   "id": "inc-2026-1228-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://etnews.com/20261223000453",
+   "status": 200,
+   "finalHost": "www.etnews.com",
+   "title": "한국신용카드결제, 개인정보 유출...신용카드번호 포함 - 전자신문",
+   "flags": [],
+   "ms": 1467,
+   "id": "inc-2026-1228-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://newspim.com/news/view/20261223001286",
+   "status": 200,
+   "finalHost": "newspim.com",
+   "title": "한국신용카드결제 해킹에 개인정보 유출…이름·카드번호 등 포함",
+   "flags": [],
+   "ms": 1108,
+   "id": "inc-2026-1228-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1459247",
+   "status": 200,
+   "finalHost": "www.koreancenter.or.kr",
+   "title": "연합뉴스 한민족센터",
+   "flags": [],
+   "ms": 1673,
+   "id": "inc-2026-1228-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://zdnet.co.kr/view?no=20261225210458",
+   "status": 200,
+   "finalHost": "zdnet.co.kr",
+   "title": "네이버클라우드, 일부 고객사 관리자 연락처 유출…전 고객 긴급 보안 조치 - ZDNet korea",
+   "flags": [],
+   "ms": 2699,
+   "id": "inc-2026-1228-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261225_0003924130",
+   "status": 200,
+   "finalHost": "www.newsis.com",
+   "title": "네이버클라우드도 해킹 당해…공공기관용 서비스 관리자 정보 유출 :: 공감언론 뉴시스 ::",
+   "flags": [],
+   "ms": 467,
+   "id": "inc-2026-1228-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.mt.co.kr/tech/2026/12/25/2026122521055571398",
+   "status": 200,
+   "finalHost": "www.mt.co.kr",
+   "title": "네이버클라우드 공공기관용 서비스 해킹…관리자 정보 유출 - 머니투데이",
+   "flags": [],
+   "ms": 254,
+   "id": "inc-2026-1228-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://news.mtn.co.kr/article/2026122520560897517",
+   "status": 200,
+   "finalHost": "news.mtn.co.kr",
+   "title": "네이버 너마저…클라우드 해킹으로 이메일·전화번호 정보 유출 | MTN 머니투데이방송",
+   "flags": [],
+   "ms": 1285,
+   "id": "inc-2026-1228-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://biz.sbs.co.kr/amp/article/20000355050",
+   "status": 200,
+   "finalHost": "biz.sbs.co.kr",
+   "title": "네이버클라우드 공공기관용 서비스 해킹…관리자 정보 유출",
+   "flags": [],
+   "ms": 659,
+   "id": "inc-2026-1228-001",
+   "domainAgeDays": null
+  }
+ ]
+}
