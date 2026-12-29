@@ -1,0 +1,289 @@
+{
+ "date": "2026-12-29",
+ "checkedAt": "2026-12-29T00:37:55+00:00",
+ "summary": {
+  "checked": 27,
+  "flagged": 3,
+  "blocked": 2,
+  "dead": 1,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://www.telecompaper.com/news/tet-extends-terrestrial-tv-service-for-another-year--1592893",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "Tet extends terrestrial TV service for another year - Telecompaper",
+   "flags": [],
+   "ms": 527,
+   "id": "inc-2026-1229-012",
+   "domainAgeDays": 9519
+  },
+  {
+   "url": "https://www.telecompaper.com/news/telekom-srbija-completes-acquisition-and-merger-of-next-fiber--1592912",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "Telekom Srbija completes acquisition and merger of Next Fiber - Telecompaper",
+   "flags": [],
+   "ms": 493,
+   "id": "inc-2026-1229-011",
+   "domainAgeDays": 9519
+  },
+  {
+   "url": "https://docs.fcc.gov/public/attachments/FCC-26-73A1.pdf",
+   "status": 200,
+   "finalHost": "docs.fcc.gov",
+   "title": "",
+   "flags": [],
+   "ms": 980,
+   "id": "inc-2026-1229-010",
+   "domainAgeDays": 10679
+  },
+  {
+   "url": "https://regulations.justia.com/regulations/fedreg/2026/12/28/2026-26331.html",
+   "status": 403,
+   "finalHost": "regulations.justia.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1719,
+   "id": "inc-2026-1229-010",
+   "domainAgeDays": 8863
+  },
+  {
+   "url": "https://www.globalpolicywatch.com/2026/11/fcc-adopts-new-rules-limiting-the-use-of-certain-foreign-test-labs-in-equipment-authorizations/",
+   "status": 200,
+   "finalHost": "www.globalpolicywatch.com",
+   "title": "FCC Adopts New Rules Limiting the Use of Certain Foreign Test Labs in Equipment Authorizations | Glo",
+   "flags": [],
+   "ms": 699,
+   "id": "inc-2026-1229-010",
+   "domainAgeDays": 4620
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612286471i",
+   "status": 200,
+   "finalHost": "www.hankyung.com",
+   "title": "같은 5G인데 통신 품질이 다르다?…통신 3사의 새 승부수 | 한국경제",
+   "flags": [],
+   "ms": 668,
+   "id": "inc-2026-1229-009",
+   "domainAgeDays": 9933
+  },
+  {
+   "url": "https://www.csa.gov.sg/alerts-and-advisories/",
+   "status": 200,
+   "finalHost": "www.csa.gov.sg",
+   "title": "Alerts &amp; Advisories | Cyber Security Agency of Singapore",
+   "flags": [],
+   "ms": 968,
+   "id": "inc-2026-1229-008",
+   "domainAgeDays": 1033
+  },
+  {
+   "url": "https://itdaily.kr/news/articleView.html?idxno=244020",
+   "status": 200,
+   "finalHost": "www.itdaily.kr",
+   "title": "새해 첫 10분 통신량 급증…이통 3사, AI로 통신망 지킨다 < 모바일/네트워크 < 통신 < 기사본문 - 아이티데일리",
+   "flags": [],
+   "ms": 3456,
+   "id": "inc-2026-1229-007",
+   "domainAgeDays": 7176
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261229000105",
+   "status": 200,
+   "finalHost": "www.newspim.com",
+   "title": "SKT, 새해 인사 문자 13배 급증 전망…AI로 통신망 관리",
+   "flags": [],
+   "ms": 1572,
+   "id": "inc-2026-1229-007",
+   "domainAgeDays": 8658
+  },
+  {
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850332.html",
+   "status": 200,
+   "finalHost": "biz.newdaily.co.kr",
+   "title": "동원F&amp;B도 털렸다 … 고객 전화번호 5168개 유출 | 뉴데일리",
+   "flags": [],
+   "ms": 1324,
+   "id": "inc-2026-1229-006",
+   "domainAgeDays": 7747
+  },
+  {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148253",
+   "status": 200,
+   "finalHost": "www.boannews.com",
+   "title": "美 보안업체 해킹에 토스 불똥... 임직원·제휴사 직원 개인정보 유출 < 긴급경보 < 사건·사고 < 기사본문 - 보안뉴스",
+   "flags": [],
+   "ms": 1501,
+   "id": "inc-2026-1229-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "flags": [],
+   "ms": 289,
+   "id": "inc-2026-1229-005",
+   "domainAgeDays": 8372
+  },
+  {
+   "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+   "status": 200,
+   "finalHost": "therecord.media",
+   "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day | The Record from Reco",
+   "flags": [],
+   "ms": 97,
+   "id": "inc-2026-1229-005",
+   "domainAgeDays": 2372
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "flags": [],
+   "ms": 80,
+   "id": "inc-2026-1229-004",
+   "domainAgeDays": 5906
+  },
+  {
+   "url": "https://drupal.org/sa-core-2026-020",
+   "status": 200,
+   "finalHost": "classic.drupal.org",
+   "title": "Drupal core - Critical - Information disclosure - SA-CORE-2026-020 | Drupal.org",
+   "flags": [],
+   "ms": 273,
+   "id": "inc-2026-1229-004",
+   "domainAgeDays": 9377
+  },
+  {
+   "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/amp/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack - SecurityWeek",
+   "flags": [],
+   "ms": 453,
+   "id": "inc-2026-1229-004",
+   "domainAgeDays": 9048
+  },
+  {
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "status": 200,
+   "finalHost": "www.cisa.gov",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog | CISA",
+   "flags": [],
+   "ms": 89,
+   "id": "inc-2026-1229-003",
+   "domainAgeDays": 2944
+  },
+  {
+   "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+   "status": 200,
+   "finalHost": "psirt.global.sonicwall.com",
+   "title": "Security Advisory",
+   "flags": [],
+   "ms": 339,
+   "id": "inc-2026-1229-003",
+   "domainAgeDays": 10448
+  },
+  {
+   "url": "https://securityonline.info/cisa-kev-sonicwall-movable-type-rocket/",
+   "status": 0,
+   "finalHost": "securityonline.info",
+   "title": "",
+   "flags": [
+    "net-error"
+   ],
+   "ms": 31641,
+   "id": "inc-2026-1229-003",
+   "domainAgeDays": 3593
+  },
+  {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148286",
+   "status": 200,
+   "finalHost": "www.boannews.com",
+   "title": "이랜드몰 고객 문의용 챗봇 해킹... 고객 개인정보 유출 가능성 < 긴급경보 < 사건·사고 < 기사본문 - 보안뉴스",
+   "flags": [],
+   "ms": 1270,
+   "id": "inc-2026-1229-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.ddaily.co.kr/page/view/2026122817020062047",
+   "status": 403,
+   "finalHost": "www.ddaily.co.kr",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 5304,
+   "id": "inc-2026-1229-002",
+   "domainAgeDays": 7960
+  },
+  {
+   "url": "https://www.news1.kr/industry/distribution/6400408",
+   "status": 200,
+   "finalHost": "www.news1.kr",
+   "title": "이랜드몰, 고객 개인정보 유출 정황…챗봇에 비인가 접속 확인 - 뉴스1",
+   "flags": [],
+   "ms": 756,
+   "id": "inc-2026-1229-002",
+   "domainAgeDays": 5810
+  },
+  {
+   "url": "https://www.segye.com/newsView/20261228515660",
+   "status": 200,
+   "finalHost": "www.segye.com",
+   "title": "이랜드몰 \"챗봇에 외부인 무단 접근…개인정보 유출 여부 조사\" | 세계일보",
+   "flags": [],
+   "ms": 1234,
+   "id": "inc-2026-1229-002",
+   "domainAgeDays": 9876
+  },
+  {
+   "url": "https://securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Rogers Discloses Second Data Breach of 2026",
+   "flags": [],
+   "ms": 351,
+   "id": "inc-2026-1229-001",
+   "domainAgeDays": 9048
+  },
+  {
+   "url": "https://mobilesyrup.com/2026/12/26/rogers-data-breach/",
+   "status": 200,
+   "finalHost": "mobilesyrup.com",
+   "title": "Rogers reports data breach, customer details may be exposed",
+   "flags": [],
+   "ms": 97,
+   "id": "inc-2026-1229-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thenextweb.com/news/rogers-data-breach-internet-tv-customers-canada",
+   "status": 200,
+   "finalHost": "thenextweb.com",
+   "title": "Canadian telecom Rogers warns of its second customer data breach this year",
+   "flags": [],
+   "ms": 175,
+   "id": "inc-2026-1229-001",
+   "domainAgeDays": 6722
+  },
+  {
+   "url": "https://www.cna.com.tw/news/aopl/202612270008.aspx",
+   "status": 200,
+   "finalHost": "www.cna.com.tw",
+   "title": "加拿大羅傑斯通訊爆資安事件 部分用戶個資恐遭存取 | 國際 | 中央社 CNA",
+   "flags": [],
+   "ms": 2254,
+   "id": "inc-2026-1229-001",
+   "domainAgeDays": null
+  }
+ ]
+}
