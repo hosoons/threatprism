@@ -1,0 +1,453 @@
+[
+ {
+  "id": "inc-2026-1229-012",
+  "title": "라트비아 Tet, 지상파 유료TV 2027년까지 연장 제공",
+  "category": "MKT",
+  "severity": "info",
+  "country": "LV",
+  "countryName": "라트비아",
+  "region": "Europe",
+  "lat": 56.95,
+  "lng": 24.1,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/tet-extends-terrestrial-tv-service-for-another-year--1592893",
+  "date": "2026-12-28",
+  "summary": "라트비아 통신사 Tet은 국영 방송망사업자 LVRTC와 협력해 유료 지상파 TV 서비스를 2027년 1월 1일 이후에도 계속 제공하기로 했다. 대체 TV 서비스를 아직 고르지 않은 고객에게 시간을 주기 위한 조치다.",
+  "tags": [
+   "telecom",
+   "market",
+   "broadcast"
+  ],
+  "score": 16,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1229-011",
+  "title": "세르비아 텔레콤 스르비야, 넥스트파이버 100% 인수·합병 완료",
+  "category": "MKT",
+  "severity": "low",
+  "country": "RS",
+  "countryName": "세르비아",
+  "region": "Europe",
+  "lat": 44.79,
+  "lng": 20.45,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/telekom-srbija-completes-acquisition-and-merger-of-next-fiber--1592912",
+  "date": "2026-12-29",
+  "summary": "텔레콤 스르비야가 9월 1일 단독 소유주가 된 넥스트파이버를 12월 공식 합병해 직원과 법적 권리·의무를 흡수했다. 2017년 설립된 노비파자르 기반 광통신 사업자로 자체 광망과 AI 상담 어시스턴트를 운영해 왔다.",
+  "tags": [
+   "telecom",
+   "m-and-a",
+   "fiber",
+   "serbia"
+  ],
+  "score": 21,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1229-010",
+  "title": "미 FCC, 비상호국 시험소·인증기관 인정 금지 규칙 연방관보 게재",
+  "category": "REG",
+  "severity": "low",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.03,
+  "source": "FCC",
+  "sourceUrl": "https://docs.fcc.gov/public/attachments/FCC-26-73A1.pdf",
+  "date": "2026-12-28",
+  "summary": "FCC가 미국 또는 상호인정 경제권 밖에 있는 시험소·인증기관·인정기관의 장비인증 업무 인정을 금지하는 제3차 보고명령(FCC 26-73)을 12월 28일 연방관보에 게재했다. 규칙은 2027년 2월 26일 발효하며 비상호 경제권 시험소는 2028년 12월 1일까지 전환기를 가진다. 기존 인증 장비는 재시험이 필요 없다.",
+  "tags": [
+   "fcc",
+   "equipment-authorization",
+   "supply-chain",
+   "regulation"
+  ],
+  "score": 31,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 8
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://regulations.justia.com/regulations/fedreg/2026/12/28/2026-26331.html",
+   "https://www.globalpolicywatch.com/2026/11/fcc-adopts-new-rules-limiting-the-use-of-certain-foreign-test-labs-in-equipment-authorizations/"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1229-009",
+  "title": "KT, 기업용 무선 서비스에 앱 단위 네트워크 슬라이싱 도입…업무·개인 트래픽 분리",
+  "category": "TCH",
+  "severity": "low",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "한국경제",
+  "sourceUrl": "https://www.hankyung.com/article/202612286471i",
+  "date": "2026-12-28",
+  "summary": "KT는 12월 28일 스마트폰 앱별로 접속망을 나누는 앱슬라이싱 기술을 기업용 무선 서비스에 도입했다고 밝혔다. 전자결재 등 업무용 앱은 기업 전용 5G망으로, 뉴스·동영상 등 개인용 앱은 일반 인터넷망으로 연결해 데이터 전송 경로를 분리한다. SK텔레콤과 LG유플러스는 혼잡 지역 품질 개선용 슬라이싱 서비스를 시험 중이다.",
+  "tags": [
+   "telecom",
+   "5g",
+   "network-slicing",
+   "kt"
+  ],
+  "score": 33,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1229-008",
+  "title": "싱가포르 경찰·CSA, 에이전틱 공격 프레임워크 ARTEX 관련 합동 권고",
+  "category": "REG",
+  "severity": "medium",
+  "country": "SG",
+  "countryName": "싱가포르",
+  "region": "Asia",
+  "lat": 1.35,
+  "lng": 103.82,
+  "source": "CSA Singapore",
+  "sourceUrl": "https://www.csa.gov.sg/alerts-and-advisories/",
+  "date": "2026-12-27",
+  "summary": "싱가포르 경찰과 사이버보안청(CSA)은 12월 27일 ARTEX 등 에이전틱 공격 프레임워크를 다룬 합동 권고를 발표했다. 국가 위협 경보가 고조 상태로 상향된 가운데 나온 조치다.",
+  "tags": [
+   "advisory",
+   "agentic-ai",
+   "singapore",
+   "regulator"
+  ],
+  "score": 36,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 5,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 8
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.csa.gov.sg/alerts-and-advisories/"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1229-007",
+  "title": "SKT·KT·LGU+, 연말연시 AI 기반 통신망 특별 소통 대책 발표",
+  "category": "TEL",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "아이티데일리",
+  "sourceUrl": "https://itdaily.kr/news/articleView.html?idxno=244020",
+  "date": "2026-12-29",
+  "summary": "이통 3사는 12월 29일 연말연시 트래픽 급증에 대비한 특별 대책을 발표했다. SKT는 새해 0시 직후 MMS가 평시 대비 약 13배, 음성 시도가 약 4배 늘 것으로 보고 2,900여 명이 1,280여 곳을 점검한다. KT·LG유플러스도 AI 관제 플랫폼과 이동기지국으로 대응한다.",
+  "tags": [
+   "telecom",
+   "5g-sa",
+   "ai-network",
+   "operations"
+  ],
+  "score": 45,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 15,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.newspim.com/news/view/20261229000105"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1229-006",
+  "title": "오리온, 협력사 포털 해킹으로 개인정보 2,440건 유출",
+  "category": "INC",
+  "severity": "high",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "뉴데일리",
+  "sourceUrl": "https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850332.html",
+  "date": "2026-12-28",
+  "summary": "오리온은 12월 27일 협력사 전용 상생협력포털과 일부 내부 시스템이 외부 해킹을 받아 협력사 관계자 성명·주민등록번호·휴대전화번호, 임직원 연락처 등 2,440건이 유출됐다고 밝혔다. 유통·식품업계에서 유출 사고가 잇따르는 가운데 나온 사례다.",
+  "tags": [
+   "data-breach",
+   "retail",
+   "web-attack"
+  ],
+  "score": 58,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 15,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.boannews.com/news/articleView.html?idxno=148253"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1229-005",
+  "title": "코인베이스, 입금 처리 버그 악용으로 성탄절 8천만 달러 이상 인출",
+  "category": "INC",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.77,
+  "lng": -122.42,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+  "date": "2026-12-26",
+  "summary": "코인베이스는 12월 25일 입금 처리 버그가 악용돼 회사 자금이 유출됐다고 확인했다. 블록체인 분석업체는 약 8,000만~8,600만 달러가 38~40개 지갑으로 빠져나갔다고 추정하며, 회사는 '소액'이라며 고객 자금·계정은 영향이 없고 버그는 패치했다고 밝혔다.",
+  "tags": [
+   "data-breach",
+   "crypto",
+   "exploit",
+   "financial"
+  ],
+  "score": 58,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 8,
+   "scale": 3,
+   "domestic": 12
+  },
+  "crossCheckUrls": [
+   "https://therecord.media/coinbase-crypto-theft-cyberattack"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1229-004",
+  "title": "Drupal 코어 JSON:API 접근통제 결함 CVE-2026-154269 악용·KEV 등재",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.03,
+  "source": "The Hacker News",
+  "sourceUrl": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+  "date": "2026-12-17",
+  "summary": "Drupal 보안팀은 JSON:API 모듈의 접근 검사 미흡으로 비인증 사용자가 제한 데이터를 읽을 수 있으며 실제 악용 중이라고 밝혔다(자체 위험도 17/25). 12.0.1, 11.5.1, 11.4.15와 EOL인 10용 10.6.24가 배포됐고 CISA KEV에 12월 17일 등재됐다. JSON:API를 사용하는 사이트는 즉시 업데이트가 필요하다.",
+  "tags": [
+   "drupal",
+   "kev",
+   "information-disclosure",
+   "web-cms",
+   "exploited"
+  ],
+  "score": 61,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 8
+  },
+  "crossCheckUrls": [
+   "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "https://drupal.org/sa-core-2026-020",
+   "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/amp/"
+  ],
+  "cves": [
+   "CVE-2026-154269"
+  ],
+  "trust": 95,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1229-003",
+  "title": "소닉월 SMA1000 인증 우회 CVE-2026-152654, CISA KEV 등재",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.37,
+  "lng": -121.92,
+  "source": "CISA",
+  "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+  "date": "2026-12-28",
+  "summary": "CISA가 12월 28일 소닉월 SMA1000 관리 콘솔 REST API의 인증 우회 취약점(CVSS 9.8)을 KEV에 추가했다. 소닉월은 12월 17일 권고에서 악용 시도를 인지했다고 밝혔고 12.4.3-04052 이상으로 업그레이드를 안내했다. 연방기관 조치 기한은 12월 31일이다.",
+  "tags": [
+   "kev",
+   "sonicwall",
+   "authentication-bypass",
+   "vpn",
+   "exploited"
+  ],
+  "score": 66,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 8,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+   "https://securityonline.info/cisa-kev-sonicwall-movable-type-rocket/"
+  ],
+  "cves": [
+   "CVE-2026-152654"
+  ],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourceGrade": "A",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1229-002",
+  "title": "이랜드몰 고객 상담 챗봇에 외부인 무단 접근…회원번호·ID 유출 가능성",
+  "category": "INC",
+  "severity": "high",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "보안뉴스",
+  "sourceUrl": "https://www.boannews.com/news/articleView.html?idxno=148286",
+  "date": "2026-12-28",
+  "summary": "이랜드몰은 12월 24일 오전 1시 19분부터 2시 41분까지 고객 상담용 챗봇 시스템에 외부인이 비인가로 접근한 이력을 확인했다고 28일 공지했다. 유출이 의심되는 항목은 회원번호와 아이디이며 구체적 항목과 규모는 조사 중이다. 회사는 챗봇을 차단하고 관계기관에 신고했다.",
+  "tags": [
+   "data-breach",
+   "chatbot",
+   "retail",
+   "unauthorized-access"
+  ],
+  "score": 68,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.ddaily.co.kr/page/view/2026122817020062047",
+   "https://www.news1.kr/industry/distribution/6400408",
+   "https://www.segye.com/newsView/20261228515660"
+  ],
+  "cves": [],
+  "trust": 90,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1229-001",
+  "title": "캐나다 로저스, 12월 20일 침입 확인…인터넷·TV 고객 정보 접근 가능성",
+  "category": "TEL",
+  "severity": "critical",
+  "country": "CA",
+  "countryName": "캐나다",
+  "region": "North America",
+  "lat": 43.65,
+  "lng": -79.38,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026",
+  "date": "2026-12-28",
+  "summary": "로저스는 12월 20일 직원이 사용하는 내부 시스템에 제3자가 무단 접근한 사실을 확인하고 26일 고객에게 통지했다. 온타리오·뉴브런즈윅·뉴펀들랜드래브라도 인터넷·TV 고객의 이름, 주소, 이메일, 전화번호, 계정번호가 노출됐을 수 있으며 카드번호·생년월일·비밀번호는 포함되지 않았다고 밝혔다. 올해 두 번째 유출이며 피해 규모는 공개되지 않았다.",
+  "tags": [
+   "telecom",
+   "data-breach",
+   "rogers",
+   "customer-data"
+  ],
+  "score": 76,
+  "scoreFactors": {
+   "target": 30,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://mobilesyrup.com/2026/12/26/rogers-data-breach/",
+   "https://thenextweb.com/news/rogers-data-breach-internet-tv-customers-canada",
+   "https://www.cna.com.tw/news/aopl/202612270008.aspx"
+  ],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ }
+]
