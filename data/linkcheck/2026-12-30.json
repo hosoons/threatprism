@@ -1,0 +1,265 @@
+{
+ "date": "2026-12-30",
+ "checkedAt": "2026-12-30T00:36:17+00:00",
+ "summary": {
+  "checked": 25,
+  "flagged": 1,
+  "blocked": 1,
+  "dead": 0,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://telecompaper.com/news/gct-agrees-loi-with-hardware-rooted-security-vendor-munitus-edge--1593057",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "GCT agrees LoI with hardware-rooted security vendor Munitus Edge - Telecompaper",
+   "flags": [],
+   "ms": 1471,
+   "id": "inc-2026-1230-012",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecompaper.com/news/stc-group-to-acquire-jordans-umniah-from-beyon-for-usd-575-mln--1592934",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "STC Group to acquire Jordan&#x27;s Umniah from Beyon for USD 575 mln - Telecompaper",
+   "flags": [],
+   "ms": 1045,
+   "id": "inc-2026-1230-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecompaper.com/news/chunghwa-telecom-launches-5g-service--1592982",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "Chunghwa Telecom launches 5G+ service - Telecompaper",
+   "flags": [],
+   "ms": 946,
+   "id": "inc-2026-1230-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369",
+   "status": 200,
+   "finalHost": "gizmodo.com",
+   "title": "Two of Google&#039;s Most Powerful AI Models Were Hacked Over Christmas",
+   "flags": [],
+   "ms": 384,
+   "id": "inc-2026-1230-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+   "status": 403,
+   "finalHost": "www.sec.gov",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 2148,
+   "id": "inc-2026-1230-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.fnewstv.com/news/newsview.php?ncode=1065569882538203",
+   "status": 200,
+   "finalHost": "www.fnewstv.com",
+   "title": "금융보안원, 「2026 FSI AI RED TEAM REPORT」 발간 - 파이낸셜경제",
+   "flags": [],
+   "ms": 1745,
+   "id": "inc-2026-1230-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.fss.or.kr/fss/main/main.do?menuNo=200000",
+   "status": 200,
+   "finalHost": "www.fss.or.kr",
+   "title": "금융감독원 통합홈페이지",
+   "flags": [],
+   "ms": 1072,
+   "id": "inc-2026-1230-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thedailyrecord.com/2026/12/29/att-settlement-with-md-over-data-breaches",
+   "status": 200,
+   "finalHost": "thedailyrecord.com",
+   "title": "AT&amp;T agrees to $59M settlement over data breaches in case co-led by MD - Maryland Daily Record",
+   "flags": [],
+   "ms": 453,
+   "id": "inc-2026-1230-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/18/att-pays-59-million-to-settle-state-lawsuits-over-data-breaches",
+   "status": 200,
+   "finalHost": "www.thestar.com.my",
+   "title": "AT&T pays $59 million to settle state lawsuits over data breaches | The Star",
+   "flags": [],
+   "ms": 1452,
+   "id": "inc-2026-1230-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches",
+   "status": 200,
+   "finalHost": "www.engadget.com",
+   "title": "AT&amp;T Will Pay Out Millions Of Dollars Following Two Massive Data Breaches",
+   "flags": [],
+   "ms": 436,
+   "id": "inc-2026-1230-007",
+   "domainAgeDays": 8376
+  },
+  {
+   "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-59-million-att-failing-protect-customers-two",
+   "status": 200,
+   "finalHost": "ag.ny.gov",
+   "title": "Attorney General James Secures $59 Million from AT&amp;T for Failing to Protect Customers from Two M",
+   "flags": [],
+   "ms": 313,
+   "id": "inc-2026-1230-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73346",
+   "status": 200,
+   "finalHost": "www.boho.or.kr",
+   "title": "보안공지 > 알림마당 : KISA 보호나라&KrCERT/CC",
+   "flags": [],
+   "ms": 993,
+   "id": "inc-2026-1230-006",
+   "domainAgeDays": 8694
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155101",
+   "status": 200,
+   "finalHost": "nvd.nist.gov",
+   "title": "NVD - Home",
+   "flags": [],
+   "ms": 383,
+   "id": "inc-2026-1230-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "status": 200,
+   "finalHost": "www.cisa.gov",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog | CISA",
+   "flags": [],
+   "ms": 118,
+   "id": "inc-2026-1230-005",
+   "domainAgeDays": 2945
+  },
+  {
+   "url": "https://bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "flags": [],
+   "ms": 981,
+   "id": "inc-2026-1230-004",
+   "domainAgeDays": 8373
+  },
+  {
+   "url": "https://securityaffairs.com/206666/data-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html",
+   "status": 200,
+   "finalHost": "securityaffairs.com",
+   "title": "Vodafone UK Contacts 25,000 Customers After Cyberattack",
+   "flags": [],
+   "ms": 416,
+   "id": "inc-2026-1230-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.boho.or.kr/",
+   "status": 200,
+   "finalHost": "www.boho.or.kr",
+   "title": "KISA 보호나라&KrCERT/CC",
+   "flags": [],
+   "ms": 999,
+   "id": "inc-2026-1230-003",
+   "domainAgeDays": 8694
+  },
+  {
+   "url": "https://nsfocusglobal.com/webmin-authentication-bypass-vulnerability-cve-2026-156569/",
+   "status": 200,
+   "finalHost": "nsfocusglobal.com",
+   "title": "Webmin Authentication Bypass Vulnerability (CVE-2026-156569) Advisory - NSFOCUS",
+   "flags": [],
+   "ms": 181,
+   "id": "inc-2026-1230-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://notcve.org/cve/CVE-2026-156569",
+   "status": 200,
+   "finalHost": "notcve.org",
+   "title": "CVE-2026-156569 - Webmin through 2.680 Authentication Bypass via PAM Conversation Login Field Inject",
+   "flags": [],
+   "ms": 317,
+   "id": "inc-2026-1230-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261229001154",
+   "status": 200,
+   "finalHost": "www.newspim.com",
+   "title": "전자여행허가·비자포털 등 해킹, 개인정보 약 39만8000건 유출 추정",
+   "flags": [],
+   "ms": 1299,
+   "id": "inc-2026-1230-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://moj.go.kr/bbs/moj/183/613244/artclView.do",
+   "status": 200,
+   "finalHost": "moj.go.kr",
+   "title": "법무부",
+   "flags": [],
+   "ms": 1670,
+   "id": "inc-2026-1230-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.koreajoongangdaily.com/korea/koreas-online-travel-authorization-breach-may-have-exposed-data-of-12000-foreigners/13022832",
+   "status": 200,
+   "finalHost": "www.koreajoongangdaily.com",
+   "title": "K-ETA cyberattack may have exposed data of 12,000 foreign travelers",
+   "flags": [],
+   "ms": 845,
+   "id": "inc-2026-1230-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.etoday.co.kr/news/view/2665981",
+   "status": 200,
+   "finalHost": "www.etoday.co.kr",
+   "title": "아시아 덮친 연말 해킹 대란⋯한ㆍ중ㆍ일 개인정보 줄줄이 유출 - 이투데이",
+   "flags": [],
+   "ms": 886,
+   "id": "inc-2026-1230-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.mt.co.kr/society/2026/12/25/2026122515053532895",
+   "status": 200,
+   "finalHost": "www.mt.co.kr",
+   "title": "관세청 세관신고 웹도 &#039;AI 해킹&#039;에 뚫렸다...86만명 개인정보 유출 - 머니투데이",
+   "flags": [],
+   "ms": 453,
+   "id": "inc-2026-1230-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://zdnet.co.kr/view?no=20261225215652",
+   "status": 200,
+   "finalHost": "zdnet.co.kr",
+   "title": "관세청 여행자 세관신고 웹 뚫렸다…86만명 개인정보 유출 - ZDNet korea",
+   "flags": [],
+   "ms": 3025,
+   "id": "inc-2026-1230-001",
+   "domainAgeDays": null
+  }
+ ]
+}
