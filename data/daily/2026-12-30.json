@@ -1,0 +1,447 @@
+[
+ {
+  "id": "inc-2026-1230-012",
+  "title": "GCT, 하드웨어 기반 보안업체 Munitus Edge와 양자내성암호 탑재 의향서 체결",
+  "category": "TCH",
+  "severity": "info",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.34,
+  "lng": -121.89,
+  "source": "Telecompaper",
+  "sourceUrl": "https://telecompaper.com/news/gct-agrees-loi-with-hardware-rooted-security-vendor-munitus-edge--1593057",
+  "date": "2026-12-29",
+  "summary": "GCT Semiconductor가 하드웨어 기반 보안기술 개발사 Munitus Edge와 의향서(LoI)를 맺었다. 5G·IoT·FWA·AI 엣지 단말용 무선 칩에 양자내성암호 등 보안 기능을 통합하는 방안을 모색한다.",
+  "tags": [
+   "post-quantum",
+   "hardware-security",
+   "5g",
+   "telecom"
+  ],
+  "score": 16,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1230-011",
+  "title": "사우디 stc, 바이온 보유 요르단 움니아 지분 96% 5.75억 달러 인수",
+  "category": "MKT",
+  "severity": "low",
+  "country": "JO",
+  "countryName": "요르단",
+  "region": "Middle East",
+  "lat": 31.95,
+  "lng": 35.93,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/stc-group-to-acquire-jordans-umniah-from-beyon-for-usd-575-mln--1592934",
+  "date": "2026-12-28",
+  "summary": "STC 그룹이 바이온(Beyon)과 요르단 통신사 움니아 지분 96% 인수를 위한 확정 매매계약을 체결했다. 지분가치는 5억 7,500만 달러이며 자체 자금과 은행 대출로 조달한다. 움니아는 요르단 최초 5G 사업자로 2025년 모바일 200만 이상, 가정용 브로드밴드 40만 회선을 보유했다.",
+  "tags": [
+   "telecom",
+   "m-and-a",
+   "middle-east"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1230-010",
+  "title": "대만 중화텔레콤, 단독모드 5G 전용 코어 기반 '5G A+' 서비스 출시",
+  "category": "TEL",
+  "severity": "low",
+  "country": "TW",
+  "countryName": "대만",
+  "region": "Asia",
+  "lat": 25.03,
+  "lng": 121.57,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/chunghwa-telecom-launches-5g-service--1592982",
+  "date": "2026-12-28",
+  "summary": "중화텔레콤이 SA 5G 전용 코어를 쓰는 5G A+ 서비스를 출시했다. 월 1,399 대만달러 이상 5G 요금제 가입자는 추가 요금 없이 쓸 수 있다. 우선 8개 대도시 도심·상권·교통거점에서 시작해 22개 전 시·현으로 확대할 계획이다.",
+  "tags": [
+   "telecom",
+   "5g",
+   "standalone"
+  ],
+  "score": 31,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 8
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1230-009",
+  "title": "구글, 크리스마스 침입으로 Gemini 4 모델 코드 2종 유출",
+  "category": "INC",
+  "severity": "medium",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.42,
+  "lng": -122.08,
+  "source": "Gizmodo",
+  "sourceUrl": "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369",
+  "date": "2026-12-29",
+  "summary": "알파벳은 8-K에서 12월 24~25일 클라우드 테스트 환경이 직원 자격증명 취약점으로 침입당해 Gemini 4 Hydrogen·Carbon 코드 사본이 유출됐다고 공시했다. 모델 변조나 고객·학습 데이터 접근 징후는 없으며 구글은 수사기관과 공조 중이다.",
+  "tags": [
+   "data-breach",
+   "ai",
+   "credential-theft"
+  ],
+  "score": 36,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 5,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "E"
+ },
+ {
+  "id": "inc-2026-1230-008",
+  "title": "금융보안원, 2026 FSI AI 레드팀 보고서 발간…23개 AI 서비스 점검",
+  "category": "TCH",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "파이낸셜경제",
+  "sourceUrl": "https://www.fnewstv.com/news/newsview.php?ncode=1065569882538203",
+  "date": "2026-12-29",
+  "summary": "금융보안원은 12월 29일 금융회사 AI 서비스 레드티밍 결과를 담은 2026 FSI AI RED TEAM REPORT를 발간했다. 점검 규모는 19개 기관 23개 서비스로 전년(5개 기관 5개 서비스)의 약 4배이며, 대부분 서비스가 일반적인 AI 공격에 효과적으로 대응했고 경영진이 AI 보안을 주요 리스크로 인식한 기관일수록 대응 체계가 충분했다.",
+  "tags": [
+   "ai-security",
+   "red-team",
+   "finance",
+   "korea"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.fss.or.kr/fss/main/main.do?menuNo=200000"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "E"
+ },
+ {
+  "id": "inc-2026-1230-007",
+  "title": "AT&T, 2024년 정보유출 관련 43개 주 법무장관과 5,900만 달러 합의",
+  "category": "REG",
+  "severity": "medium",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.04,
+  "source": "Reuters (via The Daily Record)",
+  "sourceUrl": "https://thedailyrecord.com/2026/12/29/att-settlement-with-md-over-data-breaches",
+  "date": "2026-12-29",
+  "summary": "AT&T가 2019~2020년 7천만 건 이상 기록(사회보장번호 약 3,900만 건) 유출과 2024년 4월 서드파티 클라우드 계정 탈취로 통화·문자 기록이 유출된 두 건의 침해와 관련해 43개 주 법무장관단과 5,900만 달러 합의에 도달했다(뉴욕주 법무장관 보도자료, 2026-12-17). 합의에는 정보보안 프로그램, 사고 대응·통지, 데이터 유출 방지, 로깅, 벤더 관리 강화 의무가 포함된다.",
+  "tags": [
+   "telecom",
+   "data-breach",
+   "regulation",
+   "settlement"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 10,
+   "scale": 15,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.thestar.com.my/tech/tech-news/2026/12/18/att-pays-59-million-to-settle-state-lawsuits-over-data-breaches",
+   "https://engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches",
+   "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-59-million-att-failing-protect-customers-two"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "E"
+ },
+ {
+  "id": "inc-2026-1230-006",
+  "title": "KISA, MongoDB Ops Manager 취약점(CVE-2026-155101) 업데이트 권고",
+  "category": "VUL",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "KISA 보호나라",
+  "sourceUrl": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73346",
+  "date": "2026-12-29",
+  "summary": "KISA는 12월 29일 MongoDB Ops Manager의 대소문자 처리 부적절(Improper Handling of Case Sensitivity) 취약점 CVE-2026-155101에 대한 보안 업데이트를 권고했다. 영향 버전은 9.0.0 이상 9.0.3 미만, 8.0.0 이상 8.0.29 미만이며 각각 9.0.3, 8.0.29 이상으로 올려야 한다. 공지에는 악용 정황과 CVSS가 명시되지 않았다.",
+  "tags": [
+   "mongodb",
+   "kisa",
+   "vulnerability",
+   "database"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 5,
+   "technical": 5,
+   "scale": 3,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-155101"
+  ],
+  "cves": [
+   "CVE-2026-155101"
+  ],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourceGrade": "A",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1230-005",
+  "title": "CISA, GLPI·CAREL boss 등 악용 취약점 4건 KEV 등재",
+  "category": "VUL",
+  "severity": "medium",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 38.9,
+  "lng": -77.04,
+  "source": "CISA",
+  "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+  "date": "2026-12-29",
+  "summary": "CISA는 GLPI와 GenericObject 플러그인, CAREL boss 감독 시스템의 약한 자격증명, Validator.nu 결함 4건을 악용 증거에 따라 KEV에 추가했다.",
+  "tags": [
+   "kev",
+   "exploited",
+   "ics"
+  ],
+  "score": 51,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 3,
+   "domestic": 3
+  },
+  "crossCheckUrls": [],
+  "cves": [
+   "CVE-2020-15175",
+   "CVE-2026-52728",
+   "CVE-2026-149358",
+   "CVE-2026-161211"
+  ],
+  "trust": 90,
+  "sourceTier": "T1",
+  "kev": true,
+  "sourceGrade": "A",
+  "cveUnverified": [
+   "CVE-2026-149358"
+  ]
+ },
+ {
+  "id": "inc-2026-1230-004",
+  "title": "보다폰 UK, 사이버 공격으로 고객 2.5만 명 은행 정보 노출",
+  "category": "INC",
+  "severity": "high",
+  "country": "GB",
+  "countryName": "영국",
+  "region": "Europe",
+  "lat": 51.5,
+  "lng": -0.12,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
+  "date": "2026-12-27",
+  "summary": "보다폰은 12월 22일 무단 접근을 확인하고 시스템을 차단했으며 2만5천 명 미만의 UK 고객에게 이메일, 계좌번호·분류코드, 부분 카드정보 노출 가능성을 통지했다. 통신 서비스는 영향이 없었다.",
+  "tags": [
+   "telecom",
+   "data-breach"
+  ],
+  "score": 56,
+  "scoreFactors": {
+   "target": 30,
+   "exploit": 5,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://securityaffairs.com/206666/data-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1230-003",
+  "title": "KISA, Webmin PAM 로그인 우회(CVE-2026-156569, CVSS 9.8) 업데이트 권고",
+  "category": "VUL",
+  "severity": "high",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "KISA 보호나라",
+  "sourceUrl": "https://www.boho.or.kr/",
+  "date": "2026-12-29",
+  "summary": "KISA는 12월 29일 Webmin 제품 보안 업데이트를 권고했다. Webmin 2.680 이하에서 전체 PAM 대화 로그인을 쓰면 비인증 공격자가 실패한 인증을 성공으로 위조해 root 세션과 OS 명령 실행을 얻을 수 있으며(CVSS 9.8) 공개 익스플로잇이 있다. 해당 옵션은 기본 비활성이며, 미패치 시 10000/tcp 접근 제한이 완화책이다.",
+  "tags": [
+   "authentication-bypass",
+   "webmin",
+   "kisa",
+   "vulnerability"
+  ],
+  "score": 63,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 15,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://nsfocusglobal.com/webmin-authentication-bypass-vulnerability-cve-2026-156569/",
+   "https://notcve.org/cve/CVE-2026-156569"
+  ],
+  "cves": [
+   "CVE-2026-156569"
+  ],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1230-002",
+  "title": "법무부 K-ETA·비자포털·하이코리아 해킹, 개인정보 39.8만 건 유출 추정",
+  "category": "INC",
+  "severity": "high",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "뉴스핌",
+  "sourceUrl": "https://www.newspim.com/news/view/20261229001154",
+  "date": "2026-12-29",
+  "summary": "법무부는 12월 13일 K-ETA, 14일 비자포털, 19일 하이코리아가 보안 취약점을 노린 공격을 받아 약 39만 8천 건(K-ETA 1.2만, 비자 신청 35.2만, 체류정보 3.4만)이 유출된 것으로 추정된다고 밝혔다. 유출 항목에는 성명·생년월일·국적·여권번호·연락처가 포함됐다. 조회 서비스를 중단하고 개인정보위·경찰 조사에 협조 중이며 최종 규모는 조사로 확정된다.",
+  "tags": [
+   "data-breach",
+   "government",
+   "korea",
+   "passport"
+  ],
+  "score": 70,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 15,
+   "technical": 12,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://moj.go.kr/bbs/moj/183/613244/artclView.do",
+   "https://www.koreajoongangdaily.com/korea/koreas-online-travel-authorization-breach-may-have-exposed-data-of-12000-foreigners/13022832"
+  ],
+  "cves": [],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1230-001",
+  "title": "관세청 여행자 세관신고 웹 AI 해킹…86만 명 정보 노출 추정",
+  "category": "INC",
+  "severity": "high",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "이투데이",
+  "sourceUrl": "https://www.etoday.co.kr/news/view/2665981",
+  "date": "2026-12-29",
+  "summary": "관세청은 12월 22일 여행자 휴대품 세관신고 웹에서 AI 활용 해킹으로 보이는 비정상 접근을 확인해 차단했으며, 약 86만 명의 성명·생년월일·여권번호 앞 3자리 등이 노출된 것으로 추정된다고 밝혔다. 연말 아시아 해킹 보도에서 연세대 사고와 함께 재조명됐다.",
+  "tags": [
+   "data-breach",
+   "ai-attack",
+   "government",
+   "korea"
+  ],
+  "score": 74,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 15,
+   "technical": 12,
+   "scale": 12,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.mt.co.kr/society/2026/12/25/2026122515053532895",
+   "https://zdnet.co.kr/view?no=20261225215652"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "E"
+ }
+]
