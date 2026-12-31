@@ -1,0 +1,536 @@
+[
+ {
+  "id": "inc-2026-1231-014",
+  "title": "네덜란드 오디도, 연초 해킹 이후 레드팀 훈련 확대·고객정보 수집 축소 계획",
+  "category": "TEL",
+  "severity": "low",
+  "country": "NL",
+  "countryName": "네덜란드",
+  "region": "Europe",
+  "lat": 52.37,
+  "lng": 4.9,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/odido-expands-security-tests-since-hacking-incident--1592962",
+  "date": "2026-12-28",
+  "summary": "네덜란드 이통사 오디도의 티샤 판 라메런 CEO가 파이낸시엘 다흐블라트 인터뷰에서 올해 초 발생한 데이터 유출 이후 자체 보안에 대한 레드팀 테스트를 늘리고 고객으로부터 수집하는 데이터를 줄이겠다고 밝혔다. 기업은 '사이버전'에 대비해야 한다고 강조하면서도 해당 표현의 남용은 경계했다.",
+  "tags": [
+   "telecom",
+   "data-breach",
+   "red-team",
+   "netherlands"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.telecompaper.com/nieuws/odido-breidt-beveiligingstests-uit-na-datalek--1592957"
+  ],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1231-013",
+  "title": "O2 체코, 2026년 사이버 위협 56억 건 차단…스푸핑 통화 1,670만 건",
+  "category": "TCH",
+  "severity": "low",
+  "country": "CZ",
+  "countryName": "체코",
+  "region": "Europe",
+  "lat": 50.08,
+  "lng": 14.44,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/o2-czechia-blocks-56-bln-cyber-threats-in-2026--1593132",
+  "date": "2026-12-30",
+  "summary": "체코 통신사 O2 체코의 보안 서비스가 2026년 한 해 56억 건의 사이버 위협을 차단했다고 밝혔다. 위조 발신 통화 1,670만 건과 사기성 인터넷 도메인 2만 개도 차단했다.",
+  "tags": [
+   "telecom",
+   "fraud",
+   "spoofing",
+   "network-security"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1231-012",
+  "title": "아르디안, 리버티글로벌·텔레넷 보유 벨기에 광통신 와이어 지분 56.8% 7.11억 유로 인수",
+  "category": "MKT",
+  "severity": "low",
+  "country": "BE",
+  "countryName": "벨기에",
+  "region": "Europe",
+  "lat": 50.85,
+  "lng": 4.35,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/ardian-buys-57-of-belgian-fibre-operator-wyre-for-eur-711-mln--1593059",
+  "date": "2026-12-30",
+  "summary": "프랑스 인프라 투자사 아르디안이 리버티글로벌과 텔레넷으로부터 벨기에 망사업자 와이어 지분 56.8%를 7억 1,100만 유로에 인수한다. 케이블망을 FTTP로 전환해 플랑드르와 브뤼셀 일부에 기가비트 광대역을 공급할 계획이며, 플루비우스는 33.2% 지분을 유지한다.",
+  "tags": [
+   "telecom",
+   "m-and-a",
+   "fiber",
+   "infrastructure"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1231-011",
+  "title": "화웨이, 2026년 매출 1조 위안 초과 전망…2025년 매출 8,809억 위안",
+  "category": "MKT",
+  "severity": "low",
+  "country": "CN",
+  "countryName": "중국",
+  "region": "Asia",
+  "lat": 22.54,
+  "lng": 114.06,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/huawei-expects-record-sales-of-over-cny-1-trillion-in-2026--1593145",
+  "date": "2026-12-30",
+  "summary": "화웨이 에릭 쉬 순환회장이 신년사에서 2026년 매출이 사상 최대인 1조 위안을 넘을 것으로 전망했다. 2025년 매출은 8,809억 위안이며 5G 네트워크 장비와 서버·전력 시스템 확장이 성장 동력이다.",
+  "tags": [
+   "telecom",
+   "huawei",
+   "5g",
+   "vendor"
+  ],
+  "score": 31,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 8
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1231-010",
+  "title": "금융위, 금융권 양자내성암호(PQC) 전환 간담회…공동 인프라부터 우선 전환",
+  "category": "REG",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "금융위원회",
+  "sourceUrl": "https://www.fsc.go.kr/no010101/88474",
+  "date": "2026-12-28",
+  "summary": "금융위원회는 12월 28일 금융권 PQC 전환 간담회를 열고 전자금융공동망 등 공동 인프라와 대형사 핵심 시스템(인터넷뱅킹·카드결제)부터 우선 전환하기로 했다. 대형사는 전환계획을 금감원에 제출하고, 2027년 1월 민관 협의체를 구성해 연내 로드맵과 가이드라인을 마련하며 가상자산사업자 내부 시스템은 2027년 4분기부터 전환을 시작한다.",
+  "tags": [
+   "post-quantum",
+   "regulation",
+   "finance",
+   "crypto-agility"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.fsc.go.kr/no010101/88474"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1231-009",
+  "title": "과기정통부 등 5개 부처, 공공분야 AI에이전트 전화상담 긴급 가이드라인 마련",
+  "category": "REG",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "과학기술정보통신부",
+  "sourceUrl": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188168",
+  "date": "2026-12-30",
+  "summary": "과기정통부는 행안부·개인정보위·고용부·중기부와 함께 AI에이전트가 공공기관에 거는 전화상담 대응 기준을 마련했다. 본인확인이 필요한 상담은 답변하지 않고, AI임을 밝히지 않거나 같은 용건으로 3회 이상 반복·장시간 전화하면 상담사가 종료할 수 있다. 주간 AI에이전트 이용자가 10월 약 2.3만 명에서 12월 약 117만 명으로 늘어 개인정보 유출과 상담 부담이 커진 점이 배경이며, 내년 1월 초까지 배포·시행한다.",
+  "tags": [
+   "ai-agent",
+   "regulation",
+   "privacy",
+   "korea"
+  ],
+  "score": 38,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011953",
+   "https://biz.heraldcorp.com/article/10983843",
+   "https://m.sedaily.com/article/20132597"
+  ],
+  "cves": [],
+  "trust": 85,
+  "sourceTier": "T1",
+  "sourcePending": true,
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2026-1231-008",
+  "title": "아파치재단, 공개 Syncope 데모 통해 내부시스템·백업·자격증명 침해",
+  "category": "INC",
+  "severity": "medium",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 39.0,
+  "lng": -77.0,
+  "source": "BleepingComputer",
+  "sourceUrl": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+  "date": "2026-12-30",
+  "summary": "아파치소프트웨어재단(ASF)이 12월 8일 확인한 침입을 공개했다. 관리자 자격증명이 노출된 공개 Apache Syncope 데모의 ConnId CMD 커넥터 결함(CVE-2026-149407)으로 내부 시스템·백업·저장 자격증명에 접근당했으며, 재단은 자격증명을 교체하고 소스코드·릴리스 영향 증거는 없다고 밝혔다. 수정 버전은 4.1.5·4.2.0이다.",
+  "tags": [
+   "supply-chain",
+   "data-breach",
+   "credential-theft",
+   "open-source"
+  ],
+  "score": 51,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 3,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+  ],
+  "cves": [
+   "CVE-2026-149407"
+  ],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1231-007",
+  "title": "레드햇 앤서블 갤럭시 침해, 제로데이로 API·GitHub 토큰 노출",
+  "category": "INC",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 35.78,
+  "lng": -78.64,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+  "date": "2026-12-29",
+  "summary": "보안업체 Lava는 12월 7일 앤서블 갤럭시 수집물 임포트 워커의 제로데이로 운영 인프라가 침해됐다고 12월 26일 레드햇에 알렸다. 로그에 갤럭시 API 토큰 31개, GitHub 토큰 62개, DB 비밀번호와 AWS 키가 노출됐고 레드햇은 레지스트리를 오프라인 전환하고 자격증명을 교체했다. 12월 7일 이후 내려받은 컬렉션의 무결성 점검이 필요하다.",
+  "tags": [
+   "supply-chain",
+   "zero-day",
+   "credential-theft",
+   "open-source"
+  ],
+  "score": 58,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 12,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2026-1231-006",
+  "title": "토스, 美 보안업체 나이트폴 해킹 여파로 임직원 4,507명 정보 유출",
+  "category": "INC",
+  "severity": "high",
+  "country": "KR",
+  "countryName": "한국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "전자신문",
+  "sourceUrl": "https://www.etnews.com/20261227000138",
+  "date": "2026-12-27",
+  "summary": "토스는 미국 DLP 업체 나이트폴이 해킹되며 토스에 부여된 접근 키가 탈취돼, 사내 업무 도구에서 계열사·제휴사 임직원 4,507명의 이름·이메일 등이 조회·내려받기됐다고 공지했다. 토스 앱과 금융서비스 시스템 침해 정황은 아직 없으며, 개인정보위·KISA에 신고했다.",
+  "tags": [
+   "supply-chain",
+   "data-breach",
+   "fintech",
+   "credential-theft"
+  ],
+  "score": 63,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 15,
+   "technical": 10,
+   "scale": 3,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.hankyung.com/article/202612273869i",
+   "https://zdnet.co.kr/view?no=20261227204816",
+   "https://www.newsis.com/view/NISX20261227_0003924805"
+  ],
+  "cves": [],
+  "trust": 90,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1231-005",
+  "title": "시트릭스 엔드포인트 매니지먼트 클라우드 침해, 고객 자격증명 전체 노출 간주",
+  "category": "INC",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 26.1,
+  "lng": -80.1,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+  "date": "2026-12-29",
+  "summary": "공격자가 12월 24일 Apache Axis 1.x의 알려진 원격코드실행 결함(CVE-2026-90436, CISA KEV 등재)으로 Citrix Endpoint Management 클라우드 서버를 침해해 고객 DB·백업·서비스 자격증명에 접근했다. 이름·연락처·단말 위치이력·디렉터리/게이트웨이 설정과 인증 비밀값이 노출됐고 Citrix는 암호화 값 포함 모든 저장 자격증명을 노출된 것으로 간주한다. 피해 고객 수는 미공개다.",
+  "tags": [
+   "data-breach",
+   "credential-theft",
+   "cloud",
+   "mdm"
+  ],
+  "score": 66,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 8
+  },
+  "crossCheckUrls": [
+   "https://support.citrix.com/external/article/CTX697472"
+  ],
+  "cves": [
+   "CVE-2026-90436"
+  ],
+  "trust": 105,
+  "sourceTier": "T1",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1231-004",
+  "title": "페이퍼컷 NG/MF 결함 4건 KEV 등재, AI 보조 연쇄 공격으로 RCE",
+  "category": "VUL",
+  "severity": "high",
+  "country": "AU",
+  "countryName": "호주",
+  "region": "Oceania",
+  "lat": -37.81,
+  "lng": 144.96,
+  "source": "CISA KEV",
+  "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+  "date": "2026-12-30",
+  "summary": "CISA가 12월 30일 페이퍼컷 NG/MF 결함 4건(CVE-2026-160619 역직렬화 RCE 등)을 KEV에 등재했다. 페이퍼컷은 공격자가 최대 4개 취약점을 연쇄해 원격 코드 실행을 얻었다고 밝혔으며 26.0.8 또는 25.0.15로 업데이트해야 한다. 인터넷 노출 서버는 우선 차단과 침해 점검이 권고된다.",
+  "tags": [
+   "kev",
+   "print-management",
+   "rce",
+   "ai-assisted-attack"
+  ],
+  "score": 66,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 8
+  },
+  "crossCheckUrls": [
+   "https://windowsforum.com/news/cisa-adds-eight-exploited-trellix-papercut-and-vmware-vcenter-flaws-to-kev-catalog.459209/",
+   "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+   "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+  ],
+  "cves": [
+   "CVE-2026-94182",
+   "CVE-2026-160616",
+   "CVE-2026-160618",
+   "CVE-2026-160619"
+  ],
+  "trust": 105,
+  "sourceTier": "T1",
+  "kev": true,
+  "sourceGrade": "A",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1231-003",
+  "title": "CU스쿨 서버 침입, 점주·근무자 4만8,469명 정보 유출",
+  "category": "INC",
+  "severity": "high",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "source": "ZDNet Korea",
+  "sourceUrl": "https://zdnet.co.kr/view?no=20261228143215",
+  "date": "2026-12-28",
+  "summary": "BGF리테일은 12월 28일 점포 관리 앱 CU스쿨 서버에 외부인이 침입해 점주 3만3,122명, 근무자 1만5,317명, 교육 관리자 30명 등 4만8,469명의 정보를 빼내거나 조회했다고 밝혔다. 이름·휴대전화번호·점포 정보와 일부 근무자의 급여액이 노출됐고 1,690건은 마스킹되지 않았다. 앱 운영사 위솝이 12월 22일경 인지해 서비스를 중단하고 관계기관에 신고했으며, 이달 초 고객센터 유출에 이은 두 번째 사고다.",
+  "tags": [
+   "data-breach",
+   "supply-chain",
+   "retail",
+   "korea"
+  ],
+  "score": 68,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 15,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://www.newsis.com/view/NISX20261228_0003925517",
+   "https://www.koreancenter.or.kr/news/articleView.html?idxno=1459948"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2026-1231-002",
+  "title": "VMware vCenter sendmail 명령 주입 CVE-2026-149566, CISA KEV 등재",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.39,
+  "lng": -122.14,
+  "source": "Broadcom/CISA KEV",
+  "sourceUrl": "https://windowsforum.com/news/cisa-adds-eight-exploited-trellix-papercut-and-vmware-vcenter-flaws-to-kev-catalog.459209/",
+  "date": "2026-12-30",
+  "summary": "CISA가 12월 30일 브로드컴 VMware vCenter의 sendmail 워크플로 OS 명령 주입(CVE-2026-149566, CVSS 7.2)을 KEV에 등재했다. 관리자 권한과 네트워크 접근이 필요하며 VMSA-2026-0012의 8.0 U3n, 9.0.2.0400 등으로 수정된다. 텔코 클라우드 플랫폼 등 vCenter 번들 제품도 영향권이며 연방 조치 기한은 1월 2일이다.",
+  "tags": [
+   "kev",
+   "vmware",
+   "vcenter",
+   "command-injection",
+   "telecom"
+  ],
+  "score": 73,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 10
+  },
+  "crossCheckUrls": [
+   "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html?hl=en_GB"
+  ],
+  "cves": [
+   "CVE-2026-149566"
+  ],
+  "trust": 80,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "E",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2026-1231-001",
+  "title": "싱가포르 AI 지원 추정 침해 연쇄: 싱가포르 폴스 50만 명·메이뱅크 부정이체",
+  "category": "INC",
+  "severity": "critical",
+  "country": "SG",
+  "countryName": "싱가포르",
+  "region": "Asia",
+  "lat": 1.35,
+  "lng": 103.82,
+  "source": "The Record",
+  "sourceUrl": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+  "date": "2026-12-30",
+  "summary": "12월 22일 이후 싱가포르 국영복권(약 50만 명 고객 인증시스템), 창이공항(여권정보 약 170만 명), NHG Health(110만 명), 메이뱅크(약 22.7만 달러 부정이체) 등이 잇따라 침해를 공개했고, 당국은 AI 지원 가능성을 밝혔다. 12월 30일에는 HIV 검사 비영리단체 AfA가 금전 요구를 공개했다. CSA는 국가 사이버 위협 경보를 상향한 상태다.",
+  "tags": [
+   "data-breach",
+   "ai-attack",
+   "critical-infrastructure",
+   "healthcare"
+  ],
+  "score": 83,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 15,
+   "domestic": 8
+  },
+  "followUpOf": "inc-2026-1224-011",
+  "crossCheckUrls": [
+   "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ }
+]
