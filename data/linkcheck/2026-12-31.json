@@ -1,0 +1,313 @@
+{
+ "date": "2026-12-31",
+ "checkedAt": "2026-12-31T00:36:02+00:00",
+ "summary": {
+  "checked": 30,
+  "flagged": 0,
+  "blocked": 0,
+  "dead": 0,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://www.telecompaper.com/news/odido-expands-security-tests-since-hacking-incident--1592962",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "Odido expands security tests since hacking incident - Telecompaper",
+   "flags": [],
+   "ms": 1617,
+   "id": "inc-2026-1231-014",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecompaper.com/nieuws/odido-breidt-beveiligingstests-uit-na-datalek--1592957",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "Odido breidt beveiligingstests uit na datalek - Telecompaper",
+   "flags": [],
+   "ms": 2528,
+   "id": "inc-2026-1231-014",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecompaper.com/news/o2-czechia-blocks-56-bln-cyber-threats-in-2026--1593132",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "O2 Czechia blocks 5.6 bln cyber threats in 2026 - Telecompaper",
+   "flags": [],
+   "ms": 1473,
+   "id": "inc-2026-1231-013",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecompaper.com/news/ardian-buys-57-of-belgian-fibre-operator-wyre-for-eur-711-mln--1593059",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "Ardian buys 57% of Belgian fibre operator Wyre for EUR 711 mln - Telecompaper",
+   "flags": [],
+   "ms": 1128,
+   "id": "inc-2026-1231-012",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecompaper.com/news/huawei-expects-record-sales-of-over-cny-1-trillion-in-2026--1593145",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "Huawei expects record sales of over CNY 1 trillion in 2026 - Telecompaper",
+   "flags": [],
+   "ms": 1768,
+   "id": "inc-2026-1231-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.fsc.go.kr/no010101/88474",
+   "status": 200,
+   "finalHost": "www.fsc.go.kr",
+   "title": "보도자료 - 위원회 소식 - 알림마당 - 금융위원회",
+   "flags": [],
+   "ms": 2001,
+   "id": "inc-2026-1231-010",
+   "domainAgeDays": 10412
+  },
+  {
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188168",
+   "status": 200,
+   "finalHost": "www.msit.go.kr",
+   "title": "공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련 - 과학기술정보통신부",
+   "flags": [],
+   "ms": 1457,
+   "id": "inc-2026-1231-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011953",
+   "status": 200,
+   "finalHost": "www.asiatoday.co.kr",
+   "title": "AI가 건 상담전화, 상담사가 끊을 수 있다…정부 가이드라인 마련 - 아시아투데이",
+   "flags": [],
+   "ms": 1890,
+   "id": "inc-2026-1231-009",
+   "domainAgeDays": 7841
+  },
+  {
+   "url": "https://biz.heraldcorp.com/article/10983843",
+   "status": 200,
+   "finalHost": "biz.heraldcorp.com",
+   "title": "“같은 질문 세 번 하면 끊어도 됩니다”…정부, AI 민원전화 제동 - 헤럴드경제",
+   "flags": [],
+   "ms": 1681,
+   "id": "inc-2026-1231-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://m.sedaily.com/article/20132597",
+   "status": 200,
+   "finalHost": "m.sedaily.com",
+   "title": "공공기관 상담사, AI 전화 끊을 수 있다…반복·장시간 통화 제한 | 서울경제",
+   "flags": [],
+   "ms": 1687,
+   "id": "inc-2026-1231-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "flags": [],
+   "ms": 268,
+   "id": "inc-2026-1231-008",
+   "domainAgeDays": 8374
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "flags": [],
+   "ms": 107,
+   "id": "inc-2026-1231-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Red Hat Investigating Ansible Galaxy Hack - SecurityWeek",
+   "flags": [],
+   "ms": 184,
+   "id": "inc-2026-1231-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Red Hat takes Ansible Galaxy offline following security breach",
+   "flags": [],
+   "ms": 354,
+   "id": "inc-2026-1231-007",
+   "domainAgeDays": 8374
+  },
+  {
+   "url": "https://www.etnews.com/20261227000138",
+   "status": 200,
+   "finalHost": "www.etnews.com",
+   "title": "토스, 외부 보안업체 해킹에 임직원 4507명 개인정보 유출 - 전자신문",
+   "flags": [],
+   "ms": 882,
+   "id": "inc-2026-1231-006",
+   "domainAgeDays": 10153
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612273869i",
+   "status": 200,
+   "finalHost": "www.hankyung.com",
+   "title": "토스, 임직원 4500여명 정보 유출…보안 맡은 美 업체가 털렸다 | 한국경제",
+   "flags": [],
+   "ms": 939,
+   "id": "inc-2026-1231-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://zdnet.co.kr/view?no=20261227204816",
+   "status": 200,
+   "finalHost": "zdnet.co.kr",
+   "title": "토스 '2차 해킹' 피해…임직원·제휴사 4507명 개인정보 유출 - ZDNet korea",
+   "flags": [],
+   "ms": 2889,
+   "id": "inc-2026-1231-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261227_0003924805",
+   "status": 200,
+   "finalHost": "www.newsis.com",
+   "title": "보안 솔루션 업체 해킹에 토스도 &#039;불똥&#039;…임직원 개인정보 유출 :: 공감언론 뉴시스 ::",
+   "flags": [],
+   "ms": 443,
+   "id": "inc-2026-1231-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability - SecurityWeek",
+   "flags": [],
+   "ms": 118,
+   "id": "inc-2026-1231-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://support.citrix.com/external/article/CTX697472",
+   "status": 200,
+   "finalHost": "support.citrix.com",
+   "title": "Citrix Security Advisory for Impact of CVE-2026-90436 on Citrix Endpoint Management - XenMobile Serv",
+   "flags": [],
+   "ms": 517,
+   "id": "inc-2026-1231-005",
+   "domainAgeDays": 11849
+  },
+  {
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+   "status": 200,
+   "finalHost": "www.cisa.gov",
+   "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog | CISA",
+   "flags": [],
+   "ms": 184,
+   "id": "inc-2026-1231-004",
+   "domainAgeDays": 2946
+  },
+  {
+   "url": "https://windowsforum.com/news/cisa-adds-eight-exploited-trellix-papercut-and-vmware-vcenter-flaws-to-kev-catalog.459209/",
+   "status": 200,
+   "finalHost": "windowsforum.com",
+   "title": "CISA Adds Eight Exploited Trellix, PaperCut and VMware vCenter Flaws to KEV Catalog",
+   "flags": [],
+   "ms": 136,
+   "id": "inc-2026-1231-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+   "status": 200,
+   "finalHost": "www.papercut.com",
+   "title": "PaperCut NG/MF Security Bulletin (29 Dec 2026) | PaperCut",
+   "flags": [],
+   "ms": 269,
+   "id": "inc-2026-1231-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks - SecurityWeek",
+   "flags": [],
+   "ms": 123,
+   "id": "inc-2026-1231-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://zdnet.co.kr/view?no=20261228143215",
+   "status": 200,
+   "finalHost": "zdnet.co.kr",
+   "title": "CU, 점주·근무자 4만 8000여명 개인정보 유출 - ZDNet korea",
+   "flags": [],
+   "ms": 3494,
+   "id": "inc-2026-1231-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261228_0003925517",
+   "status": 200,
+   "finalHost": "www.newsis.com",
+   "title": "CU 점포 관리 앱서 점주·근무자 개인정보 유출…이달 들어 두 번째 :: 공감언론 뉴시스 ::",
+   "flags": [],
+   "ms": 387,
+   "id": "inc-2026-1231-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1459948",
+   "status": 200,
+   "finalHost": "www.koreancenter.or.kr",
+   "title": "연합뉴스 한민족센터",
+   "flags": [],
+   "ms": 2094,
+   "id": "inc-2026-1231-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html?hl=en_GB",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "flags": [],
+   "ms": 252,
+   "id": "inc-2026-1231-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+   "status": 200,
+   "finalHost": "therecord.media",
+   "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand | The",
+   "flags": [],
+   "ms": 251,
+   "id": "inc-2026-1231-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "status": 200,
+   "finalHost": "www.bleepingcomputer.com",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "flags": [],
+   "ms": 331,
+   "id": "inc-2026-1231-001",
+   "domainAgeDays": 8374
+  }
+ ]
+}
