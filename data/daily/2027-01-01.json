@@ -1,0 +1,448 @@
+[
+ {
+  "id": "inc-2027-0101-012",
+  "title": "러시아 MTS, 마가단·보로네시·쿠르스크 5G 상용망 개통",
+  "category": "TEL",
+  "severity": "low",
+  "country": "RU",
+  "countryName": "러시아",
+  "region": "Europe",
+  "lat": 59.56,
+  "lng": 150.8,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/mts-launches-5g-in-magadan-voronezh-kursk--1593141",
+  "date": "2026-12-30",
+  "summary": "러시아 통신사 MTS가 마가단에서 2.6GHz 대역으로 5G 망을 개통했으며 도시 일부 지구에서 이용할 수 있다. 제목상 보로네시와 쿠르스크도 포함된다.",
+  "tags": [
+   "telecom",
+   "5g",
+   "russia"
+  ],
+  "score": 21,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2027-0101-011",
+  "title": "러시아 T-테크놀로지스, IT인프라 업체 셀렉텔 지분 58% 464억 루블에 인수",
+  "category": "MKT",
+  "severity": "low",
+  "country": "RU",
+  "countryName": "러시아",
+  "region": "Europe",
+  "lat": 55.75,
+  "lng": 37.62,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/t-technologies-acquires-58-stake-in-selectel--1593167",
+  "date": "2026-12-31",
+  "summary": "러시아 T-테크놀로지스 그룹이 러시아 최대급 IT 인프라 사업자 셀렉텔의 지분 58%를 464억 루블에 인수한다고 밝혔다. 이는 기업가치 약 800억 루블에 해당한다.",
+  "tags": [
+   "telecom",
+   "m-and-a",
+   "data-centre",
+   "russia"
+  ],
+  "score": 21,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2027-0101-010",
+  "title": "스페이스X 스타링크 단말 원격 루트 탈취 체인 공개, 패치 완료",
+  "category": "TCH",
+  "severity": "low",
+  "country": "AT",
+  "countryName": "오스트리아",
+  "region": "Europe",
+  "lat": 48.2,
+  "lng": 16.4,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+  "date": "2026-12-31",
+  "summary": "빈 공과대 학생 2명이 취약점 2건을 연쇄해 로컬 네트워크 접근만으로 스타링크 단말의 루트 권한을 얻는 방법을 카오스 통신 콩그레스에서 공개했다. 스페이스X는 3월 제보 당일 패치했고 10만 달러 포상금을 지급했다.",
+  "tags": [
+   "satellite",
+   "starlink",
+   "vulnerability-research"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 0,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2027-0101-009",
+  "title": "보다폰 독일, 2026년 망 구축 1만1,700건 완료…신규 기지국 1,150곳",
+  "category": "TEL",
+  "severity": "low",
+  "country": "DE",
+  "countryName": "독일",
+  "region": "Europe",
+  "lat": 51.2,
+  "lng": 6.8,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/vodafone-germany-completes-more-than-11700-construction-projects-in-2026-to-expand-networks--1592999",
+  "date": "2026-12-28",
+  "summary": "보다폰 독일은 2026년 망 구축 사업 1만1,700건 이상을 완료했다고 밝혔다. 모바일망 강화가 9,600건, 가구 73만 곳의 인터넷 개선이 2,100건이며 신규 기지국 1,150곳과 260개 지자체 최초 커버리지를 제공했다.",
+  "tags": [
+   "telecom",
+   "network-expansion",
+   "germany"
+  ],
+  "score": 26,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2027-0101-008",
+  "title": "몰타 통신사 GO, 은행 사이버 위협 장애에 12월 연체료 면제",
+  "category": "TEL",
+  "severity": "low",
+  "country": "MT",
+  "countryName": "몰타",
+  "region": "Europe",
+  "lat": 35.9,
+  "lng": 14.5,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/go-waives-late-payment-fees-after-maltese-banks-suspend-services-on-cyber-threats--1593181",
+  "date": "2026-12-31",
+  "summary": "몰타 통신사 GO가 12월 24일부터 사이버 위협으로 주요 은행 전자금융이 중단된 여파로 고객 연체료를 면제한다. 은행들은 보호 강화 작업을 진행 중이다.",
+  "tags": [
+   "telecom",
+   "cyber-threat",
+   "banking",
+   "malta"
+  ],
+  "score": 31,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 5,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.maltatoday.com.mt/news/national/146578/government_agencies_private_companies_announce_measures_to_tackle_banking_disruptions"
+  ],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2027-0101-007",
+  "title": "텔리아 스웨덴, 2026년 의심 사기 통화 3,430만 건 차단(전년비 63% 감소)",
+  "category": "TEL",
+  "severity": "low",
+  "country": "SE",
+  "countryName": "스웨덴",
+  "region": "Europe",
+  "lat": 59.3,
+  "lng": 18.1,
+  "source": "Telecompaper",
+  "sourceUrl": "https://www.telecompaper.com/news/telia-sweden-blocks-63-fewer-scam-calls-in-2026--1593199",
+  "date": "2026-12-31",
+  "summary": "텔리아 스웨덴이 2026년 의심 사기 통화 3,430만 건을 차단했으며 이는 2025년 대비 약 63% 감소한 수치다. 스푸핑 1,310만 건, 완기리·로보콜 2,120만 건이며 약 60%가 해외 번호였다.",
+  "tags": [
+   "telecom",
+   "spoofing",
+   "fraud",
+   "wangiri"
+  ],
+  "score": 33,
+  "scoreFactors": {
+   "target": 5,
+   "exploit": 5,
+   "technical": 5,
+   "scale": 15,
+   "domestic": 3
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [],
+  "cves": [],
+  "trust": 60,
+  "sourceTier": "T2",
+  "sourceGrade": "C"
+ },
+ {
+  "id": "inc-2027-0101-006",
+  "title": "금감원, 금융사 자체 탐지 해킹 정보 공유 '위협정보 공유 플랫폼' 시범운영",
+  "category": "TCH",
+  "severity": "low",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "www.etnews.com",
+  "sourceUrl": "https://www.etnews.com/20261229000163",
+  "date": "2026-12-29",
+  "summary": "금융감독원은 금융보안 통합관제시스템(FIRST)을 고도화해 금융사가 탐지한 공격 유형·대상·악용 취약점·공격자 IP·차단 방법을 전 금융권에 공유하는 플랫폼을 12월 30일부터 내년 1분기까지 시범운영한다. 자산 10조원 이상 금융사 49곳과 전자금융업자 3곳 등 52곳이 우선 참여하며 중소형 금융사도 정보를 받을 수 있다. 11월 5일 발표한 금융권 보안체계 혁신방안의 후속 조치다.",
+  "tags": [
+   "threat-intelligence",
+   "finance",
+   "regulation"
+  ],
+  "score": 33,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 0,
+   "scale": 8,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.etoday.co.kr/news/view/2666239",
+   "https://www.newsis.com/view/NISX20261229_0003927244"
+  ],
+  "cves": [],
+  "trust": 75,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2027-0101-005",
+  "title": "정보보호 공시 의무, 2027년 1월 1일부터 전체 상장사·ISMS 의무대상으로 확대",
+  "category": "REG",
+  "severity": "medium",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "m.korea.kr",
+  "sourceUrl": "https://m.korea.kr/multi/visualNewsView.do?newsId=148976536",
+  "date": "2026-11-26",
+  "summary": "개정 시행령에 따라 2027년 1월 1일부터 코스피·코스닥 전체 상장사(SPAC 제외)와 ISMS 인증 의무대상자가 정보보호 공시 의무를 진다. 소기업은 2029년부터이며 공시는 매년 6월 30일까지 투자·인력·인증·활동 4개 영역을 공개해야 한다.",
+  "tags": [
+   "regulation",
+   "disclosure",
+   "isms"
+  ],
+  "score": 40,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 0,
+   "technical": 0,
+   "scale": 15,
+   "domestic": 15
+  },
+  "nonThreat": true,
+  "crossCheckUrls": [
+   "https://www.lawtimes.co.kr/news/articleView.html?idxno=228727"
+  ],
+  "cves": [],
+  "trust": 70,
+  "sourceTier": "T1",
+  "sourceGrade": "A"
+ },
+ {
+  "id": "inc-2027-0101-004",
+  "title": "Rocket 터미널 에뮬레이터 웹 에디션 인증 누락 결함 악용, CISA KEV 등재",
+  "category": "VUL",
+  "severity": "medium",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 42.36,
+  "lng": -71.06,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+  "date": "2026-12-30",
+  "summary": "CISA는 12월 28일 Rocket Software RTE Web의 인증 누락(CVE-2026-155261, CVSS 6.9) 결함을 KEV에 추가했다. 비인증 공격자가 웹소켓을 프록시로 삼아 내부망 호스트에 TCP 연결을 열 수 있으며 Rocket이 12월 22일 악용 보고를 확인했다. 10.* 전 버전이 영향권이고 10.3.1.5에서 수정됐다.",
+  "tags": [
+   "kev",
+   "mainframe",
+   "missing-authentication",
+   "exploited-in-wild"
+  ],
+  "score": 51,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 5,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://cve.cat/CVE-2026-155261/",
+   "https://brandefense.io/knowledge-hub/vulnerabilities/cve-2026-155261/"
+  ],
+  "cves": [
+   "CVE-2026-155261"
+  ],
+  "trust": 80,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2027-0101-003",
+  "title": "카카오클라우드 관리자 계정 탈취, 고객 액세스키 유출 정황…정부 클라우드 4사 긴급 점검",
+  "category": "INC",
+  "severity": "high",
+  "country": "KR",
+  "countryName": "대한민국",
+  "region": "Asia",
+  "lat": 37.57,
+  "lng": 126.98,
+  "source": "www.etnews.com",
+  "sourceUrl": "https://www.etnews.com/20261229000363",
+  "date": "2026-12-29",
+  "summary": "카카오엔터프라이즈는 12월 24일 외부 공격자가 카카오클라우드 관리자 계정을 탈취했고, 이름·이메일·암호화 비밀번호와 일부 고객 액세스키·시크릿키가 유출된 정황이 있다고 12월 29일 밝혔다. KISA에 신고하고 공격 IP 차단과 자격증명 교체에 착수했으며, 피해 규모는 공개되지 않았다. 과기정통부는 NHN·KT·네이버·카카오 등 클라우드 사업자 CISO와 긴급 보안간담회를 열고 개별 면담으로 경위를 점검했다.",
+  "tags": [
+   "cloud",
+   "credential-theft",
+   "data-breach",
+   "supply-chain"
+  ],
+  "score": 58,
+  "scoreFactors": {
+   "target": 20,
+   "exploit": 5,
+   "technical": 10,
+   "scale": 8,
+   "domestic": 15
+  },
+  "crossCheckUrls": [
+   "https://zdnet.co.kr/view?no=20261229230440",
+   "https://www.mt.co.kr/tech/2026/12/30/2026122919380689111"
+  ],
+  "cves": [],
+  "trust": 90,
+  "sourceTier": "T2",
+  "sourcePending": true,
+  "sourceGrade": "D"
+ },
+ {
+  "id": "inc-2027-0101-002",
+  "title": "트렐릭스 HX 엔드포인트 보안 장비 제로데이 3건, CISA KEV 등재",
+  "category": "VUL",
+  "severity": "high",
+  "country": "US",
+  "countryName": "미국",
+  "region": "North America",
+  "lat": 37.4,
+  "lng": -121.9,
+  "source": "SecurityWeek",
+  "sourceUrl": "https://securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks",
+  "date": "2026-12-30",
+  "summary": "트렐릭스는 12월 5일 HX 어플라이언스 제로데이 악용을 확인했고, 인증 없이 명령 실행이 가능한 SSRF(CVE-2026-13403, CVSS v4 10.0)와 인증 우회 2건이 공개됐다. 네덜란드 NCSC와 ENISA가 악용을 확인했으며 CISA는 12월 30일 3건을 KEV에 추가했다.",
+  "tags": [
+   "zero-day",
+   "edr",
+   "kev",
+   "authentication-bypass"
+  ],
+  "score": 61,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+   "https://gbhackers.com/cisa-warns-vulnerabilities-in-vmware-trellix-and-papercut/"
+  ],
+  "cves": [
+   "CVE-2026-13403",
+   "CVE-2026-107105",
+   "CVE-2026-107101"
+  ],
+  "trust": 80,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ },
+ {
+  "id": "inc-2027-0101-001",
+  "title": "HaloPSA 제로데이 'Halo2Shell', 공개 다음 날 자체 호스팅 서버 악용 확인",
+  "category": "VUL",
+  "severity": "high",
+  "country": "GB",
+  "countryName": "영국",
+  "region": "Europe",
+  "lat": 51.51,
+  "lng": -0.13,
+  "source": "The Hacker News",
+  "sourceUrl": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+  "date": "2026-12-29",
+  "summary": "연구자가 12월 27일 공개한 HaloPSA 인증 없는 원격 코드 실행 체인(Halo2Shell)이 공개 직후 패치되지 않은 자체 호스팅 인스턴스에서 악용됐다고 Halo가 확인했다. 호스팅 인스턴스는 패치됐고 2.250.115 또는 2.264.9 업데이트가 권고된다. VulnCheck가 CVE-2026-160777을 부여했다. MSP 환경에 쓰이는 제품이다.",
+  "tags": [
+   "zero-day",
+   "rce",
+   "msp",
+   "exploited-in-wild"
+  ],
+  "score": 61,
+  "scoreFactors": {
+   "target": 10,
+   "exploit": 25,
+   "technical": 15,
+   "scale": 8,
+   "domestic": 3
+  },
+  "crossCheckUrls": [
+   "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+   "https://cybersecuritynews.com/halo2shell-zero-day-exploit/"
+  ],
+  "cves": [
+   "CVE-2026-160777"
+  ],
+  "trust": 95,
+  "sourceTier": "T2",
+  "kev": true,
+  "sourceGrade": "C",
+  "cveVerified": true
+ }
+]
