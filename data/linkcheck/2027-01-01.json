@@ -1,0 +1,261 @@
+{
+ "date": "2027-01-01",
+ "checkedAt": "2027-01-01T00:36:27+00:00",
+ "summary": {
+  "checked": 24,
+  "flagged": 4,
+  "blocked": 4,
+  "dead": 0,
+  "safeBrowsing": "off"
+ },
+ "results": [
+  {
+   "url": "https://www.telecompaper.com/news/mts-launches-5g-in-magadan-voronezh-kursk--1593141",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "MTS launches 5G in Magadan, Voronezh, Kursk - Telecompaper",
+   "flags": [],
+   "ms": 861,
+   "id": "inc-2027-0101-012",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecompaper.com/news/t-technologies-acquires-58-stake-in-selectel--1593167",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "T-Technologies acquires 58% stake in Selectel - Telecompaper",
+   "flags": [],
+   "ms": 1454,
+   "id": "inc-2027-0101-011",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor - SecurityWeek",
+   "flags": [],
+   "ms": 127,
+   "id": "inc-2027-0101-010",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecompaper.com/news/vodafone-germany-completes-more-than-11700-construction-projects-in-2026-to-expand-networks--1592999",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "Vodafone Germany completes more than 11,700 construction projects in 2026 to expand networks - Telec",
+   "flags": [],
+   "ms": 822,
+   "id": "inc-2027-0101-009",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecompaper.com/news/go-waives-late-payment-fees-after-maltese-banks-suspend-services-on-cyber-threats--1593181",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "GO waives late payment fees after Maltese banks suspend services on cyber threats - Telecompaper",
+   "flags": [],
+   "ms": 1399,
+   "id": "inc-2027-0101-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.maltatoday.com.mt/news/national/146578/government_agencies_private_companies_announce_measures_to_tackle_banking_disruptions",
+   "status": 403,
+   "finalHost": "www.maltatoday.com.mt",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 1779,
+   "id": "inc-2027-0101-008",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.telecompaper.com/news/telia-sweden-blocks-63-fewer-scam-calls-in-2026--1593199",
+   "status": 200,
+   "finalHost": "www.telecompaper.com",
+   "title": "Telia Sweden blocks 63% fewer scam calls in 2026 - Telecompaper",
+   "flags": [],
+   "ms": 770,
+   "id": "inc-2027-0101-007",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.etnews.com/20261229000163",
+   "status": 200,
+   "finalHost": "www.etnews.com",
+   "title": "금감원, '위협정보 공유 플랫폼' 시범운영…대형사 52곳 해킹 정보 실시간 공유 - 전자신문",
+   "flags": [],
+   "ms": 752,
+   "id": "inc-2027-0101-006",
+   "domainAgeDays": 10154
+  },
+  {
+   "url": "https://www.etoday.co.kr/news/view/2666239",
+   "status": 200,
+   "finalHost": "www.etoday.co.kr",
+   "title": "금융권 해킹 공동 대응 강화⋯개별 금융사 탐지 정보도 공유 - 이투데이",
+   "flags": [],
+   "ms": 697,
+   "id": "inc-2027-0101-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261229_0003927244",
+   "status": 200,
+   "finalHost": "www.newsis.com",
+   "title": "해킹 정보 실시간 공유…금감원, &#039;위협정보 공유 플랫폼&#039; 가동 :: 공감언론 뉴시스 ::",
+   "flags": [],
+   "ms": 414,
+   "id": "inc-2027-0101-006",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://m.korea.kr/multi/visualNewsView.do?newsId=148976536",
+   "status": 200,
+   "finalHost": "m.korea.kr",
+   "title": "2027년부터 달라지는 정보보호 공시, 무엇이 바뀌나요? - 카드/한컷 | 멀티미디어 | 대한민국 정책브리핑",
+   "flags": [],
+   "ms": 1767,
+   "id": "inc-2027-0101-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=228727",
+   "status": 200,
+   "finalHost": "www.lawtimes.co.kr",
+   "title": "정보보호 공시의무, 2027년부터 전체 상장사 등으로 확대 < 세종 < Into the Lawfirm < 로캣센터 < 기사본문 - 법률신문",
+   "flags": [],
+   "ms": 1072,
+   "id": "inc-2027-0101-005",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities - SecurityWeek",
+   "flags": [],
+   "ms": 70,
+   "id": "inc-2027-0101-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://cve.cat/CVE-2026-155261/",
+   "status": 200,
+   "finalHost": "cve.cat",
+   "title": "CVE-2026-155261: Rocket Terminal Emulator Web Edition unauthenticated WebSocket proxy, exploited | c",
+   "flags": [],
+   "ms": 299,
+   "id": "inc-2027-0101-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://brandefense.io/knowledge-hub/vulnerabilities/cve-2026-155261/",
+   "status": 200,
+   "finalHost": "brandefense.io",
+   "title": "CVE-2026-155261: Rocket RTE Web Flaw (CVSS 7.2), Fix Status",
+   "flags": [],
+   "ms": 100,
+   "id": "inc-2027-0101-004",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.etnews.com/20261229000363",
+   "status": 200,
+   "finalHost": "www.etnews.com",
+   "title": "국내 클라우드 업체 잇단 침해사고…과기정통부, 보안 간담회 개최 - 전자신문",
+   "flags": [],
+   "ms": 750,
+   "id": "inc-2027-0101-003",
+   "domainAgeDays": 10154
+  },
+  {
+   "url": "https://zdnet.co.kr/view?no=20261229230440",
+   "status": 200,
+   "finalHost": "zdnet.co.kr",
+   "title": "잇달은 클라우드 보안 사고...과기정통부, 주요 CSP 15곳과 간담회 - ZDNet korea",
+   "flags": [],
+   "ms": 3093,
+   "id": "inc-2027-0101-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.mt.co.kr/tech/2026/12/30/2026122919380689111",
+   "status": 200,
+   "finalHost": "www.mt.co.kr",
+   "title": "&quot;AI 해킹 심각, 범정부 대응기구 마련할 것&quot; - 머니투데이",
+   "flags": [],
+   "ms": 338,
+   "id": "inc-2027-0101-003",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks - SecurityWeek",
+   "flags": [],
+   "ms": 295,
+   "id": "inc-2027-0101-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+   "status": 403,
+   "finalHost": "www.trellix.com",
+   "title": "",
+   "flags": [
+    "blocked-403"
+   ],
+   "ms": 16686,
+   "id": "inc-2027-0101-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://gbhackers.com/cisa-warns-vulnerabilities-in-vmware-trellix-and-papercut/",
+   "status": 520,
+   "finalHost": "gbhackers.com",
+   "title": "",
+   "flags": [
+    "blocked-520"
+   ],
+   "ms": 2372,
+   "id": "inc-2027-0101-002",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "status": 200,
+   "finalHost": "thehackernews.com",
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "flags": [],
+   "ms": 137,
+   "id": "inc-2027-0101-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+   "status": 200,
+   "finalHost": "www.securityweek.com",
+   "title": "HaloPSA Zero-Day Halo2Shell Exploited in Attacks",
+   "flags": [],
+   "ms": 60,
+   "id": "inc-2027-0101-001",
+   "domainAgeDays": null
+  },
+  {
+   "url": "https://cybersecuritynews.com/halo2shell-zero-day-exploit/",
+   "status": 520,
+   "finalHost": "cybersecuritynews.com",
+   "title": "",
+   "flags": [
+    "blocked-520"
+   ],
+   "ms": 2023,
+   "id": "inc-2027-0101-001",
+   "domainAgeDays": 7104
+  }
+ ]
+}
