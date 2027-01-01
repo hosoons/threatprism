@@ -1,6 +1,10 @@
 {
  "daily": [
   {
+   "date": "2027-01-01",
+   "file": "reports/daily/Daily_2027-01-01.pdf"
+  },
+  {
    "date": "2026-12-31",
    "file": "reports/daily/Daily_2026-12-31.pdf"
   },
