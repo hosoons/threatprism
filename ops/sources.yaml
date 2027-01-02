@@ -3,7 +3,7 @@
 # adopted only when a T1/T2 source confirms it). Match is on the registrable domain or any subdomain of it.
 # KR press: the doc standard is Naver news partnership (콘텐츠/검색 제휴). Entries marked "naver: unverified"
 # are provisionally T2 and must be confirmed by the quarterly review (ops/runs/source-review-*.md).
-version: 2026-11-17
+version: 2027-01-02
 
 T1:
   # government / CERT / regulators
@@ -44,6 +44,9 @@ T1:
   # added 2026-11-17 (evidence opened 2026-11-17):
   - govt.nz              # NZ government namespace: "reserved for statutory entities and Government programmes", moderated by the Government Digital Delivery Agency (dns.govt.nz moderation policy)
   - jvn.jp               # Japan Vulnerability Notes: "operated jointly by the JPCERT Coordination Center and IPA" (jvn.jp/en/nav/jvn.html)
+  # added 2027-01-02 (quarterly source review, evidence opened 2027-01-02):
+  - bacs.admin.ch        # Swiss National Cyber Security Centre (BACS), federal office since 2024-01-01, federal admin.ch namespace (bacs.admin.ch/en/about-ncsc)
+  - incibe.es            # Spain INCIBE: "public organization under the Ministry for Digital Transformation and Public Function" (incibe.es/en/incibe/corporate-information/what-is-incibe)
   # vendor PSIRT / security bulletins
   - cisco.com
   - fortiguard.com
@@ -137,6 +140,9 @@ T2:
   - rapid7.com
   - vulncheck.com
   # Korean press (naver: unverified until the quarterly review confirms Naver news partnership)
+  # REVIEW: drop? yna.co.kr/yonhapnews.co.kr (연합뉴스) - sanctioned: 2021-11 제평위 재평가 탈락, Naver 콘텐츠제휴 -> 뉴스스탠드 강등
+  #   (https://www.journalist.or.kr/m/m_article.html?no=50454, 2021-11-12); restored 2021-12-24 by court injunction pending the main suit
+  #   (https://www.journalist.or.kr/m/m_article.html?no=50767, 2022-01-04). Kept active; human decision needed.
   - yna.co.kr            # naver: unverified
   - etnews.com           # naver: unverified
   - zdnet.co.kr          # naver: unverified
